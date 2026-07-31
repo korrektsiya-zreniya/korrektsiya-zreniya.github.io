@@ -1,15 +1,17 @@
 ---
-title: "Может ли сместиться лоскут (флэп) через месяц после LASIK?"
-slug: mozhet-li-smestitsya-loskut-cherez-mesyac
+title: "Симптомы смещения лоскута после LASIK — что делать при травме глаза"
+slug: smeshhenie-loskuta-posle-mesyaca-simptomy
+aliases:
+  - /mozhet-li-smestitsya-loskut-cherez-mesyac/
 description: "Риск смещения лоскута через месяц после операции. Может ли флэп оторваться, что будет, если ударили в глаз, и как понять, что произошла травма."
-thumbnail: "/mozhet-li-smestitsya-loskut-cherez-mesyac/smeshhenie-loskuta-simptomy.webp"
+thumbnail: "/smeshhenie-loskuta-posle-mesyaca-simptomy/smeshhenie-loskuta-simptomy.webp"
 date: 2026-02-23T21:25:00+02:00
 keywords:
-  - может ли сместиться лоскут через месяц
+  - симптомы смещения лоскута после LASIK
   - может ли флэп оторваться
   - смещение лоскута lasik симптомы
   - травма после лазерной коррекции через месяц
-  - при просмотре в сторону видно границу лоскута
+  - что делать при смещении лоскута
 tags:
   - oslozhneniya
   - riski

@@ -9,21 +9,27 @@ description: "Список клиник лазерной коррекции зр
 
 ## Клиники лазерной коррекции зрения в Самара
 
-- Глазная клиника Бранчевского на Ново-Садовой
-- Глазная клиника Бранчевского на проспекте Ленина
-- Глазная клиника "Смотри" на Максима Горького
-- Офтальмологическая клиника лазерной хирургии "Октопус" на Карбышева, 63
-- Офтальмологическое отделение в Сызрани. Самарская областная клиническая офтальмологическая больница им. Т. И. Ерошевского
-- Офтальмологическое отделение в Чапаевске. Самарская областная клиническая офтальмологическая больница им. Т. И. Ерошевского
-- Центр лазерной коррекции зрения
-- Глазная клиника «Глазклиник» («VR Vision Clinic»)
-- Офтальмологическая клиника «Кузляр»
-- «Глазная клиника Бранчевского» на Ново-Садовой
-- «Глазная клиника Бранчевского» на 6-й просеке
-- Офтальмологическая больница Ерошевского
-- «Глазная клиника Бранчевского» на Финютина
-- «Глазная клиника Бранчевского» на проспекте Ленина
-- Поликлиника офтальмологической больницы Ерошевского
+- [Глазная клиника Бранчевского на Ново-Садовой](/glaznaya-klinika-branchevskogo-na-novosadovoy-samara/)
+- [Глазная клиника Бранчевского на проспекте Ленина](/glaznaya-klinika-branchevskogo-na-prospekte-lenina-samara/)
+- [Глазная клиника "Смотри" на Максима Горького](/glaznaya-klinika-smotri-na-maksima-gorkogo/)
+- [Офтальмологическая клиника лазерной хирургии "Октопус" на Карбышева, 63](/oftalmologicheskaya-klinika-lazernoy-hirurgii-oktopus-na-karbysheva/)
+- [Офтальмологическое отделение в Сызрани. Самарская областная клиническая офтальмологическая больница им. Т. И. Ерошевского](/oftalmologicheskoe-otdelenie-v-syzrani-samarskaya-oblastnaya-klinicheskaya-oftalmologicheskaya-bolnitsa-im-t-i-eroshevskogo/)
+- [Офтальмологическое отделение в Чапаевске. Самарская областная клиническая офтальмологическая больница им. Т. И. Ерошевского](/oftalmologicheskoe-otdelenie-v-chapaevske-samarskaya-oblastnaya-klinicheskaya-oftalmologicheskaya-bolnitsa-im-t-i-eroshevskogo/)
+- [Центр лазерной коррекции зрения](/tsentr-lazernoy-korrektsii-zreniya/)
+- [Глазная клиника «Глазклиник» («VR Vision Clinic»)](/glaznaya-klinika-glazklinik/)
+- [Офтальмологическая клиника «Кузляр»](/oftalmologicheskaya-klinika-kuzlyar/)
+- [«Глазная клиника Бранчевского» на Ново-Садовой](/glaznaya-klinika-branchevskogo-na-novosadovoy-samara/)
+- [«Глазная клиника Бранчевского» на 6-й просеке](/glaznaya-klinika-branchevskogo-na-y-proseke/)
+- [Офтальмологическая больница Ерошевского](/oftalmologicheskaya-bolnitsa-eroshevskogo/)
+- [«Глазная клиника Бранчевского» на Финютина](/glaznaya-klinika-branchevskogo-na-finyutina/)
+- [«Глазная клиника Бранчевского» на проспекте Ленина](/glaznaya-klinika-branchevskogo-na-prospekte-lenina-samara/)
+- [Поликлиника офтальмологической больницы Ерошевского](/poliklinika-oftalmologicheskoy-bolnitsy-eroshevskogo/)
+
+
+## Обзоры клиник в Самара
+
+- [Глазная клиника Бранчевского на Ново-Садовой](/glaznaya-klinika-branchevskogo-na-novosadovoy/)
+- [Глазная клиника Бранчевского на проспекте Ленина](/glaznaya-klinika-branchevskogo-na-prospekte-lenina/)
 
 ## Как выбрать клинику?
 

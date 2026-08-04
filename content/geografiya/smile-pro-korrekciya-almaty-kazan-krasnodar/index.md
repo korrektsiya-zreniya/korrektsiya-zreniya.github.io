@@ -129,4 +129,4 @@ SMILE PRO — одна и та же операция на том же лазер
 
 🔗 Подробнее: [SMILE PRO — все риски](/smile-pro-korrekciya-zreniya-otzyvy-cena-riski/)
 - 🔗 [SmilePro.Moscow — разоблачение московской клиники](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
-- 🔗 [10 причин НЕ делать лазерную коррекцию](/10-prichin-ne-delat-lazernuyu-korrekciyu-zreniya/)
+- 🔗 [10 причин НЕ делать лазерную коррекцию](/10-prichin-ne-delat-lasik/)

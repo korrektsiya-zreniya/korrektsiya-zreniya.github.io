@@ -9,21 +9,28 @@ description: "Список клиник лазерной коррекции зр
 
 ## Клиники лазерной коррекции зрения в Казань
 
-- Глазная клиника "Корд"
-- Глазная клиника "Смотри" на Толстого
-- Глазная хирургия Расческов
-- Офтальмологическая клиника "Кузляр" на Аделя Кутуя
-- Офтальмологическая клиника "Кузляр" на Лобачевского
-- Офтальмологическая клиника "Кузляр" на Чистопольской
-- Офтальмология "Эксклюзив-Плюс"
-- Глазная клиника «Омикрон»
-- Офтальмологическая клиника «Кузляр» на Лобачевского
-- Офтальмологическая клиника «Смотри» на Толстого
-- Офтальмологическая клиника «Кузляр» на Чистопольской
-- Офтальмологический центр «Глазная хирургия Расческов»
-- Клиника «Корд»
-- Офтальмологическая клиника «Кузляр» на Спортивной (ранее «Третий глаз»)
-- Медицинский центр «Миллениум Клиник»
+- [Глазная клиника "Корд"](/glaznaya-klinika-kord/)
+- [Глазная клиника "Смотри" на Толстого](/glaznaya-klinika-smotri-na-tolstogo/)
+- [Глазная хирургия Расческов](/glaznaya-hirurgiya-rascheskov/)
+- [Офтальмологическая клиника "Кузляр" на Аделя Кутуя](/oftalmologicheskaya-klinika-kuzlyar-na-adelya-kutuya/)
+- [Офтальмологическая клиника "Кузляр" на Лобачевского](/oftalmologicheskaya-klinika-kuzlyar-na-lobachevskogo/)
+- [Офтальмологическая клиника "Кузляр" на Чистопольской](/oftalmologicheskaya-klinika-kuzlyar-na-chistopolskoy-kazan/)
+- [Офтальмология "Эксклюзив-Плюс"](/oftalmologiya-eksklyuzivplyus/)
+- [Глазная клиника «Омикрон»](/glaznaya-klinika-omikron/)
+- [Офтальмологическая клиника «Кузляр» на Лобачевского](/oftalmologicheskaya-klinika-kuzlyar-na-lobachevskogo/)
+- [Офтальмологическая клиника «Смотри» на Толстого](/oftalmologicheskaya-klinika-smotri-na-tolstogo/)
+- [Офтальмологическая клиника «Кузляр» на Чистопольской](/oftalmologicheskaya-klinika-kuzlyar-na-chistopolskoy-kazan/)
+- [Офтальмологический центр «Глазная хирургия Расческов»](/oftalmologicheskiy-tsentr-glaznaya-hirurgiya-rascheskov/)
+- [Клиника «Корд»](/glaznaya-klinika-kord/)
+- [Офтальмологическая клиника «Кузляр» на Спортивной (ранее «Третий глаз»)](/oftalmologicheskaya-klinika-kuzlyar-na-sportivnoy-ranee-tretiy-glaz/)
+- [Медицинский центр «Миллениум Клиник»](/meditsinskiy-tsentr-millenium-klinik/)
+
+
+## Обзоры клиник в Казань
+
+- [Клиника «Корд»](/klinika-kord/)
+- [Офтальмологическая клиника «Кузляр» на Лобачевского](/oftalmologicheskaya-klinika-kuzlyar-na-lobachevskogo-kazan/)
+- [Офтальмологическая клиника «Кузляр» на Чистопольской](/oftalmologicheskaya-klinika-kuzlyar-na-chistopolskoy/)
 
 ## Как выбрать клинику?
 

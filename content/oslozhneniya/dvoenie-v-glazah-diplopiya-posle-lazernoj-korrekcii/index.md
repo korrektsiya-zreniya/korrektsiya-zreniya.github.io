@@ -1,7 +1,7 @@
 ---
 
-title: "Двоение в глазах после лазерной коррекции зрения: диплопия и гостинг"
-description: "Почему после LASIK или SMILE буквы двоятся? Что такое монокулярная диплопия, почему белое на черном плывет и можно ли это вылечить."
+title: "Двоение после лазерной коррекции: почему двоится в глазах и как лечить"
+description: "Двоение после лазерной коррекции зрения: гостинг и диплопия после LASIK и SMILE. Причины, лечение, склеральные линзы и когда пройдёт."
 date: 2026-02-20T00:00:00
 image: "/img/articles/dvoenie-v-glazah-posle-lazernoj-korrekcii.webp"
 tags:
@@ -16,6 +16,7 @@ keywords:
   - "ghosting призрак изображения после операции"
 aliases:
   - "/двоение-в-глазах-после-лазерной-коррекции-зрения-диплопия-и-гостинг/"
+  - "/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekczii-zreniya/"
 slug: dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii
 ---
 
@@ -117,6 +118,8 @@ slug: dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii
 
 _Читайте также: [Почему после операции расширен зрачок и мучает светобоязнь](/rasshirennyj-zrachok-svetoboyazn-posle-lazernoj-korrekcii/)_
 
+
+**Если зрение на этом фоне падает:** [почему после лазерной коррекции падает зрение](/pochemu-posle-lkz-padaet-zrenie-regress/).
 <div class="related-block">
 **Важно по теме:**
 - [Гостинг и двоение после LASIK](/ghosting-dvoenie-posle-lasik/)

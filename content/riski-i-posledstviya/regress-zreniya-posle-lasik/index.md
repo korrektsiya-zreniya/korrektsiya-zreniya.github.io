@@ -46,3 +46,12 @@ type: post
 ## Вывод
 
 LASIK не останавливает близорукость. Он просто "срезает" текущий минус. Если ваши глаза склонны к изменениям, минус вернется. И вы окажетесь в ситуации: **снова в очках, но теперь с отрезанной роговицей и рисками осложнений.**
+
+<div class="related-block">
+**Важно по теме:**
+- [Почему после ЛКЗ падает зрение](/pochemu-posle-lkz-padaet-zrenie-regress/)
+- [Регресс зрения после ЛКЗ](/regress-zreniya-posle-lkz/)
+- [Регресс через 5 лет после ЛКЗ](/regress-cherez-5-let-posle-lkz/)
+- [Откат зрения после лазерной коррекции](/otkat-zreniya-posle-lazernoj-korrekcii/)
+- [Падение зрения после коррекции — регресс](/padenie-zreniya-posle-lazernoj-korrekcii-regress/)
+</div>

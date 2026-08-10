@@ -4,6 +4,8 @@ slug: esli-bolit-glaz-posle-lkz
 description: "Болит глаз после лазерной коррекции зрения — что делать. Причины боли после LASIK, SMILE, ФРК. Когда боль нормальна, а когда нужно бить тревогу."
 date: 2026-05-14T10:00:00+03:00
 draft: false
+aliases:
+  - /esli-posle-lkz-stalo-huzhe/
 tags:
   - bol
   - oslozhneniya

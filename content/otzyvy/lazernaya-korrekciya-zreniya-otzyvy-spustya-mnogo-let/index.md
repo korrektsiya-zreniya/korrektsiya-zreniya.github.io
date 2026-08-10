@@ -96,4 +96,4 @@ tags:
 - [Почему офтальмологи не делают лазерную коррекцию себе](/pochemu-oftalmologi-ne-delayut-lazernuyu-korrekciyu-sebe/)
 
 - [Реальные отзывы о реабилитации SMILE Pro](/smile-pro-reabilitacziya-otzyvy/)
-- [Мушки в глазах после операции](/mushki-v-glazah-posle-lazernoj-korrekczii/)
+- [Мушки в глазах после операции](/posledstviya-posle-lazernoj-korrekczi/)

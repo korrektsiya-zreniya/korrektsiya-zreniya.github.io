@@ -28,8 +28,8 @@ description: "Список клиник лазерной коррекции зр
 
 ## Обзоры клиник в Самара
 
-- [Глазная клиника Бранчевского на Ново-Садовой](/glaznaya-klinika-branchevskogo-na-novosadovoy/)
-- [Глазная клиника Бранчевского на проспекте Ленина](/glaznaya-klinika-branchevskogo-na-prospekte-lenina/)
+- [Глазная клиника Бранчевского на Ново-Садовой](/glaznaya-klinika-branchevskogo-na-novosadovoy-samara/)
+- [Глазная клиника Бранчевского на проспекте Ленина](/glaznaya-klinika-branchevskogo-na-prospekte-lenina-samara/)
 
 ## Как выбрать клинику?
 

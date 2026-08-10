@@ -2,6 +2,7 @@
 title: "Ночное зрение после лазерной коррекции: почему возникают гало, звёзды и блики?"
 slug: nochnoe-zrenie-posle-lazernoj-korrekczii
 aliases:
+  - /oreoly-i-galo/
   - /oslozhneniya/nochnoe-zrenie-posle-lazernoj-korrekczii/
 type: post
 date: 2025-12-19

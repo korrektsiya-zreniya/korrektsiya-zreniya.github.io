@@ -2,6 +2,7 @@
 title: "Миф о 100% зрении (20/20): Почему таблица проверки зрения врет"
 slug: mif-o-zrenii-100-procentov-20-20
 aliases:
+  - /ostrota-zreniya-ne-garantiya-kachestva/
   - /riski-i-posledstviya/mif-o-zrenii-100-procentov-20-20/
 description: "Острота зрения 1.0 (20/20) не означает качественное зрение. Вы можете видеть нижнюю строчку, но жить в тумане из бликов и двоений."
 date: 2024-11-20

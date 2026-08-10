@@ -2,6 +2,7 @@
 title: Склеральные линзы после лазерной коррекции зрения
 slug: skleralnye-linzy-posle-lazernoj-korrekczii-zreniya
 aliases:
+  - /skleralnye-linzy-posle-lazernoj-korrekczii/
   - /oslozhneniya/skleralnye-linzy-posle-lazernoj-korrekczii-zreniya/
 
 type: post

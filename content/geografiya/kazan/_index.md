@@ -13,11 +13,11 @@ description: "Список клиник лазерной коррекции зр
 - [Глазная клиника "Смотри" на Толстого](/glaznaya-klinika-smotri-na-tolstogo/)
 - [Глазная хирургия Расческов](/glaznaya-hirurgiya-rascheskov/)
 - [Офтальмологическая клиника "Кузляр" на Аделя Кутуя](/oftalmologicheskaya-klinika-kuzlyar-na-adelya-kutuya/)
-- [Офтальмологическая клиника "Кузляр" на Лобачевского](/oftalmologicheskaya-klinika-kuzlyar-na-lobachevskogo/)
+- [Офтальмологическая клиника "Кузляр" на Лобачевского](/oftalmologicheskaya-klinika-kuzlyar-na-lobachevskogo-kazan/)
 - [Офтальмологическая клиника "Кузляр" на Чистопольской](/oftalmologicheskaya-klinika-kuzlyar-na-chistopolskoy-kazan/)
 - [Офтальмология "Эксклюзив-Плюс"](/oftalmologiya-eksklyuzivplyus/)
 - [Глазная клиника «Омикрон»](/glaznaya-klinika-omikron/)
-- [Офтальмологическая клиника «Кузляр» на Лобачевского](/oftalmologicheskaya-klinika-kuzlyar-na-lobachevskogo/)
+- [Офтальмологическая клиника «Кузляр» на Лобачевского](/oftalmologicheskaya-klinika-kuzlyar-na-lobachevskogo-kazan/)
 - [Офтальмологическая клиника «Смотри» на Толстого](/oftalmologicheskaya-klinika-smotri-na-tolstogo/)
 - [Офтальмологическая клиника «Кузляр» на Чистопольской](/oftalmologicheskaya-klinika-kuzlyar-na-chistopolskoy-kazan/)
 - [Офтальмологический центр «Глазная хирургия Расческов»](/oftalmologicheskiy-tsentr-glaznaya-hirurgiya-rascheskov/)
@@ -30,7 +30,7 @@ description: "Список клиник лазерной коррекции зр
 
 - [Клиника «Корд»](/klinika-kord/)
 - [Офтальмологическая клиника «Кузляр» на Лобачевского](/oftalmologicheskaya-klinika-kuzlyar-na-lobachevskogo-kazan/)
-- [Офтальмологическая клиника «Кузляр» на Чистопольской](/oftalmologicheskaya-klinika-kuzlyar-na-chistopolskoy/)
+- [Офтальмологическая клиника «Кузляр» на Чистопольской](/oftalmologicheskaya-klinika-kuzlyar-na-chistopolskoy-kazan/)
 
 ## Как выбрать клинику?
 

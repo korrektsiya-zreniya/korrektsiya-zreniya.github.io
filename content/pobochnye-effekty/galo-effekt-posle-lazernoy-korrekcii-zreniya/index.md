@@ -2,6 +2,7 @@
 title: "Гало-эффект после лазерной коррекции зрения"
 slug: galo-effekt-posle-lazernoy-korrekcii-zreniya
 aliases:
+  - /halo-effect/
   - /pobochnye-effekty/galo-effekt-posle-lazernoy-korrekcii-zreniya/
 description: "Гало-эффект после лазерной коррекции зрения: что это, почему появляется, когда исчезает и как с ним бороться."
 date: 2025-04-02
@@ -118,4 +119,4 @@ type: post
 
 - [Эффект звёздочек (Starburst)](/starburst/)
 - [Глэр после лазерной коррекции](/gler-posle-lazernoj-korrekcii-zreniya/)
-- [Ореолы и гало](/oreoly-i-galo/)
+- [Ореолы и гало](/nochnoe-zrenie-posle-lazernoj-korrekczii/)

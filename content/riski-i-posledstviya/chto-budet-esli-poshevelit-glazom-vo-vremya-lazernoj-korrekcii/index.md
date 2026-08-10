@@ -12,6 +12,7 @@ keywords:
   - eye tracking лазер
   - осложнения неправильного положения головы
 aliases:
+  - /mozhno-li-morgnut-ili-poshevelit-glazom-vo-vremya-lasik/
   - /riski-i-posledstviya/chto-budet-esli-poshevelit-glazom-vo-vremya-lazernoj-korrekcii/
 thumbnail: /chto-budet-esli-poshevelit-glazom-vo-vremya-lazernoj-korrekcii/positioning-buratto-brint.webp
 ---

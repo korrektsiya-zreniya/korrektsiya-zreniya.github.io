@@ -70,4 +70,4 @@ type: post
 ## См. также
 
 - [Сколько заживает лоскут после Фемто ЛАСИК?](/skolko-zazhivaet-loskut-posle-femto-lasik/)
-- [Ореолы и гало](/oreoly-i-galo/)
+- [Ореолы и гало](/nochnoe-zrenie-posle-lazernoj-korrekczii/)

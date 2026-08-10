@@ -5,6 +5,8 @@ draft: false
 slug: "glaznaya-klinika-branchevskogo-na-prospekte-lenina-samara"
 description: "Обзор клиники «Глазная клиника Бранчевского» на проспекте Ленина в Самара. Отзывы пациентов о лазерной коррекции зрения, оборудование, методы коррекции."
 city: "Самара"
+aliases:
+  - /glaznaya-klinika-branchevskogo-na-prospekte-lenina/
 tags:
   - obzor-klinik
   - kak-vybrat-kliniku

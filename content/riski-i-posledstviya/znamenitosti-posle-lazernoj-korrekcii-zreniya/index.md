@@ -81,10 +81,10 @@ type: post
 
 ## Итог
 
-Перед тем как решиться на операцию, вдохновившись примером любимого актера, помните: у звезд те же глаза, что и у вас. Но у них гораздо больше ресурсов, чтобы скрывать последствия или оплачивать дорогостоящее лечение (например, [склеральные линзы](/riski-i-posledstviya/skleralnye-linzy-posle-lazernoj-korrekczii/)), о которых обычный пациент даже не слышал.
+Перед тем как решиться на операцию, вдохновившись примером любимого актера, помните: у звезд те же глаза, что и у вас. Но у них гораздо больше ресурсов, чтобы скрывать последствия или оплачивать дорогостоящее лечение (например, [склеральные линзы](/riski-i-posledstviya/skleralnye-linzy-posle-lazernoj-korrekczii-zreniya/)), о которых обычный пациент даже не слышал.
 
 **Читайте также:**
 
-- [Смертельные случаи и суициды после LASIK](/otzyvy/depressiya-i-suicid-posle-lasik/)
+- [Смертельные случаи и суициды после LASIK](/otzyvy/colin-dorrian-tragediya-lasik/)
 - [Почему офтальмологи сами не делают себе лазерную коррекцию?](/riski-i-posledstviya/pochemu-vrachi-ne-delayut-sebe-lazernuyu-korrekciyu/)
 - [Научные исследования об осложнениях](/riski-i-posledstviya/nauchnye-issledovaniya-o-lazernoj-korrekczii-zreniya/)

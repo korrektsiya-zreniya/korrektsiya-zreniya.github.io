@@ -2,6 +2,7 @@
 title: Очки после лазерной коррекции зрения
 slug: ochki-posle-lazernoj-korrekczii-zreniya
 aliases:
+  - /glasses/
   - /riski-i-posledstviya/ochki-posle-lazernoj-korrekczii-zreniya/
 
 

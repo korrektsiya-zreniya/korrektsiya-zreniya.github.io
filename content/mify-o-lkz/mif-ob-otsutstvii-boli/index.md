@@ -120,7 +120,7 @@ keywords:
 **Связанные материалы:**
 - 🔗 [Больно ли делать лазерную коррекцию? Вся правда](/bolno-li-delat-lazernuyu-korrekciyu-zreniya/)
 - 🔗 [Абсолютно безболезненная операция — миф](/absolyutno-bezboleznennaya-operaciya-mif/)
-- 🔗 [Боль после лазерной коррекции](/bol-posle-lazernoj-korrekczii-zreniya/)
+- 🔗 [Боль после лазерной коррекции](/rogovichnaya-nevralgiya-posle-lazernoj-korrekczii-zreniya/)
 - 🔗 [Болит глаз после ЛКЗ — что делать](/chto-delat-esli/esli-bolit-glaz-posle-lkz/)
 - 🔗 [10 причин НЕ делать лазерную коррекцию](/10-prichin-ne-delat-lazernuyu-korrekciyu-zreniya/)
 - 🔗 [Чат пострадавших от ЛКЗ в Telegram](https://t.me/lasik_chat)

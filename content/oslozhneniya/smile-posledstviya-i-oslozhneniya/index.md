@@ -2,6 +2,7 @@
 title: "SMILE (ReLEx SMILE): последствия и осложнения — мифы о безопасности"
 slug: smile-posledstviya-i-oslozhneniya
 aliases:
+  - /relex-smile-oslozhneniya-i-riski/
   - /oslozhneniya/smile-posledstviya-i-oslozhneniya/
 type: post
 date: 2025-12-19

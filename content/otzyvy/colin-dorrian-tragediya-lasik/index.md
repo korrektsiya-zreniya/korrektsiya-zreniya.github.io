@@ -15,6 +15,7 @@ keywords:
   - "colin dorrian lasik suicide"
   - "депрессия после лазерной коррекции"
 aliases:
+  - /depressiya-i-suicid-posle-lasik/
   - "/колин-дорриан-трагедия-которая-заставила-сша-заговорить-о-жертвах-lasik/"
 slug: colin-dorrian-tragediya-lasik
 ---

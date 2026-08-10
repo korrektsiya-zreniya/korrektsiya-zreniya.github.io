@@ -23,6 +23,7 @@ keywords:
   - "smile pro коррекция зрения"
   - "relex smile минусы"
 aliases:
+  - /pochemu-korrekcziya-smile-pro-nebezopasna-otzyvy-paczientov/
   - "/смайл-или-смайл-про-отзывы-минусы-и-разница/"
 slug: smile-ili-smile-pro
 ---

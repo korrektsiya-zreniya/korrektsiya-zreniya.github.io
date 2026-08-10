@@ -9,7 +9,7 @@ description: "Список клиник лазерной коррекции зр
 
 ## Клиники лазерной коррекции зрения в Краснодар
 
-- [Глазная клиника "Кири-Око"](/glaznaya-klinika-kirioko/)
+- [Глазная клиника "Кири-Око"](/glaznaya-klinika-kirioko-krasnodar/)
 - [Краснодарский филиал МНТК «Микрохирургия глаза им. акад. С. Н. Федорова» Минздрава России](/krasnodarskiy-filial-mntk-mikrohirurgiya-glaza-im-akad-s-n-fedorova-minzdrava-rossii/)
 - [Офтальмологическая клиника "Нью Вижн" на Индустриальной](/oftalmologicheskaya-klinika-nyu-vizhn-na-industrialnoy/)
 - [Офтальмологический центр 3Z на улице Красных Партизан](/oftalmologicheskiy-tsentr-na-ulitse-krasnyh-partizan/)
@@ -17,7 +17,7 @@ description: "Список клиник лазерной коррекции зр
 - [Глазная клиника «ГлазЦентр» на Красных партизан](/glaznaya-klinika-glaztsentr-na-krasnyh-partizan/)
 - [Офтальмологическая клиника «3Z» на Красных Партизан (ранее «Три-З»)](/oftalmologicheskaya-klinika-na-krasnyh-partizan-ranee-triz/)
 - [«Краевой медицинский центр»](/kraevoy-meditsinskiy-tsentr/)
-- [Глазная клиника «Кири-Око»](/glaznaya-klinika-kirioko/)
+- [Глазная клиника «Кири-Око»](/glaznaya-klinika-kirioko-krasnodar/)
 
 
 ## Обзоры клиник в Краснодар

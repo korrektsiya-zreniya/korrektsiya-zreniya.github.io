@@ -2,6 +2,7 @@
 title: Роговичная невралгия после лазерной коррекции зрения
 slug: rogovichnaya-nevralgiya-posle-lazernoj-korrekczii-zreniya
 aliases:
+  - /bol-posle-lazernoj-korrekczii-zreniya/
   - /oslozhneniya/rogovichnaya-nevralgiya-posle-lazernoj-korrekczii-zreniya/
 
 

@@ -132,4 +132,5 @@ keywords:
 **Важно по теме:**
 - [Зрение упало через месяц после ЛКЗ](/zrenie-upalo-cherez-mesyac-posle-lkz/)
 - [Почему после лазерной коррекции зрения снова падает зрение: Регресс, эктазия и скрытые риски](/pochemu-posle-lkz-padaet-zrenie-regress/)
+- [Сделал коррекцию — зрение снова упало: в чём ошиблись врачи](/zrenie-snova-upalo-posle-lkz/)
 </div>

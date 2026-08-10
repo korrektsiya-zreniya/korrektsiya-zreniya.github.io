@@ -116,4 +116,5 @@ keywords:
 - [Откат зрения после лазерной коррекции](/otkat-zreniya-posle-lazernoj-korrekcii/)
 - [Регресс через 5 лет после ЛКЗ](/regress-cherez-5-let-posle-lkz/)
 - [Двоение после лазерной коррекции](/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii/)
+- [Сделал коррекцию — зрение снова упало: в чём ошиблись врачи](/zrenie-snova-upalo-posle-lkz/)
 </div>

@@ -100,4 +100,5 @@ slug: pochemu-posle-lkz-padaet-zrenie-regress
 - [Откат зрения после лазерной коррекции](/otkat-zreniya-posle-lazernoj-korrekcii/)
 - [Падение зрения после коррекции — регресс](/padenie-zreniya-posle-lazernoj-korrekcii-regress/)
 - [Зрение упало через месяц после ЛКЗ](/zrenie-upalo-cherez-mesyac-posle-lkz/)
+- [Сделал коррекцию — зрение снова упало: в чём ошиблись врачи](/zrenie-snova-upalo-posle-lkz/)
 </div>

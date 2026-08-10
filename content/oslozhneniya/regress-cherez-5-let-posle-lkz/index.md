@@ -321,4 +321,5 @@ FDA PROWL — уникальна тем, что она спрашивала па
 - [Регресс зрения после ЛКЗ](/regress-zreniya-posle-lkz/)
 - [Откат зрения после лазерной коррекции](/otkat-zreniya-posle-lazernoj-korrekcii/)
 - [Падение зрения после коррекции — регресс](/padenie-zreniya-posle-lazernoj-korrekcii-regress/)
+- [Сделал коррекцию — зрение снова упало: в чём ошиблись врачи](/zrenie-snova-upalo-posle-lkz/)
 </div>

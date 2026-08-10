@@ -74,4 +74,5 @@ slug: otkat-zreniya-posle-lazernoj-korrekcii
 - [Регресс зрения после ЛКЗ](/regress-zreniya-posle-lkz/)
 - [Регресс через 5 лет после ЛКЗ](/regress-cherez-5-let-posle-lkz/)
 - [Падение зрения после коррекции — регресс](/padenie-zreniya-posle-lazernoj-korrekcii-regress/)
+- [Сделал коррекцию — зрение снова упало: в чём ошиблись врачи](/zrenie-snova-upalo-posle-lkz/)
 </div>

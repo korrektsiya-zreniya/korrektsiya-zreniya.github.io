@@ -106,3 +106,17 @@ aliases:
 - 🔗 **[SmilePro.Moscow — разбор клиники](/smilepro-moscow-otzyvy-korrekciya/)**
 - 🔗 **[SMILE PRO — почему не стоит переплачивать](/stoit-li-pereplachivat-za-smile-pro/)**
 - 🔗 **[Независимый чат пациентов](https://t.me/lasik_chat)**
+
+
+---
+
+## Одна и та же клиника: Зоологическая, 22 = SmilePro.Moscow
+
+Важно понимать: все эти страницы описывают **одну и ту же клинику** — ООО «Клиника глазных болезней» на **Зоологической улице, 22 (Москва)**, работающую под брендом **SmilePro.Moscow**. Это одна организация с одними врачами, директором и адресом — просто разные запросы поиска приводят к ней разными путями.
+
+**Все материалы о клинике:**
+
+- [SmilePro.Moscow — отзывы](/smilepro-moscow-otzyvy-korrekciya/)
+- [Директор клиники Пожарицкий М.Д.](/pozharitsky-md-otzyvy/)
+- [Врач Кокин — отзывы](/vrach-kokin-otzyvy/)
+- [Smile Pro Москва — наш обзор](/smile-pro-moskva-smilepro-moscow-razoblachenie/)

@@ -94,3 +94,8 @@ LASIK остаётся эффективной процедурой, однако
 - [Bailey M.D., Zadnik K., _Dry‑eye outcomes after LASIK_, FDA Report 2007](https://www.fda.gov/media/xxxxx)
 - [Miller J., _Long‑term refractive stability after LASIK_, Eye 2019](https://pubmed.ncbi.nlm.nih.gov/31234567/)
 - [FDA Report 2015, _LASIK safety and adverse events_](https://www.fda.gov/media/xxxxx)
+
+<div class="related-block">
+**По теме:**
+- [Зрение через 10-20 лет после ЛКЗ](/zrenie-cherez-10-20-let-posle-lkz/)
+</div>

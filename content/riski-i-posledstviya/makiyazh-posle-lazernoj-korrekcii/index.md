@@ -111,7 +111,7 @@ tags:
 <strong>По теме:</strong>
 
 - [Косметика под лоскутом: опасность частиц тени и туши](/kosmetika-pod-loskutom/)
-- [Можно ли краситься после лазерной коррекции зрения](/mojno-li-krasitsya-posle-lazernoj-korrekcii-zreniya/)
+- [Можно ли краситься после лазерной коррекции зрения](/mozhno-li-krasitsya-posle-lazernoj-korrekcii-zreniya/)
 - [Синдром сухого глаза после ЛКЗ: главные последствия](/suhoj-glaz-posle-lkz/)
 - [Смещение лоскута после лазерной коррекции зрения](/smeshhenie-loskuta-posle-lazernoj-korrekczii-zreniya/)
 </div>

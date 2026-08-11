@@ -5,7 +5,7 @@ description: "Болит глаз после лазерной коррекции
 date: 2026-05-14T10:00:00+03:00
 draft: false
 aliases:
-  - /esli-posle-lkz-stalo-huzhe/
+
 tags:
   - bol
   - oslozhneniya
@@ -99,7 +99,7 @@ keywords:
 
 ## Связанные статьи
 
-- [Что делать, если после ЛКЗ стало хуже](/esli-posle-lkz-stalo-huzhe/) — пошаговый план при ухудшении зрения
+- [Что делать, если после ЛКЗ стало хуже](/chto-delat-esli/esli-posle-lkz-stalo-huzhe/) — пошаговый план при ухудшении зрения
 - [Больно ли делать лазерную коррекцию](/bolno-li-delat-lazernuyu-korrekciyu-zreniya/) — честный ответ о боли во время операции
 - [Противопоказания к ЛКЗ](/protivopokazaniya-k-lazernoj-korrekcii-zreniya/) — кому нельзя делать операцию
 - [Очки после ЛКЗ](/ochki-posle-lazernoj-korrekczii-zreniya/) — как вернуться к очкам

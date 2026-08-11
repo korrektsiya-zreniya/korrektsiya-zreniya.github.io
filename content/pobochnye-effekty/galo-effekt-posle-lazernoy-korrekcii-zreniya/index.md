@@ -120,3 +120,8 @@ type: post
 - [Эффект звёздочек (Starburst)](/starburst/)
 - [Глэр после лазерной коррекции](/gler-posle-lazernoj-korrekcii-zreniya/)
 - [Ореолы и гало](/nochnoe-zrenie-posle-lazernoj-korrekczii/)
+
+<div class="related-block">
+**По теме:**
+- [Когда пройдут блики после ЛКЗ: сроки](/kogda-projdut-bliki-posle-lkz/)
+</div>

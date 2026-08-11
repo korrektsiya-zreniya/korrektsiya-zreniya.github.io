@@ -66,3 +66,8 @@ slug: fakichnye-linzy-alternativa-lazernoj-korrekcii
 Если вам отказали в лазере — не отчаивайтесь. Факичные линзы могут вернуть вам зрение, о котором вы не мечтали. Но это требует ювелирной точности хирурга и регулярного контроля давления и клеток эндотелия раз в год пожизненно.
 
 _Читайте также: [Замена хрусталика или лазер: В чем разница?](/metody-lecheniya/zamena-hrustalika-posle-lazernoj-korrekcii/)_
+
+<div class="related-block">
+**По теме:**
+- [Лазерная коррекция или линзы: что безопаснее](/lazernaya-korrekciya-ili-linzy-bezopasnee/)
+</div>

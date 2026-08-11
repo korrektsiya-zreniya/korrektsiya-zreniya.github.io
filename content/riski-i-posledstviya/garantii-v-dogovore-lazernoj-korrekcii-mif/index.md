@@ -85,4 +85,5 @@ weight: 80
 <div class="related-block">
 **По теме:**
 - [Налоговый вычет за лазерную коррекцию: как вернуть 13%](/nalogovyj-vychet-za-lazernuyu-korrekciyu/)
+- [Ликвидация юрлица клиники](/likvidaciya-yurlicza-kliniki/)
 </div>

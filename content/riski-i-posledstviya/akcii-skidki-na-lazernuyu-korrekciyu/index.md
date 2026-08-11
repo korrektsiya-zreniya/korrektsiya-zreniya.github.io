@@ -153,4 +153,5 @@ keywords:
 - [Бесплатная диагностика перед ЛКЗ: подвох](/besplatnaya-diagnostika-pered-lkz-podvoh/)
 - [Маркетинговые ловушки и НДА: почему вы не найдете правды в отзывах о ЛКЗ](/marketingovye-lovushki-i-nda-pochemu-vy-ne-naydete-pravdy-v-otzyvah-o-lkz/)
 - [Стоит ли делать лазерную коррекцию после 40 лет](/stoit-li-delat-lazernuyu-korrekciyu-posle-40-let/)
+- [Рассрочка и кредит на ЛКЗ](/rassrochka-kredit-na-lkz/)
 </div>

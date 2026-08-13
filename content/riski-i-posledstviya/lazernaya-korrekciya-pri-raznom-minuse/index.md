@@ -130,4 +130,4 @@ _Расчёт для LASIK с лоскутом 100 мкм и оптическо�
 
 - [Какой метод лазерной коррекции выбрать: LASIK, SMILE или ФРК?](/kakoj-metod-lazernoj-korrekcii-vybrat/)
 - [Сколько раз можно делать лазерную коррекцию?](/riski-i-posledstviya/skolko-raz-mozhno-delat-lazernuyu-korrekciyu/)
-- [Почему офтальмологи не делают себе лазерную коррекцию?](/pochemu-okulisty-ne-delayut-sebe-lazernuyu-korrekciyu/)
+- [Почему офтальмологи не делают себе лазерную коррекцию?](/pochemu-oftalmologi-ne-delayut-lkz/)

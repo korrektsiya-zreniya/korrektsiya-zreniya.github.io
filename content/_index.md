@@ -17,7 +17,7 @@ keywords:
 
 Вам обещают идеальное зрение за несколько минут? Прежде чем соглашаться на операцию — узнайте **всю правду о рисках и последствиях**, о которых молчат в рекламе:
 
-- Почему **[офтальмологи носят очки](/pochemu-okulisty-ne-delayut-sebe-lazernuyu-korrekciyu/)**, а не делают себе LASIK или SMILE?
+- Почему **[офтальмологи носят очки](/pochemu-oftalmologi-ne-delayut-lkz/)**, а не делают себе LASIK или SMILE?
 - Какие **[необратимые осложнения](/oslozhneniya/)** могут проявиться через 10-20 лет?
 - Почему **[официальной статистики неудачных операций](/pravo/pochemu-minzdrav-ne-vvodit-klinicheskie-rekomendacii-lkz/)** не существует?
 - **[Реальные отзывы спустя годы](/otzyvy/lazernaya-korrekciya-zreniya-otzyvy-spustya-mnogo-let/)** — синдром сухого глаза, гало-эффекты и ухудшение зрения.

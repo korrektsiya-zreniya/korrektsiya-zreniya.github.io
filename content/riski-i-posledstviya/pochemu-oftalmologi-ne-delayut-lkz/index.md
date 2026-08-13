@@ -25,6 +25,7 @@ aliases:
   - /pochemu-vrachi-ne-delayut-sebe-i-rodstvennikam-lkz/
   - /pochemu-vrachi-ne-delayut-lazernuyu-korrekciyu-zreniya-sebe/
   - /pochemu-oftalmologi-hodyat-v-ochkah-i-ne-delayut-sebe-lasik/
+  - /pochemu-okulisty-ne-delayut-sebe-lazernuyu-korrekciyu/
 type: post
 ---
 

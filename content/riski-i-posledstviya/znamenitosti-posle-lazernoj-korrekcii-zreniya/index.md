@@ -86,5 +86,5 @@ type: post
 **Читайте также:**
 
 - [Смертельные случаи и суициды после LASIK](/otzyvy/colin-dorrian-tragediya-lasik/)
-- [Почему офтальмологи сами не делают себе лазерную коррекцию?](/riski-i-posledstviya/pochemu-vrachi-ne-delayut-sebe-lazernuyu-korrekciyu/)
+- [Почему офтальмологи сами не делают себе лазерную коррекцию?](/pochemu-oftalmologi-ne-delayut-lkz/)
 - [Научные исследования об осложнениях](/riski-i-posledstviya/nauchnye-issledovaniya-o-lazernoj-korrekczii-zreniya/)

@@ -244,3 +244,8 @@ SmilePro.Moscow — это дорогой сайт, агрессивный ма�
 - [SmilePro.Moscow — отзывы](/smilepro-moscow-otzyvy-korrekciya/)
 - [Директор клиники Пожарицкий М.Д.](/pozharitsky-md-otzyvy/)
 - [Врач Кокин — отзывы](/vrach-kokin-otzyvy/)
+
+<div class="related-block">
+**По теме:**
+- [Где делают SMILE PRO в Москве: клиники](/smile-pro-kliniki-v-moskve-gde-delayut/)
+</div>

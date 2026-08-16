@@ -20,7 +20,7 @@ aliases:
 slug: schwind-atos-smartsight-vs-zeiss-smile
 ---
 
-Когда патент Zeiss на технологию SMILE (удаление лентикулы через [микрорез](/riski-i-posledstviya/chto-budet-esli-dernut-glazom-vo-vremya-lasik/)) закончился, на рынок лазерной коррекции хлынули аналоги от других производителей.
+Когда патент Zeiss на технологию SMILE (удаление лентикулы через [микрорез](/riski-i-posledstviya/chto-budet-esli-dernut-glazom-vo-vremya-lazernoj-korrekcii/)) закончился, на рынок лазерной коррекции хлынули аналоги от других производителей.
 
 В борьбу за кошельки близоруких пациентов вступила немецкая компания **Schwind** со своим новейшим фемтосекундным лазером **ATOS** и маркетинговым названием операции **SmartSight**.
 

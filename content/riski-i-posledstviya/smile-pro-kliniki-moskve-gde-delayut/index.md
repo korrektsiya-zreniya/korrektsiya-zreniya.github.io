@@ -118,7 +118,10 @@ SMILE PRO — это не принципиально новая хирургич
 
 <div class="related-block">
 **Связанные расследования и материалы:**
-- [Smile Pro Москва — полное разоблачение клиники smilepro.moscow](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
+- [SMILE PRO в Санкт-Петербурге: клиники, лазеры и цены](/geografiya/smile-pro-kliniki-v-spb-gde-delayut/)
+- [SMILE PRO в Казани: клиники и лазер VisuMax 800](/geografiya/smile-pro-kliniki-v-kazani-gde-delayut/)
+- [SMILE PRO в Минске и Алматы: где делают за рубежом](/geografiya/smile-pro-kliniki-v-minske-i-almaty-gde-delayut/)
+- [Smile Pro Москва — разоблачение клиники на Зоологической 22 и сайта smilepro.moscow](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
 - [Smile Pro на Зоологической 22 — адрес, лицензия, юридическое лицо клиники](/smile-pro-zoologicheskaya-adres-licenziya/)
 - [Врач Кокин — отзывы, YouTube-канал и реальность](/vrach-kokin-otzyvy/)
 - [Директор Пожарицкий М.Д. — судебные дела и отзывы пациентов](/pozharitsky-md-otzyvy/)

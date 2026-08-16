@@ -9,6 +9,7 @@ description: "Список клиник лазерной коррекции зр
 
 ## Клиники лазерной коррекции зрения в Санкт-Петербург
 
+- 🔥 **[Где реально делают SMILE PRO в СПб: обзор клиник и лазеров VisuMax 800](/geografiya/smile-pro-kliniki-v-spb-gde-delayut/)**
 - [Санкт-Петербургский филиал МНТК «Микрохирургия глаза им. акад. С. Н. Федорова» Минздрава России](/sanktpeterburgskiy-filial-mntk-mikrohirurgiya-glaza-im-akad-s-n-fedorova-minzdrava-rossii/)
 - [Клиника офтальмологии им. В. В. Волкова. Военно-Медицинская Академия им. С. М. Кирова](/klinika-oftalmologii-im-v-v-volkova-voennomeditsinskaya-akademiya-im-s-m-kirova/)
 - [Клиника офтальмологии ПСПбГМУ](/klinika-oftalmologii-pspbgmu/)

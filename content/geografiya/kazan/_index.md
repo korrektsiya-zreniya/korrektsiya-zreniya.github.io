@@ -9,6 +9,7 @@ description: "Список клиник лазерной коррекции зр
 
 ## Клиники лазерной коррекции зрения в Казань
 
+- 🔥 **[Где реально делают SMILE PRO в Казани: клиника Корд, лазер VisuMax 800 и цены](/geografiya/smile-pro-kliniki-v-kazani-gde-delayut/)**
 - [Глазная клиника "Корд"](/glaznaya-klinika-kord/)
 - [Глазная клиника "Смотри" на Толстого](/glaznaya-klinika-smotri-na-tolstogo/)
 - [Глазная хирургия Расческов](/glaznaya-hirurgiya-rascheskov/)

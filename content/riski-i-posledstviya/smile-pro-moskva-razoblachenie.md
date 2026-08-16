@@ -248,4 +248,7 @@ SmilePro.Moscow — это дорогой сайт, агрессивный ма�
 <div class="related-block">
 **По теме:**
 - [Где делают SMILE PRO в Москве: клиники](/smile-pro-kliniki-v-moskve-gde-delayut/)
+- [Где делают SMILE PRO в Санкт-Петербурге](/geografiya/smile-pro-kliniki-v-spb-gde-delayut/)
+- [Где делают SMILE PRO в Казани](/geografiya/smile-pro-kliniki-v-kazani-gde-delayut/)
+- [Где делают SMILE PRO в Минске и Алматы](/geografiya/smile-pro-kliniki-v-minske-i-almaty-gde-delayut/)
 </div>

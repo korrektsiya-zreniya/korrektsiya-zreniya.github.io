@@ -58,7 +58,7 @@ keywords:
 
   {{< card text="Ночные глазные мази" img="/images/eye_ointment.webp"  link="/nochnye-glaznye-mazi-posle-lazernoj-korrekczii-zreniya" >}}
 
-  {{< card text="Непереносимость экранов" img="/images/screen_intolerance.webp"  link="/neperenosimost-ekranov-posle-lazernoj-korrekczii-zreniya" >}}
+  {{< card text="Непереносимость экранов" img="/images/screen_intolerance.webp"  link="/lazernaya-korrekciya-zreniya-i-kompyuter/" >}}
 
   {{< card text="Проблемы с фокусировкой" img="/images/focus_problems.webp"  link="/problemy-s-fokusirovkoj-posle-lazernoj-korrekczii-zreniya" >}}
 

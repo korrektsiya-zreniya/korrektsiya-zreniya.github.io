@@ -84,5 +84,5 @@ keywords:
 ## См. также
 
 - [Канал Lazerstop — пациент МНТК им. Фёдорова](/2025-04-08-kanal-lazerstop-paczient-mntk-mikrohirurgiya-glaza-im-fedorova/)
-- [Непереносимость экранов после ЛКЗ](/neperenosimost-ekranov-posle-lazernoj-korrekczii-zreniya/)
+- [Непереносимость экранов после ЛКЗ](/lazernaya-korrekciya-zreniya-i-kompyuter/)
 - [Усталость глаз после ЛКЗ](/ustalost-glaz-posle-lazernoj-korrekczii-zreniya/)

@@ -40,11 +40,11 @@ type: post
 
 > *"Я пошел на операцию, чтобы избавиться от очков. Теперь я ношу жесткие, дорогие и неудобные линзы, чтобы просто видеть мир не в тройном экземпляре."* — отзыв пациента.
 
-<div class="related-block">
+## Связанные расследования и материалы
+
 **Важно по теме:**
 - [Двоение после лазерной коррекции](/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii/)
 - [Белые буквы двоятся — гостинг](/belye-bukvy-dvoyatsya-ghosting-posle-lasik/)
 - [Двоение и засветы днём после ЛКЗ](/dvoenie-i-zasvety-dnem-posle-lkz/)
 - [Двоение в склеральных линзах](/dvoenie-v-skleralnyh-linzah-posle-lkz/)
 - [Старберсты и вертикальное двоение](/starburst-i-vertikalnoe-dvoenie/)
-</div>

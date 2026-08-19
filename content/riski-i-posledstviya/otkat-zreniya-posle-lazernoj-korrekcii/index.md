@@ -67,7 +67,8 @@ slug: otkat-zreniya-posle-lazernoj-korrekcii
 
 Счетчик [долговременных последствий ЛАСИК](/oslozhneniya/dolgosrochnye-posledstviya-lasik-5-10-20-let/) тикает для каждого, и вопрос **"через сколько падает зрение"** сменяется вопросом "какой толщины очки мне снова придется носить на своей изуродованной роговице".
 
-<div class="related-block">
+## Связанные расследования и материалы
+
 **Важно по теме:**
 - [Почему после ЛКЗ падает зрение](/pochemu-posle-lkz-padaet-zrenie-regress/)
 - [Регресс зрения после LASIK](/regress-zreniya-posle-lasik/)
@@ -75,4 +76,3 @@ slug: otkat-zreniya-posle-lazernoj-korrekcii
 - [Регресс через 5 лет после ЛКЗ](/regress-cherez-5-let-posle-lkz/)
 - [Падение зрения после коррекции — регресс](/padenie-zreniya-posle-lazernoj-korrekcii-regress/)
 - [Сделал коррекцию — зрение снова упало: в чём ошиблись врачи](/zrenie-snova-upalo-posle-lkz/)
-</div>

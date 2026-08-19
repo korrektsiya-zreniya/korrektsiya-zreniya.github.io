@@ -92,7 +92,8 @@ slug: pochemu-posle-lkz-padaet-zrenie-regress
 
 
 **Частый спутник регресса — двоение:** [двоится в глазах после лазерной коррекции](/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii/).
-<div class="related-block">
+## Связанные расследования и материалы
+
 **Важно по теме:**
 - [Регресс зрения после LASIK](/regress-zreniya-posle-lasik/)
 - [Регресс зрения после ЛКЗ](/regress-zreniya-posle-lkz/)
@@ -101,4 +102,3 @@ slug: pochemu-posle-lkz-padaet-zrenie-regress
 - [Падение зрения после коррекции — регресс](/padenie-zreniya-posle-lazernoj-korrekcii-regress/)
 - [Зрение упало через месяц после ЛКЗ](/zrenie-upalo-cherez-mesyac-posle-lkz/)
 - [Сделал коррекцию — зрение снова упало: в чём ошиблись врачи](/zrenie-snova-upalo-posle-lkz/)
-</div>

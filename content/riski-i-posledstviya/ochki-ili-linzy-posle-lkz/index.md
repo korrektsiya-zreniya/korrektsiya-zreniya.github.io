@@ -121,11 +121,11 @@ aliases: []
 
 ---
 
-<div class="related-block">
+## Связанные расследования и материалы
+
 **Важно по теме:**
 - [Очки после лазерной коррекции: когда и какие](/ochki-posle-lazernoj-korrekczii-zreniya/)
 - [Можно ли носить линзы после лазерной коррекции](/mozhno-li-nosit-linzy-posle-lazernoj-korrekcii-zreniya/)
 - [Почему после лазерной коррекции нельзя носить линзы](/pochemu-posle-lazernoj-korrekcii-nelzya-nosit-linzy/)
 - [Сухой глаз после ЛКЗ: причины и последствия](/suhoj-glaz-posle-lkz/)
 - [Регресс после лазерной коррекции зрения](/regress-posle-lazernoj-korrekczii-zreniya/)
-</div>

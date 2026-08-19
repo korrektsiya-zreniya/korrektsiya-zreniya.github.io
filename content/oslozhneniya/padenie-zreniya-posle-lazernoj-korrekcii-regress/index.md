@@ -71,11 +71,11 @@ type: post
 
 Не ждите вечных чудес — и помните, что любой поход в операционную несет за собой [риски сухого глаза, оптических гало и фатальных искажений](/pobochnye-effekty/nochnoe-zrenie-posle-lazernoj-korrekczii/).
 
-<div class="related-block">
+## Связанные расследования и материалы
+
 **Важно по теме:**
 - [Почему после ЛКЗ падает зрение](/pochemu-posle-lkz-padaet-zrenie-regress/)
 - [Регресс зрения после LASIK](/regress-zreniya-posle-lasik/)
 - [Регресс зрения после ЛКЗ](/regress-zreniya-posle-lkz/)
 - [Регресс через 5 лет после ЛКЗ](/regress-cherez-5-let-posle-lkz/)
 - [Откат зрения после лазерной коррекции](/otkat-zreniya-posle-lazernoj-korrekcii/)
-</div>

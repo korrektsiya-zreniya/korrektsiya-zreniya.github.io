@@ -67,7 +67,6 @@ slug: fakichnye-linzy-alternativa-lazernoj-korrekcii
 
 _Читайте также: [Замена хрусталика или лазер: В чем разница?](/metody-lecheniya/zamena-hrustalika-posle-lazernoj-korrekcii/)_
 
-<div class="related-block">
-**По теме:**
+## Связанные расследования и материалы
+
 - [Лазерная коррекция или линзы: что безопаснее](/lazernaya-korrekciya-ili-linzy-bezopasnee/)
-</div>

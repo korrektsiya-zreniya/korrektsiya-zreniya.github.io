@@ -120,7 +120,8 @@ _Читайте также: [Почему после операции расши
 
 
 **Если зрение на этом фоне падает:** [почему после лазерной коррекции падает зрение](/pochemu-posle-lkz-padaet-zrenie-regress/).
-<div class="related-block">
+## Связанные расследования и материалы
+
 **Важно по теме:**
 - [Гостинг и двоение после LASIK](/ghosting-dvoenie-posle-lasik/)
 - [Белые буквы двоятся — гостинг](/belye-bukvy-dvoyatsya-ghosting-posle-lasik/)
@@ -130,4 +131,3 @@ _Читайте также: [Почему после операции расши
 - [Двоение через год после ЛКЗ](/dvoenie-cherez-god-posle-lazernoj-korrekcii/)
 - [Двоение после SMILE / SMILE PRO](/smile-posledstviya-i-oslozhneniya/)
 - [Двоение после ФРК (PRK)](/dvoenie-posle-frk-prk/)
-</div>

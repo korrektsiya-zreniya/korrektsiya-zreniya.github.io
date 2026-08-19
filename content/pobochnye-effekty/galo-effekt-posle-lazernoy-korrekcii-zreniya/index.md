@@ -121,7 +121,6 @@ type: post
 - [Глэр после лазерной коррекции](/gler-posle-lazernoj-korrekcii-zreniya/)
 - [Ореолы и гало](/nochnoe-zrenie-posle-lazernoj-korrekczii/)
 
-<div class="related-block">
-**По теме:**
+## Связанные расследования и материалы
+
 - [Когда пройдут блики после ЛКЗ: сроки](/kogda-projdut-bliki-posle-lkz/)
-</div>

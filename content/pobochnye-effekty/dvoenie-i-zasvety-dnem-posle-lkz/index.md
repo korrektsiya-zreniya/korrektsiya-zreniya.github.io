@@ -132,11 +132,11 @@ type: post
 
 Обсудить свой случай, получить поддержку и реальные советы от людей, прошедших через те же проблемы, можно в нашем телеграм-чате пострадавших: [@lasik_chat](https://t.me/lasik_chat). Мы не продаём операции — мы помогаем разобраться в ситуации.
 
-<div class="related-block">
+## Связанные расследования и материалы
+
 **Важно по теме:**
 - [Двоение после лазерной коррекции](/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii/)
 - [Гостинг и двоение после LASIK](/ghosting-dvoenie-posle-lasik/)
 - [Белые буквы двоятся — гостинг](/belye-bukvy-dvoyatsya-ghosting-posle-lasik/)
 - [Двоение в склеральных линзах](/dvoenie-v-skleralnyh-linzah-posle-lkz/)
 - [Старберсты и вертикальное двоение](/starburst-i-vertikalnoe-dvoenie/)
-</div>

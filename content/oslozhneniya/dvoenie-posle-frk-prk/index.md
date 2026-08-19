@@ -127,11 +127,11 @@ slug: dvoenie-posle-frk-prk
 - 🔗 [Всё о двоении после LASIK](/ghosting-dvoenie-posle-lasik/)
 - 🔗 [Больно ли делать лазерную коррекцию](/bolno-li-delat-lazernuyu-korrekciyu-zreniya/)
 
-<div class="related-block">
+## Связанные расследования и материалы
+
 **Важно по теме:**
 - [Двоение после лазерной коррекции](/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii/)
 - [Двоение через год после ЛКЗ](/dvoenie-cherez-god-posle-lazernoj-korrekcii/)
 - [Двоение после SMILE / SMILE PRO](/smile-posledstviya-i-oslozhneniya/)
 - [Двоение и засветы днём после ЛКЗ](/dvoenie-i-zasvety-dnem-posle-lkz/)
 - [Гостинг и двоение после LASIK](/ghosting-dvoenie-posle-lasik/)
-</div>

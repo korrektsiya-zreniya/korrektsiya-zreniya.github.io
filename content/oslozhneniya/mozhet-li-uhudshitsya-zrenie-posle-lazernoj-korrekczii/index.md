@@ -133,7 +133,8 @@ type: post
 - [Регресс зрения после LASIK](/regress-zreniya-posle-lasik/)
 - [Эктазия роговицы](/ektaziya-rogovicy-posle-lazernoj-korrekczii-zreniya/)
 
-<div class="related-block">
+## Связанные расследования и материалы
+
 **Важно по теме:**
 - [Почему после ЛКЗ падает зрение](/pochemu-posle-lkz-padaet-zrenie-regress/)
 - [Зрение упало через месяц после ЛКЗ](/zrenie-upalo-cherez-mesyac-posle-lkz/)
@@ -141,4 +142,3 @@ type: post
 - [Откат зрения после лазерной коррекции](/otkat-zreniya-posle-lazernoj-korrekcii/)
 - [Регресс через 5 лет после ЛКЗ](/regress-cherez-5-let-posle-lkz/)
 - [Сделал коррекцию — зрение снова упало: в чём ошиблись врачи](/zrenie-snova-upalo-posle-lkz/)
-</div>

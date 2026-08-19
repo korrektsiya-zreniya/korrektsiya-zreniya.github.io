@@ -106,7 +106,6 @@ keywords:
 
 > Опыт людей с хроническим ССГ после ЛКЗ — https://t.me/lasik_chat
 
-<div class="related-block">
-**По теме:**
+## Связанные расследования и материалы
+
 - [Через сколько можно работать после ЛКЗ](/rabota-posle-lazernoj-korrekcii/)
-</div>

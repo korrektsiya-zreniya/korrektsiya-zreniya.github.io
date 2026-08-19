@@ -93,7 +93,7 @@ tags:
 
 **Связанные страницы:**
 - 🔗 [Клиника глазных болезней на Зоологической, 22 — все отзывы](/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
-- 🔗 [SmilePro.Moscow — разбор клиники](/smilepro-moscow-otzyvy-korrekciya/)
+- 🔗 [SmilePro.Moscow — разбор клиники](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
 - 🔗 [Пожарицкий М.Д. — угрозы пациентам](/pozharitsky-md-otzyvy/)
 - 🔗 [Программист Сбербанка — полная история](/programmist-sberbank-lazernaya-korrekciya/)
 
@@ -109,6 +109,6 @@ tags:
 [Адрес, лицензия и юрлицо клиники — справочник](/smile-pro-zoologicheskaya-adres-licenziya/)
 
 - [Клиника глазных болезней на Зоологической, 22](/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
-- [SmilePro.Moscow — отзывы](/smilepro-moscow-otzyvy-korrekciya/)
+- [SmilePro.Moscow — отзывы](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
 - [Директор клиники Пожарицкий М.Д.](/pozharitsky-md-otzyvy/)
 - [Smile Pro Москва — наш обзор](/smile-pro-moskva-smilepro-moscow-razoblachenie/)

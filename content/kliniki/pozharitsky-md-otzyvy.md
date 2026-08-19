@@ -142,7 +142,7 @@ tags:
 **Связанные страницы:**
 - 🔗 [Клиника глазных болезней на Зоологической — все отзывы](/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 - 🔗 [Врач Кокин — отзывы и правда](/vrach-kokin-otzyvy/)
-- 🔗 [SmilePro.Moscow — разбор клиники](/smilepro-moscow-otzyvy-korrekciya/)
+- 🔗 [SmilePro.Moscow — разбор клиники](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
 - 🔗 [Программист Сбербанка — полная история](/programmist-sberbank-lazernaya-korrekciya/)
 - 🔗 [Уголовное дело за отзыв о лазерной коррекции](/sudebnye-dela/ugolovnoe-delo-za-otzyv-o-lazernoj-korrekcii/)
 
@@ -158,6 +158,6 @@ tags:
 [Адрес, лицензия и юрлицо клиники — справочник](/smile-pro-zoologicheskaya-adres-licenziya/)
 
 - [Клиника глазных болезней на Зоологической, 22](/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
-- [SmilePro.Moscow — отзывы](/smilepro-moscow-otzyvy-korrekciya/)
+- [SmilePro.Moscow — отзывы](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
 - [Врач Кокин — отзывы](/vrach-kokin-otzyvy/)
 - [Smile Pro Москва — наш обзор](/smile-pro-moskva-smilepro-moscow-razoblachenie/)

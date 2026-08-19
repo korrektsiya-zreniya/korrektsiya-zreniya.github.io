@@ -125,7 +125,7 @@ SMILE PRO — это не принципиально новая хирургич
 - [Smile Pro на Зоологической 22 — адрес, лицензия, юридическое лицо клиники](/smile-pro-zoologicheskaya-adres-licenziya/)
 - [Врач Кокин — отзывы, YouTube-канал и реальность](/vrach-kokin-otzyvy/)
 - [Директор Пожарицкий М.Д. — судебные дела и отзывы пациентов](/pozharitsky-md-otzyvy/)
-- [Сколько на самом деле стоит SMILE PRO в России](/skolko-stoit-smile-pro-smajl-pro-stoimost/)
+- [Сколько на самом деле стоит SMILE PRO в России](/smile-vs-smile-pro-sravnenie/)
 - [Последствия и осложнения после операции SMILE](/smile-posledstviya-i-oslozhneniya/)
 </div>
 

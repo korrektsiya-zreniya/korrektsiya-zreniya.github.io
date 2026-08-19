@@ -74,7 +74,7 @@ keywords:
 **Все материалы о клинике:**
 
 - [Клиника глазных болезней на Зоологической, 22 — отзывы пациентов](/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
-- [SmilePro.Moscow — отзывы о коррекции, кейс программиста Сбербанка](/smilepro-moscow-otzyvy-korrekciya/)
+- [SmilePro.Moscow — отзывы о коррекции, кейс программиста Сбербанка](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
 - [Пожарицкий М.Д. — отзывы пациентов](/pozharitsky-md-otzyvy/)
 - [Врач Кокин — отзывы о работе](/vrach-kokin-otzyvy/)
 - [Smile Pro Москва — разоблачение и факты](/smile-pro-moskva-smilepro-moscow-razoblachenie/)

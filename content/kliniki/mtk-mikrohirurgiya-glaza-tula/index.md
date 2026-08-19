@@ -85,6 +85,6 @@ keywords:
 ## Связанные материалы
 
 - 🔗 [10 причин НЕ делать лазерную коррекцию](/10-prichin-ne-delat-lazernuyu-korrekciyu-zreniya/)
-- 🔗 [SMILE PRO — почему не стоит переплачивать](/stoit-li-pereplachivat-za-smile-pro/)
+- 🔗 [SMILE PRO — почему не стоит переплачивать](/smile-vs-smile-pro-sravnenie/)
 - 🔗 [Судебные дела по лазерной коррекции](/sudebnye-dela/)
 - 🔗 [Чат пострадавших от ЛКЗ в Telegram](https://t.me/lasik_chat)

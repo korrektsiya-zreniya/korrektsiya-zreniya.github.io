@@ -105,8 +105,8 @@ tags:
 
 **Связанные страницы:**
 - 🔗 [Клиника глазных болезней на Зоологической — все отзывы](/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
-- 🔗 [SmilePro.Moscow — разбор клиники](/smilepro-moscow-otzyvy-korrekciya/)
+- 🔗 [SmilePro.Moscow — разбор клиники](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
 - 🔗 [Врач Кокин — отзывы и правда](/vrach-kokin-otzyvy/)
 - 🔗 [Пожарицкий М.Д. — угрозы пациентам](/pozharitsky-md-otzyvy/)
 - 🔗 [Стоит ли делать коррекцию при минус 2,5](/stoit-li-delat-lazernuyu-korrekciyu-pri-minus-2-5/)
-- 🔗 [Почему не стоит переплачивать за SMILE PRO](/stoit-li-pereplachivat-za-smile-pro/)
+- 🔗 [Почему не стоит переплачивать за SMILE PRO](/smile-vs-smile-pro-sravnenie/)

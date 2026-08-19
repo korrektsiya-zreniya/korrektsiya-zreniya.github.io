@@ -55,7 +55,7 @@ keywords:
 
 ### 9. Широкий выбор методов
 
-LASIK, Femto-LASIK, SMILE, SMILE PRO, ФРК, TransPRK — можно выбрать подходящий вариант. Сравнение методов — в разделе [SMILE или SMILE PRO](/otzyvy/smile-ili-smile-pro/).
+LASIK, Femto-LASIK, SMILE, SMILE PRO, ФРК, TransPRK — можно выбрать подходящий вариант. Сравнение методов — в разделе [SMILE или SMILE PRO](/smile-vs-smile-pro-sravnenie/).
 
 ### 10. Высокая удовлетворённость (по данным клиник)
 

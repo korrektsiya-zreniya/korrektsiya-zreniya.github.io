@@ -160,7 +160,7 @@ keywords:
 <div class="related-block">
 **Читайте также:**
 - [Почему офтальмологи сами ходят в очках и не делают коррекцию](/pochemu-oftalmologi-ne-delayut-lkz/)
-- [SMILE PRO — почему не стоит переплачивать за маркетинг](/stoit-li-pereplachivat-za-smile-pro/)
+- [SMILE PRO — почему не стоит переплачивать за маркетинг](/smile-vs-smile-pro-sravnenie/)
 - [Реальные риски и побочные эффекты лазерных операций](/riski-i-posledstviya/)
 - [Чат пострадавших от офтальмологических манипуляций в Telegram](https://t.me/lasik_chat)
 </div>

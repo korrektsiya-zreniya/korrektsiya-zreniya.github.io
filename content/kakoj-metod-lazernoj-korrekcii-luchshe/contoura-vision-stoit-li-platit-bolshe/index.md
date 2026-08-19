@@ -140,6 +140,6 @@ Wavefront-optimized LASIK (аберрационно-нейтральный, пр
 
 ## Другие статьи раздела
 
-- [FemtoLASIK vs SMILE: сравнение методик](/kakoj-metod-lazernoj-korrekcii-luchshe/femtolasik-vs-smile-sravnenie/)
+- [FemtoLASIK vs SMILE: сравнение методик](/smile-vs-smile-pro-sravnenie/)
 - [ФРК или LASIK: что безопаснее](/kakoj-metod-lazernoj-korrekcii-luchshe/frk-vs-lasik-chto-bezopasnee/)
 - [LASIK vs FemtoLASIK: в чём разница](/kakoj-metod-lazernoj-korrekcii-luchshe/lasik-vs-femtolasik-raznica/)

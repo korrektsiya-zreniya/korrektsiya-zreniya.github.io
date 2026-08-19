@@ -95,5 +95,5 @@ tags:
 - [Почему после операции нельзя носить линзы](/oslozhneniya/pochemu-posle-lazernoj-korrekcii-nelzya-nosit-linzy/)
 - [Почему офтальмологи не делают лазерную коррекцию себе](/pochemu-oftalmologi-ne-delayut-lazernuyu-korrekciyu-sebe/)
 
-- [Реальные отзывы о реабилитации SMILE Pro](/smile-pro-reabilitacziya-otzyvy/)
+- [Реальные отзывы о реабилитации SMILE Pro](/smile-posledstviya-i-oslozhneniya/)
 - [Мушки в глазах после операции](/posledstviya-posle-lazernoj-korrekczi/)

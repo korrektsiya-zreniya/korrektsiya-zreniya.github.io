@@ -65,7 +65,7 @@ description: "Список клиник лазерной коррекции зр
 
 ## Обзоры клиник в Москва
 
-- [SmilePro.Moscow](/smilepro-moscow-otzyvy-korrekciya/)
+- [SmilePro.Moscow](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
 - [«Глазная клиника доктора Беликовой» на Буденного](/glaznaya-klinika-doktora-belikovoy-na-budennogo/)
 - [«Глазная клиника доктора Беликовой» на Поклонной](/glaznaya-klinika-doktora-belikovoy-na-poklonnoy/)
 - [«МедлайН Сервис» Текстильщики](/medlayn-servis-tekstilschiki/)

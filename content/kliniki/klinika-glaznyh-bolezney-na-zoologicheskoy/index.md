@@ -74,7 +74,7 @@ aliases:
 - Фемтосекундный лазер **Carl Zeiss VisuMax 800** (SMILE PRO)
 - Диагностическое оборудование для предоперационного обследования
 
-**Важно:** сам по себе VisuMax 800 не гарантирует качественный результат. Исход операции на 70% зависит от рук хирурга и на 30% от оборудования. Подробнее — в статье **[SMILE PRO — почему не стоит переплачивать](/stoit-li-pereplachivat-za-smile-pro/)**.
+**Важно:** сам по себе VisuMax 800 не гарантирует качественный результат. Исход операции на 70% зависит от рук хирурга и на 30% от оборудования. Подробнее — в статье **[SMILE PRO — почему не стоит переплачивать](/smile-vs-smile-pro-sravnenie/)**.
 
 ---
 
@@ -109,8 +109,8 @@ aliases:
 - 🔗 **[Программист Сбербанка: полная история](/programmist-sberbank-lazernaya-korrekciya/)**
 - 🔗 **[Врач Кокин — вся правда](/vrach-kokin-otzyvy/)**
 - 🔗 **[Пожарицкий М.Д. — угрозы пациентам](/pozharitsky-md-otzyvy/)**
-- 🔗 **[SmilePro.Moscow — разбор клиники](/smilepro-moscow-otzyvy-korrekciya/)**
-- 🔗 **[SMILE PRO — почему не стоит переплачивать](/stoit-li-pereplachivat-za-smile-pro/)**
+- 🔗 **[SmilePro.Moscow — разбор клиники](/smile-pro-moskva-smilepro-moscow-razoblachenie/)**
+- 🔗 **[SMILE PRO — почему не стоит переплачивать](/smile-vs-smile-pro-sravnenie/)**
 - 🔗 **[Независимый чат пациентов](https://t.me/lasik_chat)**
 
 
@@ -124,7 +124,7 @@ aliases:
 [Как проверить клинику перед операцией — руководство](/klinika-glaznyh-bolezney-moskva-proverka/)
 [Адрес, лицензия и юрлицо клиники — справочник](/smile-pro-zoologicheskaya-adres-licenziya/)
 
-- [SmilePro.Moscow — отзывы](/smilepro-moscow-otzyvy-korrekciya/)
+- [SmilePro.Moscow — отзывы](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
 - [Директор клиники Пожарицкий М.Д.](/pozharitsky-md-otzyvy/)
 - [Врач Кокин — отзывы](/vrach-kokin-otzyvy/)
 - [Smile Pro Москва — наш обзор](/smile-pro-moskva-smilepro-moscow-razoblachenie/)

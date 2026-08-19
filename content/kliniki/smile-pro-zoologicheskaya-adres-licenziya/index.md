@@ -122,7 +122,7 @@ aliases: []
 - [Клиника глазных болезней на Зоологической, 22 — отзывы](/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 - [Директор клиники Пожарицкий М.Д. — отзывы и стиль общения](/pozharitsky-md-otzyvy/)
 - [Врач Кокин — YouTube-блогер и офтальмолог](/vrach-kokin-otzyvy/)
-- [SmilePro.Moscow — разбор клиники](/smilepro-moscow-otzyvy-korrekciya/)
+- [SmilePro.Moscow — разбор клиники](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
 - [Smile Pro Москва — наш обзор](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
 
 ---

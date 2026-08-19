@@ -64,7 +64,7 @@ ATOS — ответ Schwind на VisuMax. Частота: до 4 МГц. Исп�
 
 Ответ зависит от того, какую операцию вы выбрали:
 
-- **Для SMILE / SMILE PRO:** только VisuMax 500/800. Если клиника предлагает «SMILE» на другом лазере — это обман. Подробнее о технологии — в статье [SMILE или SMILE PRO](/otzyvy/smile-ili-smile-pro/).
+- **Для SMILE / SMILE PRO:** только VisuMax 500/800. Если клиника предлагает «SMILE» на другом лазере — это обман. Подробнее о технологии — в статье [SMILE или SMILE PRO](/smile-vs-smile-pro-sravnenie/).
 - **Для LASIK:** VisuMax, IntraLase, Femto LDV — все формируют лоскут приемлемого качества. Разница для пациента минимальна.
 - **SmartSight:** Schwind ATOS.
 

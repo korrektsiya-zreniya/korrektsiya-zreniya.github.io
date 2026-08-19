@@ -141,7 +141,7 @@ Eye-Tracker способен отслеживать повороты глазн�
 
 <div class="related-block">
 **Связанные расследования и материалы:**
-- [Потеря вакуума (Suction Loss) при операции SMILE: риски и протоколы](/oslozhneniya/poterya-vakuuma-suction-loss-pri-smile/)
+- [Потеря вакуума (Suction Loss) при операции SMILE: риски и протоколы](/smile-posledstviya-i-oslozhneniya/)
 - [Аберрации высшего порядка после лазерной коррекции: кома, двоение, гало](/oslozhneniya/aberraczii-vysshego-poryadka-posle-lazernoj-korrekczii/)
 - [Индуцированный астигматизм после ЛКЗ: почему его нельзя исправить очками](/oslozhneniya/inducirovannyj-astigmatizm-posle-lazernoy-korrekcii/)
 - [Что происходит, если хирург нажал кнопку не так: анатомия ошибок](/riski-i-posledstviya/lkz-hirurgi-podnimayut-flep-i-nazhimayut-knopku/)

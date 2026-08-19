@@ -190,7 +190,7 @@ SMILE Pro даёт меньше сухости, чем FemtoLASIK или LASIK �
 
 ## Другие статьи раздела
 
-- [FemtoLASIK vs SMILE: сравнение методик](/kakoj-metod-lazernoj-korrekcii-luchshe/femtolasik-vs-smile-sravnenie/)
+- [FemtoLASIK vs SMILE: сравнение методик](/smile-vs-smile-pro-sravnenie/)
 - [Contoura Vision — стоит ли платить больше](/kakoj-metod-lazernoj-korrekcii-luchshe/contoura-vision-stoit-li-platit-bolshe/)
 - [LASIK vs FemtoLASIK: в чём разница](/kakoj-metod-lazernoj-korrekcii-luchshe/lasik-vs-femtolasik-raznica/)
 - [Сколько стоит лазерная коррекция зрения](/kakoj-metod-lazernoj-korrekcii-luchshe/skolko-stoit-korrekciya-zreniya/)

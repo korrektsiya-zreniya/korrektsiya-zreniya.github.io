@@ -1,11 +1,13 @@
 ---
 title: "Smile Pro Москва — вся правда о клинике smilepro.moscow: отзывы, цены, разоблачение"
 slug: "smile-pro-moskva-smilepro-moscow-razoblachenie"
-date: 2026-06-16T00:00:00+03:00
+date: 2026-06-16T19:45:00+03:00
 draft: false
-description: "Smile Pro Москва — реальные отзывы о клинике smilepro.moscow. Цены, врачи Кокин и Пожарицкий, последствия SMILE PRO. Почему сайт smilepro.moscow вводит в заблуждение."
+description: "Smile Pro Москва — реальные отзывы о клинике smilepro.moscow на Зоологической 22. Цены, врачи Кокин и Пожарицкий, судебные риски, почему сайт smilepro.moscow вводит в заблуждение."
 aliases:
   - /smile-pro-moskva-smilepro-moscow-razoblachenie/
+  - /smile-pro-moskva-smilepro-moscow-razoblachenie/
+  - /kliniki/smilepro-moscow/
 tags:
   - smile-pro
   - kliniki
@@ -23,11 +25,10 @@ keywords:
   - smilepro москва обман
   - smile pro москва клиника отзывы пациентов
   - smilepro moscow правда
-  - smile pro москва отзывы 2025
-  - smile pro москва цены 2025
-  - smilepro moscow официальный сайт
-  - smile pro зоологическая 22 адрес
-  - клиника глазных болезней реквизиты
+  - smile pro зоологическая 22 отзывы
+  - доктор кокин отзывы
+  - профессор пожарицкий отзывы
+  - клиника глазных болезней реквизиты егрюл
 ---
 
 Вы набираете в поиске «**Smile Pro Москва**» или «**smilepro.moscow**» и попадаете на сайт, обещающий идеальное зрение за 9 секунд с восстановлением за 1 день. Но между сайтом и реальностью — пропасть. Разбираем факты, которые клиника не покажет на лендинге.
@@ -208,7 +209,7 @@ keywords:
 - Складки кэпа, децентрация, неполная экстракция лентикулы — специфические осложнения именно SMILE
 - При осложнениях SMILE переделать сложнее, чем LASIK — нужна конверсия в Femto-LASIK или PRK
 
-🔗 Подробнее: **[SMILE или SMILE PRO — почему не стоит переплачивать](/smile-ili-smile-pro/)**
+🔗 Подробнее: **[SMILE или SMILE PRO — почему не стоит переплачивать](/smile-vs-smile-pro-sravnenie/)**
 
 ---
 
@@ -226,7 +227,7 @@ SmilePro.Moscow — это дорогой сайт, агрессивный ма�
 - 🔗 [Пожарицкий М.Д. — директор клиники, угрозы и оскорбления пациентов](/pozharitsky-md-otzyvy/)
 - 🔗 [Врач Кокин — YouTube-блогер или хирург?](/vrach-kokin-otzyvy/)
 - 🔗 [Клиника глазных болезней на Зоологической — полный обзор](/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
-- 🔗 [SMILE PRO — почему не стоит переплачивать](/stoit-li-pereplachivat-za-smile-pro/)
+- 🔗 [SMILE PRO — почему не стоит переплачивать](/smile-vs-smile-pro-sravnenie/)
 - 🔗 [Независимый чат пациентов в Telegram](https://t.me/lasik_chat) — реальные истории без модерации
 
 
@@ -241,7 +242,7 @@ SmilePro.Moscow — это дорогой сайт, агрессивный ма�
 [Адрес, лицензия и юрлицо клиники — справочник](/smile-pro-zoologicheskaya-adres-licenziya/)
 
 - [Клиника глазных болезней на Зоологической, 22](/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
-- [SmilePro.Moscow — отзывы](/smilepro-moscow-otzyvy-korrekciya/)
+- [SmilePro.Moscow — отзывы](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
 - [Директор клиники Пожарицкий М.Д.](/pozharitsky-md-otzyvy/)
 - [Врач Кокин — отзывы](/vrach-kokin-otzyvy/)
 

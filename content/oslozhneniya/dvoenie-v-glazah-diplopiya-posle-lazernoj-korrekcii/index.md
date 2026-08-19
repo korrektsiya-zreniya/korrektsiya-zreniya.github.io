@@ -128,6 +128,6 @@ _Читайте также: [Почему после операции расши
 - [Двоение в склеральных линзах](/dvoenie-v-skleralnyh-linzah-posle-lkz/)
 - [Старберсты и вертикальное двоение](/starburst-i-vertikalnoe-dvoenie/)
 - [Двоение через год после ЛКЗ](/dvoenie-cherez-god-posle-lazernoj-korrekcii/)
-- [Двоение после SMILE / SMILE PRO](/dvoenie-posle-smile-smile-pro/)
+- [Двоение после SMILE / SMILE PRO](/smile-posledstviya-i-oslozhneniya/)
 - [Двоение после ФРК (PRK)](/dvoenie-posle-frk-prk/)
 </div>

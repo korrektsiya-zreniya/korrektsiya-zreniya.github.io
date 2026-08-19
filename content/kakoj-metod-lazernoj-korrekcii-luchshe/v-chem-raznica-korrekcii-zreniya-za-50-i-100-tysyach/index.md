@@ -49,7 +49,7 @@ type: post
 | Contoura Vision | 120–180 тыс. ₽ | Для узкой группы: при сложном астигматизме или реоперации. Массовому пациенту — переплата |
 | SMILE PRO | 140–200 тыс. ₽ | Маркетинговое позиционирование: отдельные клинические улучшения, но разница с обычным SMILE невелика |
 
-Ключевой момент: **дорогой метод ≠ более безопасный**. Как мы разбирали в статье [FemtoLASIK vs SMILE: сравнение методик](/kakoj-metod-lazernoj-korrekcii-luchshe/femtolasik-vs-smile-sravnenie/), SMILE при высоких минусах может давать даже меньшую остаточную строку (RSB), чем FemtoLASIK. А [Contoura Vision](/kakoj-metod-lazernoj-korrekcii-luchshe/contoura-vision-stoit-li-platit-bolshe/) при простой миопии — просто переплата.
+Ключевой момент: **дорогой метод ≠ более безопасный**. Как мы разбирали в статье [FemtoLASIK vs SMILE: сравнение методик](/smile-vs-smile-pro-sravnenie/), SMILE при высоких минусах может давать даже меньшую остаточную строку (RSB), чем FemtoLASIK. А [Contoura Vision](/kakoj-metod-lazernoj-korrekcii-luchshe/contoura-vision-stoit-li-platit-bolshe/) при простой миопии — просто переплата.
 
 ### 2. Оборудование: старый лазер vs новый
 
@@ -204,7 +204,7 @@ type: post
 
 Альтернативные точки зрения на выбор метода — в статьях раздела:
 - [Lasik vs FemtoLASIK: разница](/kakoj-metod-lazernoj-korrekcii-luchshe/lasik-vs-femtolasik-raznica/)
-- [FemtoLASIK vs SMILE: сравнение](/kakoj-metod-lazernoj-korrekcii-luchshe/femtolasik-vs-smile-sravnenie/)
+- [FemtoLASIK vs SMILE: сравнение](/smile-vs-smile-pro-sravnenie/)
 - [Contoura Vision — стоит ли платить больше](/kakoj-metod-lazernoj-korrekcii-luchshe/contoura-vision-stoit-li-platit-bolshe/)
 - [Коррекция зрения при высоком минусе](/kakoj-metod-lazernoj-korrekcii-luchshe/vysokij-minus-korrekciya/)
 - [Выбор хирурга ЛКЗ](/faq/kak-vybrat-hirurga-lkz/)

@@ -56,7 +56,7 @@ keywords:
 
 **Если клиника в СПб предлагает ТОЛЬКО SMILE PRO** — это не про ваше зрение, это про их бизнес. Ищите клинику, где вам предложат выбор.
 
-🔗 Подробнее: [SMILE или SMILE PRO — разница и риски](/smile-ili-smile-pro/)
+🔗 Подробнее: [SMILE или SMILE PRO — разница и риски](/smile-vs-smile-pro-sravnenie/)
 
 ---
 
@@ -76,4 +76,4 @@ SMILE PRO в СПб — актуальный вопрос. Формулируй�
 
 🔗 [Чат пострадавших от ЛКЗ в Telegram](https://t.me/lasik_chat)
 - 🔗 [SMILE PRO — все риски](/smile-pro-korrekciya-zreniya-otzyvy-cena-riski/)
-- 🔗 [Сколько стоит SMILE PRO](/skolko-stoit-smile-pro-smajl-pro-stoimost/)
+- 🔗 [Сколько стоит SMILE PRO](/smile-vs-smile-pro-sravnenie/)

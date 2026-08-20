@@ -1,6 +1,6 @@
 ---
 title: "Форум «Все о глазах» — лохотрон и обман: отзывы пациентов, хамство врачей и скрытые риски ЛКЗ"
-slug: "forum-vseoglazah-ru-otzyvy-pravda-o-moderatopah"
+slug: "forum-vseoglazah-ru-lohotron-obman-otzyvy"
 description: "Форум «Все о глазах» (forum.vseoglazah.ru) — лохотрон и обман. Реальные отзывы пациентов, цензура, хамство врачей-модераторов и сокрытие тяжелых осложнений лазерной коррекции зрения."
 date: 2026-08-20T23:00:00+03:00
 draft: false
@@ -28,7 +28,9 @@ keywords:
 aliases:
   - /forum-vseoglazah/
   - /forum-vseoglazah-ru/
-  - /mify-o-lkz/forum-vseoglazah-ru-otzyvy-pravda-o-moderatopah/
+  - /mify-o-lkz/forum-vseoglazah-ru-lohotron-obman-otzyvy/
+  - /mify-o-lkz/forum-vseoglazah-ru-lohotron-obman-otzyvy/
+  - /forum-vseoglazah-ru-lohotron-obman-otzyvy/
 ---
 
 В русскоязычном интернете главный поисковый трафик по вопросам осложнений после LASIK, Femto-LASIK, SMILE и ФРК ведет на раздел консультаций форума **«Все о глазах»** ([forum.vseoglazah.ru/forumdisplay.php?f=27](https://forum.vseoglazah.ru/forumdisplay.php?f=27)). 

@@ -81,5 +81,5 @@ type: post
 ## См. также
 
 - [Регресс зрения после LASIK](/regress-zreniya-posle-lasik/)
-- [Эктазия роговицы](/ektaziya-rogovitsy-posle-lazernoj-korrekczii-zreniya/)
+- [Эктазия роговицы](/ektaziya-rogovicy-posle-lazernoj-korrekczii-zreniya/)
 - [10 причин не делать лазерную коррекцию](/desyat-prichin-ne-delat-lazernuyu-korrekciyu-zreniya/)

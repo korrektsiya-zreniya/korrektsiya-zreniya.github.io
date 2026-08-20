@@ -23,7 +23,7 @@ aliases:
   - /smile-vs-smile-pro-sravnenie/
   - /smile-vs-smile-pro-sravnenie/
   - /nuzhno-li-pereplachivat-za-smile-pro/
-  - /kakoj-metod-lazernoj-korrekcii-luchshe/nuzhno-li-pereplachivat-za-smile-pro/
+  - /kakoj-metod-lazernoj-korrekcii-vybrat/nuzhno-li-pereplachivat-za-smile-pro/
   - /smile-vs-smile-pro-sravnenie/
   - /riski-i-posledstviya/smile-vs-smile-pro-sravnenie/
   - /smile-vs-smile-pro-sravnenie/

@@ -45,4 +45,4 @@ type: post
 
 Эксимер выдаёт больничный. Для LASIK/SMILE — 3-4 дня, для ФРК — 7-14 дней. Уточните на диагностике.
 
-_Подробнее в [общей статье о больничных](/novosti/bolnichnyj-posle-lazernoj-korrekcii/)._
+_Подробнее в [общей статье о больничных](/faq/dayut-li-bolnichnyy-posle-lkz/)._

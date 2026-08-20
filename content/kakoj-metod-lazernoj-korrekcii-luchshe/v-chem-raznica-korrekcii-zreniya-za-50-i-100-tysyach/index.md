@@ -49,7 +49,7 @@ type: post
 | Contoura Vision | 120–180 тыс. ₽ | Для узкой группы: при сложном астигматизме или реоперации. Массовому пациенту — переплата |
 | SMILE PRO | 140–200 тыс. ₽ | Маркетинговое позиционирование: отдельные клинические улучшения, но разница с обычным SMILE невелика |
 
-Ключевой момент: **дорогой метод ≠ более безопасный**. Как мы разбирали в статье [FemtoLASIK vs SMILE: сравнение методик](/smile-vs-smile-pro-sravnenie/), SMILE при высоких минусах может давать даже меньшую остаточную строку (RSB), чем FemtoLASIK. А [Contoura Vision](/kakoj-metod-lazernoj-korrekcii-luchshe/contoura-vision-stoit-li-platit-bolshe/) при простой миопии — просто переплата.
+Ключевой момент: **дорогой метод ≠ более безопасный**. Как мы разбирали в статье [FemtoLASIK vs SMILE: сравнение методик](/smile-vs-smile-pro-sravnenie/), SMILE при высоких минусах может давать даже меньшую остаточную строку (RSB), чем FemtoLASIK. А [Contoura Vision](/kakoj-metod-lazernoj-korrekcii-vybrat/contoura-vision-stoit-li-platit-bolshe/) при простой миопии — просто переплата.
 
 ### 2. Оборудование: старый лазер vs новый
 
@@ -185,7 +185,7 @@ type: post
 
 **Кому подходит:** узкой группе. При простой близорукости — неоправданная переплата. При сложной оптике роговицы или тонкой роговице — может дать преимущество.
 
-Подробнее про сравнение по безопасности — в статье [ФРК vs LASIK: что безопаснее](/kakoj-metod-lazernoj-korrekcii-luchshe/frk-vs-lasik-chto-bezopasnee/).
+Подробнее про сравнение по безопасности — в статье [ФРК vs LASIK: что безопаснее](/kakoj-metod-lazernoj-korrekcii-vybrat/frk-vs-lasik-chto-bezopasnee/).
 
 ## Вывод
 
@@ -203,8 +203,8 @@ type: post
 **Золотая середина для большинства:** FemtoLASIK на современном эксимерном лазере (WaveLight EX500 / Schwind Amaris) с полной диагностикой и опытным хирургом. Это 65–90 тыс. ₽ за оба глаза. Всё, что дороже — дополнительный комфорт и снижение специфических рисков, но не фундаментальное повышение безопасности.
 
 Альтернативные точки зрения на выбор метода — в статьях раздела:
-- [Lasik vs FemtoLASIK: разница](/kakoj-metod-lazernoj-korrekcii-luchshe/lasik-vs-femtolasik-raznica/)
+- [Lasik vs FemtoLASIK: разница](/kakoj-metod-lazernoj-korrekcii-vybrat/lasik-vs-femtolasik-raznica/)
 - [FemtoLASIK vs SMILE: сравнение](/smile-vs-smile-pro-sravnenie/)
-- [Contoura Vision — стоит ли платить больше](/kakoj-metod-lazernoj-korrekcii-luchshe/contoura-vision-stoit-li-platit-bolshe/)
-- [Коррекция зрения при высоком минусе](/kakoj-metod-lazernoj-korrekcii-luchshe/vysokij-minus-korrekciya/)
+- [Contoura Vision — стоит ли платить больше](/kakoj-metod-lazernoj-korrekcii-vybrat/contoura-vision-stoit-li-platit-bolshe/)
+- [Коррекция зрения при высоком минусе](/kakoj-metod-lazernoj-korrekcii-vybrat/vysokij-minus-korrekciya/)
 - [Выбор хирурга ЛКЗ](/faq/kak-vybrat-hirurga-lkz/)

@@ -74,5 +74,5 @@ type: post
 **Читайте также:**
 
 - [Врастание эпителия: подробный разбор механизма и методов лечения](/vrastanie-epiteliya-pod-loskut-posle-lasik/)
-- [Почему докоррекция (второй этап) в разы опаснее первой операции](/oslozhneniya/dokorekciya-zreniya/)
-- [Лоскут никогда не прирастает полностью: научные факты](/riski-i-posledstviya/loskut-posle-lazernoy-korrekcii-nikogda-ne-prirastaet-do-konca/)
+- [Почему докоррекция (второй этап) в разы опаснее первой операции](/povtornaya-lazernaya-korrekcziya-dokorrekcziya/)
+- [Лоскут никогда не прирастает полностью: научные факты](/smeshchenie-loskuta-cherez-polgoda/)

@@ -6,7 +6,7 @@ date: 2026-01-28
 type: post
 ---
 
-**ZEISS MEL 90** — это "рабочая лошадка" компании Carl Zeiss. Если вам делают [SMILE](/smile-vs-lasik/), этот лазер не используется (там работает VisuMax). Но если вам нужна докоррекция после SMILE или вы делаете PRESBYOND, вы встретитесь именно с MEL 90.
+**ZEISS MEL 90** — это "рабочая лошадка" компании Carl Zeiss. Если вам делают [SMILE](/smile-posledstviya-i-oslozhneniya/), этот лазер не используется (там работает VisuMax). Но если вам нужна докоррекция после SMILE или вы делаете PRESBYOND, вы встретитесь именно с MEL 90.
 
 ![Эксимерный лазер ZEISS MEL 90](/zeiss-mel-90/zeiss-mel-90.webp)
 
@@ -39,4 +39,4 @@ Zeiss гордится своим алгоритмом Triple-A, который 
 
 ### 3. Роль в SMILE
 
-Если операция [SMILE прошла неудачно](/neudachnaya-operaciya-smile/), докоррекцию (Circle) часто делают именно на MEL 90, превращая SMILE в LASIK/PRK.
+Если операция [SMILE прошла неудачно](/smile-posledstviya-i-oslozhneniya/), докоррекцию (Circle) часто делают именно на MEL 90, превращая SMILE в LASIK/PRK.

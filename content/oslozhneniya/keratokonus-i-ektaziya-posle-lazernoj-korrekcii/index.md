@@ -71,4 +71,4 @@ slug: keratokonus-i-ektaziya-posle-lazernoj-korrekcii
 
 Тщательно выбирайте клинику, где делают диагностику на приборах экспертного класса (Pentacam, Sirius, MS-39), а не просто светят в глаз фонариком. Ваши глаза — это не место для экономии на безопасности.
 
-_Если вы уже столкнулись с проблемой зрения ночью, посмотрите статью про [ночное зрение после Фемто-Ласик](/riski-i-posledstviya/nochnoe-zrenie-posle-lazernoj-korrekcii-pochemu-ploho-vizhu-v-temnote/)._
+_Если вы уже столкнулись с проблемой зрения ночью, посмотрите статью про [ночное зрение после Фемто-Ласик](/nochnoe-zrenie-posle-lazernoj-korrekczii/)._

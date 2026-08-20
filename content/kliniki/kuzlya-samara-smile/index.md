@@ -85,5 +85,5 @@ SMILE подходит не всем. Но клиники, работающие 
 
 - 🔗 [SMILE или SMILE PRO — разница и риски](/smile-vs-smile-pro-sravnenie/)
 - 🔗 [SMILE PRO — почему не стоит переплачивать](/smile-vs-smile-pro-sravnenie/)
-- 🔗 [10 причин НЕ делать лазерную коррекцию](/10-prichin-ne-delat-lazernuyu-korrekciyu-zreniya/)
+- 🔗 [10 причин НЕ делать лазерную коррекцию](/10-prichin-ne-delat-lasik/)
 - 🔗 [Чат пострадавших от ЛКЗ в Telegram](https://t.me/lasik_chat)

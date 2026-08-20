@@ -140,5 +140,5 @@ keywords:
 - 🔗 [Нейроадаптация — почему мозг не привыкает](/nejroadaptaciya-kak-mozg-privykaet-k-zreniyu/)
 - 🔗 [Ограничения после ЛКЗ — полный чек-лист](/ogranicheniya-posle-lazernoj-korrekcii-zreniya/)
 - 🔗 [Сухость глаза после LASIK](/sindrom-suhogo-glaza-posle-lasik/)
-- 🔗 [10 причин НЕ делать лазерную коррекцию](/10-prichin-ne-delat-lazernuyu-korrekciyu-zreniya/)
+- 🔗 [10 причин НЕ делать лазерную коррекцию](/10-prichin-ne-delat-lasik/)
 - 🔗 [Чат пострадавших от ЛКЗ в Telegram](https://t.me/lasik_chat)

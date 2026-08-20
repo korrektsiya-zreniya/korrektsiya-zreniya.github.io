@@ -157,4 +157,4 @@ _Источник: Buratto and Brint, учебник по лазерной хи�
 
 - [Врачебные ошибки при лазерной коррекции](/vrachebnye-oshibki-pri-lazernoy-korrekcii/)
 - [10 причин не делать LASIK](/10-prichin-ne-delat-lasik/)
-- [Почему офтальмологи не делают себе лазерную коррекцию](/pochemu-oftalmologi-ne-delayut-lazernuyu-korrekciyu-sebe/)
+- [Почему офтальмологи не делают себе лазерную коррекцию](/pochemu-oftalmologi-ne-delayut-lkz/)

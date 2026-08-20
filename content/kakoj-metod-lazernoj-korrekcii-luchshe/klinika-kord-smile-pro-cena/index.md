@@ -17,7 +17,7 @@ tags:
   - kliniki
   - smile
   - cena
-thumbnail: "/klinika-kord-smile-pro-cena/klinika-kord-smile-pro.webp"
+thumbnail: "/klinika-kord/klinika-kord-smile-pro.webp"
 type: post
 ---
 
@@ -191,6 +191,6 @@ SMILE Pro даёт меньше сухости, чем FemtoLASIK или LASIK �
 ## Другие статьи раздела
 
 - [FemtoLASIK vs SMILE: сравнение методик](/smile-vs-smile-pro-sravnenie/)
-- [Contoura Vision — стоит ли платить больше](/kakoj-metod-lazernoj-korrekcii-luchshe/contoura-vision-stoit-li-platit-bolshe/)
-- [LASIK vs FemtoLASIK: в чём разница](/kakoj-metod-lazernoj-korrekcii-luchshe/lasik-vs-femtolasik-raznica/)
-- [Сколько стоит лазерная коррекция зрения](/kakoj-metod-lazernoj-korrekcii-luchshe/skolko-stoit-korrekciya-zreniya/)
+- [Contoura Vision — стоит ли платить больше](/kakoj-metod-lazernoj-korrekcii-vybrat/contoura-vision-stoit-li-platit-bolshe/)
+- [LASIK vs FemtoLASIK: в чём разница](/kakoj-metod-lazernoj-korrekcii-vybrat/lasik-vs-femtolasik-raznica/)
+- [Сколько стоит лазерная коррекция зрения](/kakoj-metod-lazernoj-korrekcii-vybrat/skolko-stoit-korrekciya-zreniya/)

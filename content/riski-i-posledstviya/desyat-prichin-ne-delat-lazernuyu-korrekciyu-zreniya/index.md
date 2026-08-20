@@ -140,7 +140,7 @@ keywords:
     </p>
     
     <p class="style8">
-      8. MEDLINE database of citations and abstracts of biomedical research articles. <a href="http://pubmed.gov/" target="_blank" rel="noopener">PubMed</a>
+      8. MEDLINE database of citations and abstracts of biomedical research articles. <a href=https://pubmed.ncbi.nlm.nih.gov/ target="_blank" rel="noopener">PubMed</a>
     </p>
     
     <p class="style8">

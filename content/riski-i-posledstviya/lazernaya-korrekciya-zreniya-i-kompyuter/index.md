@@ -134,7 +134,7 @@ aliases:
 
 - [Синдром сухого глаза после лазерной коррекции: стадии и лечение](/oslozhneniya/suhost-glaz-posle-lazernoj-korrekcii-zreniya/)
 - [Аберрации высшего порядка: двоение (ghosting), кома и ореолы](/aberraczii-vysshego-poryadka-posle-lazernoj-korrekczii/)
-- [Склеральные линзы — спасение при тяжелом повреждении роговицы](/metody-lecheniya/skleralnye-linzy-posle-lazernoj-korrekcii/)
+- [Склеральные линзы — спасение при тяжелом повреждении роговицы](/skleralnye-linzy-edinstvennyj-vyhod/)
 - [Что будет, если дернуть глазом во время лазерной коррекции](/chto-budet-esli-dernut-glazom-vo-vremya-lazernoj-korrekcii/)
 - [Почему офтальмологи сами носят очки и не делают ЛКЗ](/pochemu-oftalmologi-ne-delayut-lkz/)
 

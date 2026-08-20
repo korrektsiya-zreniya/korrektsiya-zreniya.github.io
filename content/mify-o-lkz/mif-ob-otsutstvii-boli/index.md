@@ -122,5 +122,5 @@ keywords:
 - 🔗 [Абсолютно безболезненная операция — миф](/absolyutno-bezboleznennaya-operaciya-mif/)
 - 🔗 [Боль после лазерной коррекции](/rogovichnaya-nevralgiya-posle-lazernoj-korrekczii-zreniya/)
 - 🔗 [Болит глаз после ЛКЗ — что делать](/chto-delat-esli/esli-bolit-glaz-posle-lkz/)
-- 🔗 [10 причин НЕ делать лазерную коррекцию](/10-prichin-ne-delat-lazernuyu-korrekciyu-zreniya/)
+- 🔗 [10 причин НЕ делать лазерную коррекцию](/10-prichin-ne-delat-lasik/)
 - 🔗 [Чат пострадавших от ЛКЗ в Telegram](https://t.me/lasik_chat)

@@ -180,8 +180,8 @@ keywords:
 
 **Важно по теме:**
 
-- [Сколько стоит лазерная коррекция зрения: цены и что влияет на стоимость](/stoimost-lazernoj-korrekcii-zreniya/)
-- [Документы после лазерной коррекции: что должны выдать в клинике](/dokumenty-posle-lazernoj-korrekcii/)
+- [Сколько стоит лазерная коррекция зрения: цены и что влияет на стоимость](/skolko-stoit-lechenie-oslozhnenij-lazernoj-korrekcii/)
+- [Документы после лазерной коррекции: что должны выдать в клинике](/nalogovyj-vychet-za-lazernuyu-korrekciyu/)
 - [Гарантии в договоре на ЛКЗ — миф или реальность?](/garantii-v-dogovore-lazernoj-korrekcii-mif/)
 - [Ликвидация юрлица клиники: что это значит для пациентов](/likvidaciya-yurlicza-kliniki/)
 

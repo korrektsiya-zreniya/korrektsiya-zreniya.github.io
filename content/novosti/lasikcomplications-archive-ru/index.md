@@ -2,7 +2,7 @@
 title: "LASIK Complications — архив переведённого англоязычного сайта"
 slug: lasikcomplications-archive-ru
 aliases:
-  - /novosti/novosti/lasikcomplications/
+  - /novosti/lasikcomplications-archive-ru/
 description: "Полный перевод англоязычного сайта LasikComplications.com на русский язык. Осложнения после лазерной коррекции зрения: сухость глаз, гало-эффект, эктазия роговицы, депрессия и суицид."
 date: 2023-10-01
 thumbnail: /lasikcomplications-archive-ru/lasik-complications-banner.webp
@@ -78,7 +78,7 @@ keywords:
 
 ## Перейти в архив
 
-**👉 [Открыть LASIK Complications (на английском)](/novosti/lasikcomplications/)**
+**👉 [Открыть LASIK Complications (на английском)](/lasikcomplications-archive-ru/)**
 
 ---
 

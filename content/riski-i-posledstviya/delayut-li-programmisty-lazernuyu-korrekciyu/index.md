@@ -53,4 +53,4 @@ type: post
 
 ---
 
-_Реальная история: [Программист Сбера потерял зрение после LASIK](/otzyvy/2026-01-28-programmer-sber-poteryal-zrenie-posle-lasik/)_
+_Реальная история: [Программист Сбера потерял зрение после LASIK](/programmer-sber-poteryal-zrenie-posle-lasik/)_

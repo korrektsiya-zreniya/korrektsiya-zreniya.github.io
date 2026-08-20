@@ -6,6 +6,9 @@ tags:
   - pobochnye-effekty
   - mify-o-lasik
 keywords:
+  - "пункт назначения глаза"
+  - "пункт назначения коррекция зрения"
+  - "пункт назначения лазерная коррекция"
   - "фильм где лазерной коррекцией выжгли глаз"
   - "фильм где девушке выжгли глаз лазером"
   - "пункт назначения 5 лазерная коррекция"
@@ -14,6 +17,8 @@ keywords:
 slug: film-gde-vyzhgli-glaz-lazerom-punkt-naznacheniya-5
 aliases:
   - "/film-gde-lazernoy-korrektsiey-vyzhgli-glaz/"
+  - "/punkt-naznacheniya-glaza/"
+  - "/punkt-naznacheniya-korrekciya-zreniya/"
 ---
 
 {{< video src="/videos/punkt-naznacheniya-5-lasik-surgery.webm" type="video/webm" poster="/videos/punkt-naznacheniya-5-lasik-surgery-poster.jpg" >}}

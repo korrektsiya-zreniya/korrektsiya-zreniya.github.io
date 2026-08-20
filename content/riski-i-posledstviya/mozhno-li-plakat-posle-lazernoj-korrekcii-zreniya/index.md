@@ -1,6 +1,9 @@
 ---
 title: "Можно ли плакать после лазерной коррекции зрения?"
 slug: mozhno-li-plakat-posle-lazernoj-korrekcii-zreniya
+aliases:
+  - /mozhno-li-plakat-posle-lazernoj-korrekcii-zreniya/
+  - /riski-i-posledstviya/mozhno-li-plakat-posle-lazernoj-korrekcii-zreniya/
 description: "Можно ли плакать после LASIK, SMILE или ФРК? Вредят ли слёзы заживлению роговицы и может ли плач сместить лоскут? Ответы и рекомендации."
 date: 2026-05-21T11:00:00+03:00
 keywords:

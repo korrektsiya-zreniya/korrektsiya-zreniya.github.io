@@ -1,12 +1,17 @@
 ---
-title: "Почему после коррекции зрения вблизи плохо видно"
+title: "После лазерной коррекции зрения плохо видно вблизи: почему и что делать"
 slug: pochemu-posle-korrekczii-zreniya-vblizi-ploho-vidno
 aliases:
+  - /oslozhneniya/pochemu-posle-korrekczii-zreniya-vblizi-ploho-vidno/
+  - /pochemu-posle-korrekczii-zreniya-vblizi-ploho-vidno/
+  - /oslozhneniya/pochemu-posle-korrekczii-zreniya-vblizi-ploho-vidno/
+  - /pochemu-posle-korrekczii-zreniya-vblizi-ploho-vidno/
   - /pochemu-posle-korrekczii-zreniya-vblizi-ploho-vidno/
   - /oslozhneniya/pochemu-posle-korrekczii-zreniya-vblizi-ploho-vidno/
 description: "После лазерной коррекции плохо видно вблизи? Потеря ближнего зрения — частое осложнение LASIK. Причины: гиперкоррекция, пресбиопия, потеря аккомодации. Что делать."
 date: 2025-04-02
 keywords:
+  - после лазерной коррекции зрения плохо вижу вблизи а далеко хорошо это нормально
   - плохо вижу вблизи после операции
   - дальнозоркость после лазерной коррекции
   - гиперкоррекция зрения симптомы

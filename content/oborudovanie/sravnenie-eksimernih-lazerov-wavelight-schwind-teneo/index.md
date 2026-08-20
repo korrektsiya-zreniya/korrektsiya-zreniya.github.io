@@ -57,7 +57,7 @@ Schwind (Германия) делает топовые лазеры. Модел�
 **Но:**
 
 - Ультра-гладкая роговица не спасает от [разрушения биомеханики](/oslozhneniya/keratokonus-posle-lazernoj-korrekczii-zreniya/) глаза. Выпиливание "линзы" из стромы неизбежно ослабляет купол роговицы.
-- Schwind Amaris часто используют для метода TransPRK (SmartSurfACE) — бесконтактной ФРК. Но риск [хейза (помутнения)](/oslozhneniya/haze-posle-lazernoj-korrekczii/) после ФРК остается, независимо от того, насколько "умный" профиль абляции использовался.
+- Schwind Amaris часто используют для метода TransPRK (SmartSurfACE) — бесконтактной ФРК. Но риск [хейза (помутнения)](/oslozhneniya/heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy/) после ФРК остается, независимо от того, насколько "умный" профиль абляции использовался.
 
 ## 3. Bausch+Lomb Teneo 317 Model 2 (или PRO)
 

@@ -75,7 +75,7 @@ type: post
 **Читайте также:**
 
 - [Склеральные линзы после неудачного LASIK](/oslozhneniya/skleralnye-linzy-posle-lazernoj-korrekczii-zreniya/)
-- [Почему после 40 лет операция бесполезна](/metody-lecheniya/pochemu-posle-50-let-ne-rekomenduetsya-lkz/)
+- [Почему после 40 лет операция бесполезна](/lkz-posle-50-let/)
 - [Реальные отзывы спустя 10-15 лет](/otzyvy/lazernaya-korrekciya-zreniya-otzyvy-spustya-mnogo-let/)
 
 ## Связанные расследования и материалы

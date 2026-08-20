@@ -9,12 +9,18 @@ tags:
   - pobochnye-effekty
   - oslozhneniya
 keywords:
+  - "starbursts lasik"
+  - "старберст эффект"
+  - "starburst эффект зрение"
   - "старбетсы после лкз"
   - "старберст оптический эффект"
   - "лучи от фар после лазерной коррекции"
   - "почему фонари как звезды после ласик"
   - "зрения в темноте лучи"
 aliases:
+  - /effekt-zvyozdochek-svetovye-bliki-starbursts/
+  - /starbursts-luchi-ot-sveta-posle-lazernoy-korrekcii/
+  - /starbursts-luchi-ot-sveta-posle-lazernoy-korrekcii/
   - "/звездные-лучи-starbursts-почему-фонари-превращаются-в-ежей/"
 slug: starbursts-luchi-ot-sveta-posle-lazernoy-korrekcii
 ---

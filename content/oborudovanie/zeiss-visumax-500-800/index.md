@@ -1,9 +1,20 @@
 ---
-title: "ZEISS VisuMax 500 / 800: Монополия на SMILE"
+title: "ZEISS VisuMax 500 / 800: характеристики лазеров, потеря вакуума и SMILE Pro"
 slug: zeiss-visumax
-description: "Обзор фемтосекундных лазеров VisuMax 500 и 800. Почему происходит потеря вакуума (suction loss), чем отличается SMILE Pro и почему эти лазеры не идеальны для LASIK."
+description: "Обзор фемтосекундных лазеров Carl Zeiss VisuMax 500 и VisuMax 800 (SMILE Pro). Технические характеристики, потеря вакуума (suction loss), отзывы и центровка Oculign."
 date: 2026-01-28
 type: post
+keywords:
+  - zeiss visumax
+  - visumax 500
+  - visumax 800
+  - zeiss visumax 500
+  - фемтосекундный лазер visumax
+  - visumax suction loss
+  - zeiss visumax характеристики
+aliases:
+  - /zeiss-visumax-500-800/
+  - /oborudovanie/zeiss-visumax-500-800/
 ---
 
 **ZEISS VisuMax** — на данный момент единственная линейка лазеров, на которой выполняется операция **ReLEx SMILE**. Если вам предлагают SMILE, это будет либо старый VisuMax 500, либо новый VisuMax 800.

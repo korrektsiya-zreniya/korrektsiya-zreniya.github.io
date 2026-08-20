@@ -1,9 +1,18 @@
 ---
 title: "Хейз (haze) после лазерной коррекции — помутнение роговицы: причины, степени, лечение"
 slug: heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy
+aliases:
+  - /heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy/
+  - /oslozhneniya/heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy/
+  - /heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy/
+  - /oslozhneniya/heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy/
+  - /haze/
+  - /heyz/
 description: "Что такое хейз (haze) после ФРК, TransPRK и LASIK. Почему возникает помутнение роговицы, степени от 0 до 4, методы лечения и профилактики. Реальные истории пациентов."
 date: 2026-05-21T05:00:00+03:00
 keywords:
+  - хейз
+  - haze
   - хейз после лазерной коррекции
   - haze после фрк
   - помутнение роговицы после лазерной коррекции

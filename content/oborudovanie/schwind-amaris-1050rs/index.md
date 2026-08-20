@@ -39,7 +39,7 @@ type: post
 
 ### 3. SmartPulse Technology
 
-Технология сглаживания поверхности роговицы (SmartPulse) — сильная сторона Schwind. Она реально помогает быстрее восстановить зрение после [TransPRK](/heyz-haze-posle-frk-prk/). Здесь Schwind опережает Wavelight EX500.
+Технология сглаживания поверхности роговицы (SmartPulse) — сильная сторона Schwind. Она реально помогает быстрее восстановить зрение после [TransPRK](/heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy/). Здесь Schwind опережает Wavelight EX500.
 
 ## Вывод
 

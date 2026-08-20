@@ -1,7 +1,14 @@
 ---
-title: "Лазерная коррекция зрения после 50 лет: стоит ли делать и какие риски"
+title: "Лазерная коррекция зрения после 50 лет: отзывы, риски и возможна ли операция"
 slug: "lkz-posle-50-let"
-description: "Лазерная коррекция после 50 лет: риски и особенности. Катаракта, пресбиопия, истончённая роговица — почему операции в этом возрасте опаснее."
+aliases:
+  - /metody-lecheniya/lkz-posle-50-let/
+  - /metody-lecheniya/pochemu-posle-50-let-ne-rekomenduetsya-lkz/
+  - /lkz-posle-50-let/
+  - /riski-i-posledstviya/lkz-posle-50-let/
+  - /pochemu-posle-50-let-ne-rekomenduetsya-lkz/
+  - /riski-i-posledstviya/pochemu-posle-50-let-ne-rekomenduetsya-lkz/
+description: "Лазерная коррекция зрения в 50 лет — возможна ли? Реальные отзывы пациентов, риски пресбиопии, катаракты и сухости. Почему офтальмологи не рекомендуют ЛКЗ после 50."
 date: 2026-05-15T12:00:00+03:00
 draft: false
 tags:
@@ -10,6 +17,9 @@ tags:
   - zamena-hrustalika
   - vozrastnye-ogranicheniya
 keywords:
+  - "почему нельзя делать лазерную коррекцию после 50"
+  - "лазерная коррекция после 50 лет отзывы"
+  - "лазерная коррекция зрения в 50 лет возможна ли"
   - "лазерная коррекция после 50 лет"
   - "ласик после 50"
   - "коррекция зрения в возрасте"

@@ -122,7 +122,7 @@ slug: dvoenie-posle-frk-prk
 ---
 
 **Связанные материалы:**
-- 🔗 [Хейз после ФРК и TransPRK: мутная пелена](/heyz-haze-posle-frk-prk/)
+- 🔗 [Хейз после ФРК и TransPRK: мутная пелена](/heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy/)
 - 🔗 [Двоение в глазах после лазерной коррекции](/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii/)
 - 🔗 [Всё о двоении после LASIK](/ghosting-dvoenie-posle-lasik/)
 - 🔗 [Больно ли делать лазерную коррекцию](/bolno-li-delat-lazernuyu-korrekciyu-zreniya/)

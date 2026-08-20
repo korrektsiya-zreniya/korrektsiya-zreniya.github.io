@@ -10,6 +10,9 @@ tags:
   - obman
   - oficialnaya-poziciya
 keywords:
+  - "фемтосекундный лазер schwind atos и zeiss visu max 800 какой лучше"
+  - "schwind atos"
+  - "фемтосекундный лазер schwind atos"
   - "schwind atos отзывы"
   - "schwind smitight или smile"
   - "что лучше смайл или смартсайт"

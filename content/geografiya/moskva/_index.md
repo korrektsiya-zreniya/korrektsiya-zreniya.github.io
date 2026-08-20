@@ -19,7 +19,7 @@ description: "Список клиник лазерной коррекции зр
 - [АО "Медицина" (Клиника академика Ройтберга)](/ao-meditsina-klinika-akademika-roytberga/)
 - [Клиника доктора Шиловой](/klinika-doktora-shilovoy/)
 - [Морозовская детская городская клиническая больница](/morozovskaya-detskaya-gorodskaya-klinicheskaya-bolnitsa/)
-- [Клиника глазные болезни](/klinika-glaznye-bolezni/)
+- [Клиника глазные болезни](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 - [Клинико-диагностический центр Медси на Солянке](/klinikodiagnosticheskiy-tsentr-medsi-na-solyanke/)
 - [Глазная клиника Vista](/glaznaya-klinika/)
 - [Глазная клиника доктора Беликовой (проспект Буденного)](/glaznaya-klinika-doktora-belikovoy-prospekt-budennogo/)
@@ -65,7 +65,7 @@ description: "Список клиник лазерной коррекции зр
 
 ## Обзоры клиник в Москва
 
-- [SmilePro.Moscow](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
+- [SmilePro.Moscow](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 - [«Глазная клиника доктора Беликовой» на Буденного](/glaznaya-klinika-doktora-belikovoy-na-budennogo/)
 - [«Глазная клиника доктора Беликовой» на Поклонной](/glaznaya-klinika-doktora-belikovoy-na-poklonnoy/)
 - [«МедлайН Сервис» Текстильщики](/medlayn-servis-tekstilschiki/)

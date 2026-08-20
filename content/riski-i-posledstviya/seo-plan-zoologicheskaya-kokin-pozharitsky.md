@@ -31,7 +31,7 @@ tags:
 ## План действий
 
 ### 1. Расширить страницу клиники на Зоологической
-**Файл:** `content/kliniki/klinika-glaznyh-bolezney-na-zoologicheskoy/index.md`
+**Файл:** `content/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/index.md`
 **Добавить:** реальную историю программиста полностью, фото/скриншоты, отзывы из чата, таблицу врачей, адрес с картой, номера телефонов (для Яндекс.Справочника)
 
 ### 2. Создать страницу «Врач Кокин»

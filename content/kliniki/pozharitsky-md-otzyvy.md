@@ -137,7 +137,7 @@ tags:
 **Связанные страницы:**
 - 🔗 [Клиника глазных болезней на Зоологической — все отзывы](/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 - 🔗 [Врач Кокин — отзывы и правда](/vrach-kokin-otzyvy/)
-- 🔗 [SmilePro.Moscow — разбор клиники](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
+- 🔗 [SmilePro.Moscow — разбор клиники](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 - 🔗 [Программист Сбербанка — полная история](/programmist-sberbank-lazernaya-korrekciya/)
 - 🔗 [Уголовное дело за отзыв о лазерной коррекции](/sudebnye-dela/ugolovnoe-delo-za-otzyv-o-lazernoj-korrekcii/)
 
@@ -149,10 +149,10 @@ tags:
 Важно понимать: все эти страницы описывают **одну и ту же клинику** — ООО «Клиника глазных болезней» на **Зоологической улице, 22 (Москва)**, работающую под брендом **SmilePro.Moscow**. Это одна организация с одними врачами, директором и адресом — просто разные запросы поиска приводят к ней разными путями.
 
 **Все материалы о клинике:**
-[Как проверить клинику перед операцией — руководство](/klinika-glaznyh-bolezney-moskva-proverka/)
-[Адрес, лицензия и юрлицо клиники — справочник](/smile-pro-zoologicheskaya-adres-licenziya/)
+[Как проверить клинику перед операцией — руководство](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
+[Адрес, лицензия и юрлицо клиники — справочник](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 
 - [Клиника глазных болезней на Зоологической, 22](/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
-- [SmilePro.Moscow — отзывы](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
+- [SmilePro.Moscow — отзывы](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 - [Врач Кокин — отзывы](/vrach-kokin-otzyvy/)
-- [Smile Pro Москва — наш обзор](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
+- [Smile Pro Москва — наш обзор](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)

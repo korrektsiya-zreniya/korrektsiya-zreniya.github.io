@@ -66,7 +66,7 @@ aliases:
 
 <div style="background: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin: 20px 0;">
 <strong>⚠️ Планируете операцию SMILE PRO в Москве?</strong><br>
-Особое внимание обратите на агрессивный купонный маркетинг и клиники сомнительной структуры (например, проект <em>smilepro.moscow</em> на ул. Зоологическая, 22). Читайте наше отдельное расследование: <strong><a href="/smile-pro-moskva-smilepro-moscow-razoblachenie/">Smile Pro Москва — вся правда о клинике smilepro.moscow: отзывы, цены, ЕГРЮЛ и разоблачение</a></strong>.
+Особое внимание обратите на агрессивный купонный маркетинг и клиники сомнительной структуры (например, проект <em>smilepro.moscow</em> на ул. Зоологическая, 22). Читайте наше отдельное расследование: <strong><a href="/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/">Smile Pro Москва — вся правда о клинике smilepro.moscow: отзывы, цены, ЕГРЮЛ и разоблачение</a></strong>.
 </div>
 
 ---
@@ -170,7 +170,7 @@ aliases:
 ## Связанные расследования и материалы
 
 - [SMILE vs SMILE PRO vs Femto-LASIK: сравнение лазеров и цен](/smile-vs-smile-pro-sravnenie/)
-- [Smile Pro Москва — разоблачение клиники smilepro.moscow на Зоологической 22](/smile-pro-moskva-smilepro-moscow-razoblachenie/)
+- [Smile Pro Москва — разоблачение клиники smilepro.moscow на Зоологической 22](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 - [Работа за компьютером после ЛКЗ: непереносимость экранов](/lazernaya-korrekciya-zreniya-i-kompyuter/)
 - [Ночное вождение и фары после лазерной коррекции](/vozhdenie-posle-lkz-nochyu/)
 - [Почему офтальмологи сами носят очки и не делают SMILE](/pochemu-oftalmologi-ne-delayut-lkz/)

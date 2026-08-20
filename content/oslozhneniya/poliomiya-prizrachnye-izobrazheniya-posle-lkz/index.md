@@ -56,4 +56,4 @@ type: post
 
 ---
 
-_Читайте подробнее: [Аберрации высшего порядка — почему всё двоится?](/oslozhneniya/aberraczii-vysshego-poryadka-posle-lazernoj-korrekczii/)_
+_Читайте подробнее: [Аберрации высшего порядка — почему всё двоится?](/aberraczii-vysshego-poryadka-posle-lazernoj-korrekczii/)_

@@ -69,4 +69,4 @@ _Читайте также: [Замена хрусталика или лазер
 
 ## Связанные расследования и материалы
 
-- [Лазерная коррекция или линзы: что безопаснее](/lazernaya-korrekciya-ili-linzy-bezopasnee/)
+- [Лазерная коррекция или линзы: что безопаснее](/alternativy-lkz/lazernaya-korrekciya-ili-linzy-bezopasnee/)

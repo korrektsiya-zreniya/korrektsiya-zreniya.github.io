@@ -100,7 +100,7 @@ aliases:
 
 **Полезные материалы по теме:**
 - [Где делают SMILE PRO в Москве: обзор клиник и разоблачение](/smile-pro-kliniki-v-moskve-gde-delayut/)
-- [SMILE PRO в Санкт-Петербурге: клиники и цены](/smile-pro-kliniki-v-spb-gde-delayut/)
+- [SMILE PRO в Санкт-Петербурге: клиники и цены](/geografiya/smile-pro-kliniki-v-spb-gde-delayut/)
 - [Клиника Корд и SMILE Pro: подробный разбор](/kakoj-metod-lazernoj-korrekcii-luchshe/klinika-kord-smile-pro-cena/)
 - [Последствия и осложнения операции SMILE](/smile-posledstviya-i-oslozhneniya/)
 - [Обзор офтальмологических клиник Казани](/geografiya/kazan/)

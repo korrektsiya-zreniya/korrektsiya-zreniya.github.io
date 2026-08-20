@@ -88,6 +88,6 @@ LASIK продается как "вечная свобода", а докорре
 
 **Читайте также:**
 
-- [Симптомы и признаки врастания эпителия: как распознать вовремя](/oslozhneniya/vrastanie-epiteliya-pod-loskut-simptomy/)
+- [Симптомы и признаки врастания эпителия: как распознать вовремя](/vrastanie-epiteliya-pod-loskut-simptomy/)
 - [Почему докоррекция в разы опаснее первичной операции](/oslozhneniya/dokorekciya-zreniya/)
 - [Вступить в чат пострадавших от ЛКЗ в Telegram](https://t.me/lasik_chat)

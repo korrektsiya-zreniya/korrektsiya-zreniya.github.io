@@ -89,6 +89,6 @@ type: post
 
 **Читайте также:**
 
-- [Смещение лоскута через месяц после операции: симптомы](/oslozhneniya/smeshhenie-loskuta-posle-mesyaca-simptomy/)
-- [Врастание эпителия под лоскут: лечение и последствия](/oslozhneniya/vrastanie-epiteliya-pod-loskut-posle-lasik/)
+- [Смещение лоскута через месяц после операции: симптомы](/smeshhenie-loskuta-posle-mesyaca-simptomy/)
+- [Врастание эпителия под лоскут: лечение и последствия](/vrastanie-epiteliya-pod-loskut-posle-lasik/)
 - [Складки и стрии лоскута после LASIK](/oslozhneniya/skladki-i-strii-loskuta-posle-lasik/)

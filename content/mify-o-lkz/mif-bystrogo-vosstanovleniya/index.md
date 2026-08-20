@@ -68,7 +68,7 @@ keywords:
 - Глубина восприятия искажена
 - Яркость и контраст отличаются от «очковой» нормы
 
-🔗 Подробнее: [Нейроадаптация после ЛКЗ](/oslozhneniya/nejroadaptaciya-kak-mozg-privykaet-k-zreniyu/)
+🔗 Подробнее: [Нейроадаптация после ЛКЗ](/nejroadaptaciya-kak-mozg-privykaet-k-zreniyu/)
 
 ---
 
@@ -137,7 +137,7 @@ keywords:
 
 **Связанные материалы:**
 - 🔗 [Через сколько восстанавливается зрение после ЛКЗ?](/cherez-skolko-vosstanavlivaetsya-zrenie-posle-lazernoj-korrekcii/)
-- 🔗 [Нейроадаптация — почему мозг не привыкает](/oslozhneniya/nejroadaptaciya-kak-mozg-privykaet-k-zreniyu/)
+- 🔗 [Нейроадаптация — почему мозг не привыкает](/nejroadaptaciya-kak-mozg-privykaet-k-zreniyu/)
 - 🔗 [Ограничения после ЛКЗ — полный чек-лист](/ogranicheniya-posle-lazernoj-korrekcii-zreniya/)
 - 🔗 [Сухость глаза после LASIK](/sindrom-suhogo-glaza-posle-lasik/)
 - 🔗 [10 причин НЕ делать лазерную коррекцию](/10-prichin-ne-delat-lazernuyu-korrekciyu-zreniya/)

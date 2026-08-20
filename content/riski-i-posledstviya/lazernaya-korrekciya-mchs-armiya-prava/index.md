@@ -57,4 +57,4 @@ slug: lazernaya-korrekciya-mchs-armiya-prava
 
 Лазерная коррекция открывает двери во многие профессии, но не ждите, что медкомиссия пропустит вас на следующий день после операции. Дайте себе **минимум полгода** на полную стабилизацию зрения, прежде чем штурмовать ВВК МЧС или силовых структур.
 
-_Также узнайте: [С какими профессиями ЛКЗ несовместима вовсе?](/riski-i-posledstviya/s-kakimi-professiyami-nesovmestima-lazernaya-korrekcziya/)_
+_Также узнайте: [С какими профессиями ЛКЗ несовместима вовсе?](/s-kakimi-professiyami-nesovmestima-lazernaya-korrekcziya/)_

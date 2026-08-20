@@ -54,7 +54,7 @@ slug: keratokonus-i-ektaziya-posle-lazernoj-korrekcii
 
 - Резкое падение зрения через несколько лет "идеального" периода.
 - Появление сильного астигматизма (которого раньше не было или он был меньше).
-- [Двоение, троение изображения](/oslozhneniya/aberraczii-vysshego-poryadka-posle-lazernoj-korrekczii/), ореолы, которые не проходят.
+- [Двоение, троение изображения](/aberraczii-vysshego-poryadka-posle-lazernoj-korrekczii/), ореолы, которые не проходят.
 - Невозможность подобрать очки (в очках всё равно всё кривое).
 
 ## Что делать, если "роговица поплыла"?

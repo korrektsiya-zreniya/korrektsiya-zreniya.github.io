@@ -149,4 +149,4 @@ type: post
 
 - [Лазерная коррекция и работа за компьютером](/riski-i-posledstviya/lazernaya-korrekciya-zreniya-i-kompyuter/)
 - [Ограничения после лазерной коррекции: полный чек-лист](/oslozhneniya/ogranicheniya-posle-lazernoj-korrekcii-zreniya/)
-- [Сухость глаза после ЛАСИК](/oslozhneniya/sindrom-suhogo-glaza-posle-lasik/)
+- [Сухость глаза после ЛАСИК](/sindrom-suhogo-glaza-posle-lasik/)

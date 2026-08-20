@@ -354,6 +354,6 @@ thumbnail: "/lkz-hirurgi-podnimayut-flep-i-nazhimayut-knopku/hirurg-knopka.webp"
 
 - [Почему глазные врачи не делают лазерную коррекцию себе и родственникам](/riski-i-posledstviya/pochemu-vrachi-ne-delayut-sebe-i-rodstvennikam-lkz/)
 - [Почему сами врачи в очках](/pochemu-oftalmologi-ne-delayut-lkz/)
-- [«Мне предлагали сделать бесплатно, но я отказался»](/riski-i-posledstviya/oftalmologam-predlagayut-lkz-besplatno-no-oni-ne-delayut/)
+- [«Мне предлагали сделать бесплатно, но я отказался»](/oftalmologam-predlagayut-lkz-besplatno-no-oni-ne-delayut/)
 - [Эктазия роговицы после ЛКЗ](/oslozhneniya/ektaziya-rogovicy-posle-lazernoj-korrekczii-zreniya/)
 - [Противопоказания к лазерной коррекции зрения](/protivopokazaniya-k-lazernoj-korrekcii-zreniya/)

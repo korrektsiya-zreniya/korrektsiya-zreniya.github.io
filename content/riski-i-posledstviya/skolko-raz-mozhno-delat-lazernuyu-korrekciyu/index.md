@@ -93,4 +93,4 @@ type: post
 
 - [Противопоказания к лазерной коррекции: расчет риска онлайн](/protivopokazaniya-k-lazernoj-korrekcii-zreniya/)
 - [Какой метод лазерной коррекции выбрать?](/kakoj-metod-lazernoj-korrekcii-vybrat/)
-- [Докоррекция LASIK (Flap Lift): почему повторная операция опаснее первой](/oslozhneniya/flap-lift-dokorrekciya-lasik-riski/)
+- [Докоррекция LASIK (Flap Lift): почему повторная операция опаснее первой](/flap-lift-dokorrekciya-lasik-riski/)

@@ -37,4 +37,4 @@ type: post
 
 **Источник:** [Решение Саровского городского суда от 4 октября 2017 г.](https://sudact.ru/regular/doc/klLzRMIk3zxS/)
 
-[← Статистика судебных дел](/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/)
+[← Статистика судебных дел](/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/)

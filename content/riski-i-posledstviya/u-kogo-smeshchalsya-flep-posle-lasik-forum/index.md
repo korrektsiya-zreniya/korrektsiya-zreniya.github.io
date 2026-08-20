@@ -164,8 +164,8 @@ image: "u-kogo-smeshchalsya-flep-posle-lasik-forum/smeshchenie-flepa-istorii.web
 
 ## Что почитать по теме
 
-- [Может ли лоскут оторваться полностью после LASIK?](/riski-i-posledstviya/mozhet-li-flep-otorvatsya/)
-- [Можно ли самому определить, что лоскут сдвинулся: 5 признаков](/riski-i-posledstviya/mozhno-li-samomu-opredelit-chto-loskut-sdvinulsya/)
+- [Может ли лоскут оторваться полностью после LASIK?](/mozhet-li-flep-otorvatsya/)
+- [Можно ли самому определить, что лоскут сдвинулся: 5 признаков](/mozhno-li-samomu-opredelit-chto-loskut-sdvinulsya/)
 - [Сон лицом в подушку после LASIK — чем это опасно](/riski-i-posledstviya/son-licom-v-podushku-posle-lasik/)
 
 Присоединяйтесь к обсуждению в нашем чате [@lasik_chat](https://t.me/lasik_chat) — делитесь своим опытом, задавайте вопросы и получайте поддержку от тех, кто уже прошёл через LASIK со всеми его рисками.

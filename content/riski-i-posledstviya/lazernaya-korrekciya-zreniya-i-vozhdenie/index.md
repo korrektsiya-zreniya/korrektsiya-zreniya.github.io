@@ -101,4 +101,4 @@ type: post
 
 - [Противопоказания к лазерной коррекции: расчет риска онлайн](/protivopokazaniya-k-lazernoj-korrekcii-zreniya/)
 - [Какой метод лазерной коррекции выбрать: LASIK, SMILE или ФРК?](/kakoj-metod-lazernoj-korrekcii-vybrat/)
-- [Спортсмены после лазерной коррекции](/riski-i-posledstviya/sportsmeny-posle-lazernoj-korrekcii-zreniya/)
+- [Спортсмены после лазерной коррекции](/sportsmeny-posle-lazernoj-korrekcii-zreniya/)

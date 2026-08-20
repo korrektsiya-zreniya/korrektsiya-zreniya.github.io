@@ -128,5 +128,5 @@ type: post
 ## См. также
 
 - [Ограничения после лазерной коррекции: полный чек-лист](/oslozhneniya/ogranicheniya-posle-lazernoj-korrekcii-zreniya/)
-- [Через сколько восстанавливается зрение после лазерной коррекции?](/riski-i-posledstviya/cherez-skolko-vosstanavlivaetsya-zrenie-posle-lazernoj-korrekcii/)
-- [Сухость глаза после ЛАСИК](/oslozhneniya/sindrom-suhogo-glaza-posle-lasik/)
+- [Через сколько восстанавливается зрение после лазерной коррекции?](/cherez-skolko-vosstanavlivaetsya-zrenie-posle-lazernoj-korrekcii/)
+- [Сухость глаза после ЛАСИК](/sindrom-suhogo-glaza-posle-lasik/)

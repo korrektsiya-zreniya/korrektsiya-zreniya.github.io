@@ -48,4 +48,4 @@ slug: mozhno-li-oslepink-posle-lazernoj-korrekcii
 
 Слепота и инвалидность — это реальный, хоть и редкий риск лазерной коррекции. Очки никогда не сделают вас инвалидом. Лазер — может. Стоит ли минутное удобство жизни в темноте?
 
-_Читайте также: [Неестественная смерть после лазерной коррекции: Реальные истории](/riski-i-posledstviya/neestestvennaya-smert-posle-lazernoj-korrekczii-zreniya/)_
+_Читайте также: [Неестественная смерть после лазерной коррекции: Реальные истории](/neestestvennaya-smert-posle-lazernoj-korrekczii-zreniya/)_

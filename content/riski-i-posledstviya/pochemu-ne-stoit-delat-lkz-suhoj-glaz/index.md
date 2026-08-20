@@ -3,7 +3,7 @@ title: "Почему не стоит делать ЛКЗ: сухой глаз, �
 slug: pochemu-ne-stoit-delat-lkz-suhoj-glaz
 aliases:
   - /riski-i-posledstviya/pochemu-ne-stoit-delat-lkz-suhoj-glaz/
-  - /riski-i-posledstviya/oslozhneniya/suhost-glaz/
+  - /riski-i-posledstviya/oslozhneniya/tags/suhost-glaz/
 description: "Синдром сухого глаза после лазерной коррекции — самое частое осложнение, которое может не пройти никогда."
 date: 2025-03-06
 tags:

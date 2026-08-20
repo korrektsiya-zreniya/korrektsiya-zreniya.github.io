@@ -92,7 +92,7 @@ tags:
 
 **Читайте также:**
 
-- [Почему после операции нельзя носить линзы](/oslozhneniya/pochemu-posle-lazernoj-korrekcii-nelzya-nosit-linzy/)
+- [Почему после операции нельзя носить линзы](/pochemu-posle-lazernoj-korrekcii-nelzya-nosit-linzy/)
 - [Почему офтальмологи не делают лазерную коррекцию себе](/pochemu-oftalmologi-ne-delayut-lazernuyu-korrekciyu-sebe/)
 
 - [Реальные отзывы о реабилитации SMILE Pro](/smile-posledstviya-i-oslozhneniya/)

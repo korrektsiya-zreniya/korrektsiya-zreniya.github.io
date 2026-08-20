@@ -14,6 +14,9 @@ keywords:
   - "lasik smile фрк сравнение"
   - "какая лазерная коррекция лучше"
   - "противопоказания к лазерной коррекции зрения"
+aliases:
+  - /kakoj-metod-lazernoj-korrekcii-luchshe/
+  - /kakoj-metod-lazernoj-korrekcii-vybrat/
 type: page
 layout: single
 ---

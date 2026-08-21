@@ -2,6 +2,15 @@
 title: "После лазерной коррекции зрения плохо видно вблизи: почему и что делать"
 slug: pochemu-posle-korrekczii-zreniya-vblizi-ploho-vidno
 aliases:
+  - /metody-lecheniya/pochemu-posle-50-let-ne-rekomenduetsya-lkz/
+  - /oslozhneniya/plohoe-zrenie-vblizi-posle-lazernoj-korrekczii-zreniya/
+  - /oslozhneniya/pochemu-posle-korrekcii-ploho-vidno-vblizi/
+  - /riski-i-posledstviya/2025-04-10-lazernaya-korrekcziya-zreniya-posle-40-let/
+  - /riski-i-posledstviya/2025-04-10-ochki-posle-lazernoj-korrekczii-zreniya/
+  - /riski-i-posledstviya/glasses/
+  - /riski-i-posledstviya/pochemu-posle-50-let-ne-rekomenduetsya-lkz/
+  - /лазерная-коррекция-зрения-после-50-лет-почему-это-плохая-инвестиция/
+  - /почему-после-коррекции-стало-плохо-видно-вблизи-трейд-офф-очков/
   - /oslozhneniya/pochemu-posle-korrekczii-zreniya-vblizi-ploho-vidno/
   - /pochemu-posle-korrekczii-zreniya-vblizi-ploho-vidno/
   - /oslozhneniya/pochemu-posle-korrekczii-zreniya-vblizi-ploho-vidno/

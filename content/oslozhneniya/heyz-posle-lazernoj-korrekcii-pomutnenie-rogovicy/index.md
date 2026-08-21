@@ -2,6 +2,9 @@
 title: "Хейз (haze) после лазерной коррекции — помутнение роговицы: причины, степени, лечение"
 slug: heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy
 aliases:
+  - /oslozhneniya/haze-posle-lazernoj-korrekczii/
+  - /oslozhneniya/heyz-haze-posle-frk-prk/
+  - /хейз-haze-после-фрк-и-transprk-мутная-пелена-которая-не-уходит/
   - /heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy/
   - /oslozhneniya/heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy/
   - /heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy/

@@ -2,6 +2,7 @@
 title: "Децентрация оптической зоны: что это и почему это почти невозможно исправить?"
 slug: decentraciya-opticheskoj-zony
 aliases:
+  - /riski-i-posledstviya/decentraciya-zony-ablyacii/
   - /decentraciya-opticheskoj-zony/
   - /riski-i-posledstviya/decentraciya-opticheskoj-zony/
 date: 2026-03-01T10:00:00+03:00

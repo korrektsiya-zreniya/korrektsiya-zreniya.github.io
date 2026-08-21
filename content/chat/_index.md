@@ -11,6 +11,11 @@ keywords:
   - "lasik chat telegram"
   - "осложнения после лазерной коррекции чат пациентов"
   - "реальные отзывы о лазерной коррекции форум чат"
+
+aliases:
+  - /chat/2025-w18/
+  - /chat/infokampaniya-ssg-psihologiya-2025-w18/
+  - /infokampaniya-ssg-psihologiya-2025-w18/
 ---
 
 👉 **[Вступить в независимый Telegram-чат пострадавших от ЛКЗ (t.me/lasik_chat)](https://t.me/lasik_chat)**

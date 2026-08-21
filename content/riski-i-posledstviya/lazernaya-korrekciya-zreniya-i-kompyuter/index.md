@@ -21,6 +21,9 @@ keywords:
   - компьютерный синдром после лкз
   - чувствительность к синему свету монитора после ласик
 aliases:
+  - /oslozhneniya/pochemu-posle-lkz-v-kompyutere-rasplyvayutsya-bukvy/
+  - /riski-i-posledstviya/ekrany-i-smartfony-posle-lkz/
+  - /riski-i-posledstviya/kompyuternyj-sindrom-posle-lkz/
   - /kompyuternyj-sindrom-posle-lkz/
   - /pochemu-posle-lkz-v-kompyutere-rasplyvayutsya-bukvy/
   - /neperenosimost-ekranov-posle-lazernoj-korrekczii-zreniya/

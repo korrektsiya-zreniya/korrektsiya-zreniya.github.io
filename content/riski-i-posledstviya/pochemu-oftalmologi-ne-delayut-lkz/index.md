@@ -22,6 +22,17 @@ keywords:
   - "врачи-офтальмологи не делают LASIK"
 draft: false
 aliases:
+  - /oslozhneniya/pochemu-vrachi-ne-provodjat-lasik-na-sobstvennyh-glazah/
+  - /riski-i-posledstviya/mnenie-oftalmologov-o-lazernoj-korrekcii/
+  - /riski-i-posledstviya/pochemu-oftalmologi-hodyat-v-ochkah-i-ne-delayut-sebe-lasik/
+  - /riski-i-posledstviya/pochemu-oftalmologi-ne-delayut-lazernuyu-korrekciyu-sebe/
+  - /riski-i-posledstviya/pochemu-okulisty-ne-delayut-sebe-lazernuyu-korrekciyu/
+  - /riski-i-posledstviya/pochemu-vrachi-ne-delayut-lazernuyu-korrekciyu-zreniya-sebe/
+  - /riski-i-posledstviya/pochemu-vrachi-ne-delayut-sebe-i-rodstvennikam-lkz/
+  - /riski-i-posledstviya/pochemu-vrachi-ne-delayut-sebe-lazernuyu-korrekciyu/
+  - /voprosy-i-otvety/mnenie-oftalmologov-o-lazernoj-korrekcii/
+  - /молчаливое-нет-офтальмологов-взгляд-врачей-на-лкз/
+  - /почему-сами-врачи-в-очках-правда-об-офтальмологах-и-лазерной-коррекции/
   - /mnenie-oftalmologov-o-lazernoj-korrekcii/
   - /pochemu-vrachi-ne-delayut-sebe-lazernuyu-korrekciyu/
   - /pochemu-vrachi-ne-delayut-sebe-i-rodstvennikam-lkz/

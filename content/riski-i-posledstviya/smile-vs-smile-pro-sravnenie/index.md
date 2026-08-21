@@ -26,6 +26,39 @@ keywords:
   - смайл или фемтоласик сравнение
   - почему smile pro такой дорогой
 aliases:
+  - /femtolasik-vs-smile-sravnenie/
+  - /kakoj-metod-lazernoj-korrekcii-luchshe/femtolasik-vs-smile-sravnenie/
+  - /kakoj-metod-lazernoj-korrekcii-luchshe/nuzhno-li-pereplachivat-za-smile-pro/
+  - /kliniki/smilepro-moscow/
+  - /mozhno-li-spat-na-boku-posle-smile-pro/
+  - /oslozhneniya/dvoenie-posle-smile-smile-pro/
+  - /oslozhneniya/samaya-dorogaya-korrekciya-zreniya-smile-pro-i-razocharovanie/
+  - /oslozhneniya/smile-pro-korrekciya-zreniya-chto-eto-otzyvy-riski/
+  - /oslozhneniya/smile-pro-korrekciya-zreniya-otzyvy-cena-riski/
+  - /oslozhneniya/zrenie-posle-smile-pro-ne-vosstanovilos/
+  - /otzyvy/negativnie-otzivi-smile-pro/
+  - /otzyvy/smile-ili-smile-pro/
+  - /otzyvy/smile-pro-kto-ispytyval-bol-forum/
+  - /otzyvy/smile-pro-reabilitacziya-otzyvy/
+  - /pochemu-korrekcziya-smile-pro-nebezopasna-otzyvy-paczientov/
+  - /riski-i-posledstviya/mozhno-li-spat-na-boku-posle-smile-pro/
+  - /riski-i-posledstviya/pochemu-korrekcziya-smile-pro-nebezopasna-otzyvy-paczientov/
+  - /riski-i-posledstviya/rabota-za-kompyuterom-posle-smile-pro/
+  - /riski-i-posledstviya/skolko-stoit-smile-pro-smajl-pro-stoimost/
+  - /riski-i-posledstviya/smile-pro-moskva-razoblachenie/
+  - /riski-i-posledstviya/smile-pro-moskva-smilepro-moscow-razoblachenie/
+  - /riski-i-posledstviya/smile-pro-razvod-ili-net/
+  - /riski-i-posledstviya/stoit-li-pereplachivat-za-smile-pro/
+  - /skolko-stoit-smile-pro-smajl-pro-stoimost/
+  - /smile-pro-korrekciya-zreniya-otzyvy-cena-riski/
+  - /smile-pro-moskva-smilepro-moscow-razoblachenie/
+  - /smile-pro-razvod-ili-net/
+  - /smile-pro-reabilitacziya-otzyvy/
+  - /stoit-li-pereplachivat-za-smile-pro/
+  - /двоение-после-smile-smile-pro/
+  - /можно-ли-сидеть-за-компьютером-и-в-телефоне-после-smile-pro/
+  - /правда-о-smile-pro-отзывы-пострадавших-потеря-вакуума-и-недокоррекция/
+  - /смайл-или-смайл-про-отзывы-минусы-и-разница/
   - /smile-ili-smile-pro/
   - /smile-vs-smile-pro/
   - /nuzhno-li-pereplachivat-za-smile-pro/

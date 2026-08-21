@@ -26,6 +26,8 @@ tags:
   - obzor-klinik
   - negativnyj-opyt
 aliases:
+  - /kliniki/smilepro-moscow-otzyvy-korrekciya/
+  - /smilepro-moscow-otzyvy-korrekciya/
   - /smile-pro-moskva-smilepro-moscow-razoblachenie/
   - /smile-pro-moskva-razoblachenie/
   - /smilepro-moscow/

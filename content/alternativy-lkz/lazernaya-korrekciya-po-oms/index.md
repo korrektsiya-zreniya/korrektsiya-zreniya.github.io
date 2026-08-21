@@ -2,6 +2,7 @@
 title: "Лазерная коррекция зрения по ОМС бесплатно в 2026 году: как получить квоту, клиники, риски и отзывы"
 slug: lazernaya-korrekciya-po-oms
 aliases:
+  - /pravo/lazernaya-korrekciya-zreniya-po-oms/
   - /alternativy-lkz/lazernaya-korrekciya-po-oms/
   - /lazernaya-korrekciya-po-oms/
 description: "Лазерная коррекция зрения по ОМС бесплатно: кому положена квота в 2026 году, перечень показаний, какие клиники оперируют (МНТК, Гельмгольца), на каком оборудовании и скрытые риски."

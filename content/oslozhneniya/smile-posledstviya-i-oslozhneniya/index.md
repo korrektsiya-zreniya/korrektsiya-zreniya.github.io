@@ -23,6 +23,7 @@ keywords:
   - реабилитация после смайл про отзывы
   - почему смайл про опаснее ласик
 aliases:
+  - /oslozhneniya/chto-budut-esli-glaza-v-vakuume-suction-loss-smile/
   - /oslozhneniya/smile-posledstviya-i-oslozhneniya/
   - /smile-pro-korrekciya-zreniya-chto-eto-otzyvy-riski/
   - /smile-pro-korrekciya-zreniya-otzyvy-cena-riski/

@@ -19,6 +19,9 @@ keywords:
   - "какие последствия после операции лазером по укреплению сетчатки"
   - "нужно ли укреплять сетчатку перед лазерной коррекцией"
 aliases:
+  - /faq/lazernaya-koagulyaciya-i-korrekciya-otlichiya/
+  - /lazernaya-koagulyaciya-i-korrekciya-otlichiya/
+  - /riski-i-posledstviya/lazernaya-koagulyaciya-setchatki-pered-korrekciej-zreniya-pplk/
   - /lazernaya-koagulyaciya-setchatki-pered-korrekciej-zreniya-pplk/
   - "/коагуляция-сетчатки-пплк-перед-лазерной-коррекцией-навязанная-услуга-и-реальные-риски/"
 slug: lazernaya-koagulyacziya-setchatki-pplk-otzyvy

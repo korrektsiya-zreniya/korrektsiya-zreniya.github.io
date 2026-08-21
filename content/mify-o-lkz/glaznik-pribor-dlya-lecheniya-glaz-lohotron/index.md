@@ -2,6 +2,8 @@
 title: "Аппарат Глазник — развод или нет? Прибор для глаз — полный лохотрон: реальные отзывы и цена"
 slug: "apparat-glaznik-razvod-ili-net-lohotron"
 aliases:
+  - /aparat-glaznik-i-domashnij-lazer-pomozhet-li-on-vosstanovit-zrenie/
+  - /riski-i-posledstviya/domashnij-lazer-glaznik-razvod-ili-net/
   - /domashnij-lazer-glaznik-razvod-ili-net/
   - /domashniy-lazer-glaznik-razvod/
   - /alternativy-lkz/domashniy-lazer-glaznik-razvod/

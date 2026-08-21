@@ -6,6 +6,9 @@ slug: "oftalmologicheskaya-klinika-kuzlyar-na-lobachevskogo-kazan"
 description: "Обзор клиники Офтальмологическая клиника «Кузляр» на Лобачевского в Казань. Отзывы пациентов о лазерной коррекции зрения, оборудование, методы коррекции."
 city: "Казань"
 aliases:
+  - /kliniki/oftalmologicheskaya-klinika-kuzlyar-na-chistopolskoy/
+  - /kliniki/oftalmologicheskaya-klinika-kuzlyar-na-lobachevskogo/
+  - /oftalmologicheskaya-klinika-kuzlyar-na-chistopolskoy/
   - /oftalmologicheskaya-klinika-kuzlyar-na-lobachevskogo/
 tags:
   - obzor-klinik

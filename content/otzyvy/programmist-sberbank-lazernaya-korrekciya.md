@@ -18,6 +18,10 @@ tags:
   - smile-pro
   - negativnyj-opyt
   - otzyvy
+
+aliases:
+  - /otzyvy/istoriya-programmista-sbera-posle-lasik/
+  - /история-программиста-сбербанка-аудиозапись-которая-разрушает-мифы-о-lasik/
 ---
 
 ## О ком речь

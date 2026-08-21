@@ -20,6 +20,7 @@ keywords:
   - смещение лоскута роговицы после удара
   - почему лоскут не прирастает после ласик
 aliases:
+  - /riski-i-posledstviya/mozhet-li-isportitsya-zrenie-posle-lazernoj-korrekczii/
   - /fitnes-posle-lkz/
   - /femtolasik-protivopokazaniya-sport/
   - /riski-i-posledstviya/fitnes-posle-lkz/

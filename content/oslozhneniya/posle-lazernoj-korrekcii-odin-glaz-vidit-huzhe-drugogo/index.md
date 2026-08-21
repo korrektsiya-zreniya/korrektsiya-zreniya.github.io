@@ -1,17 +1,21 @@
 ---
-title: "После лазерной коррекции зрения один глаз видит хуже другого: почему и что делать"
+title: "Почему после лазерной коррекции зрения один глаз видит хуже другого: 7 причин и что делать"
 slug: posle-lazernoj-korrekcii-odin-glaz-vidit-huzhe-drugogo
 aliases:
-  - /oslozhneniya/posle-lazernoj-korrekcii-odin-glaz-vidit-huzhe-drugogo/
+  - /faq/pochemu-odin-glaz-vidit-huzhe/
+  - /oslozhneniya/odin-glaz-vidit-huzhe-drugogo-posle-korrekcii/
+  - /oslozhneniya/pochemu-odin-glaz-stal-huzhe-videt-posle-lazernoj-korrekczii/
+  - /oslozhneniya/posle-korrekcii-zreniya-odin-glaz-vidit-huzhe/
+  - /riski-i-posledstviya/pochemu-odin-glaz-vidit-huzhe-posle-lkz/
+  - /почему-один-глаз-видит-хуже-другого-после-коррекции-признак-неудачи/
   - /pochemu-odin-glaz-stal-huzhe-videt-posle-lazernoj-korrekczii/
   - /pochemu-odin-glaz-vidit-huzhe-posle-lkz/
   - /posle-korrekcii-zreniya-odin-glaz-vidit-huzhe/
   - /odin-glaz-vidit-huzhe-drugogo-posle-korrekcii/
-  - /oslozhneniya/posle-lazernoj-korrekcii-odin-glaz-vidit-huzhe-drugogo/
   - /pochemu-odin-glaz-vidit-huzhe/
 type: post
 date: 2025-12-19
-description: "Почему после лазерной коррекции зрения один глаз видит хуже другого? Полный разбор: норма заживления или осложнение, недокоррекция, скрытый астигматизм, децентрация и чек-лист действий."
+description: "Почему после лазерной коррекции один глаз видит хуже другого? Главные причины: недокоррекция, асимметричный синдром сухого глаза, децентрация лазера, скрытый астигматизм. Что делать пациенту."
 keywords:
   - после лазерной коррекции зрения один глаз видит хуже другого почему
   - после лазерной коррекции один глаз видит хуже другого почему

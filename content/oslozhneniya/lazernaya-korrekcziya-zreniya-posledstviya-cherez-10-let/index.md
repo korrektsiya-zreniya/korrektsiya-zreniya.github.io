@@ -2,6 +2,11 @@
 title: "Лазерная коррекция зрения: последствия через 10 лет"
 slug: lazernaya-korrekcziya-zreniya-posledstviya-cherez-10-let
 aliases:
+  - /10-20-лет-после-лазера-бомба-замедленного-действия/
+  - /oslozhneniya/lasik-dolgosrochnye-posledstviya-otzyvy-spustya-gody/
+  - /oslozhneniya/lasik-otzyvy-spustya-mnogo-let-dolgosrochnye-posledstviya/
+  - /otzyvy/2025-04-03-lazernaya-korrekciya-zreniya-otzyvy-spustya-mnogo-let/
+  - /riski-i-posledstviya/otzyvy-posle-lazernoj-korrekcii-spustya-gody/
   - /oslozhneniya/lazernaya-korrekcziya-zreniya-posledstviya-cherez-10-let/
 type: post
 tags:

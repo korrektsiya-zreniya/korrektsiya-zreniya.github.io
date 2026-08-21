@@ -13,6 +13,8 @@ keywords:
   - "бактериальный кератит после ласик"
   - "инфекция под лоскутом lasik"
 aliases:
+  - /oslozhneniya/infekcii-posle-lasik/
+  - /oslozhneniya/infekczii-posle-lazernoj-korrekczii-zreniya/
   - "/инфекции-и-кератиты-после-лазерной-коррекции-когда-в-глаз-занесли-грязь/"
 slug: keratit-i-infekciya-posle-lazernoj-korrekcii
 ---

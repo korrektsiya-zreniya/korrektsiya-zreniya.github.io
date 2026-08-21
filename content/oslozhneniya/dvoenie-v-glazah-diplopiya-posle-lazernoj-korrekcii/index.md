@@ -15,6 +15,9 @@ keywords:
   - "монокулярное двоение после коррекции зрения"
   - "ghosting призрак изображения после операции"
 aliases:
+  - /oslozhneniya/dvoenie-v-glazah-posle-lazernoj-korrekcii-zreniya/
+  - /oslozhneniya/dvoenie-v-glazah-posle-lazernoj-korrekczii/
+  - /pobochnye-effekty/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekczii-zreniya/
   - "/двоение-в-глазах-после-лазерной-коррекции-зрения-диплопия-и-гостинг/"
   - "/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekczii-zreniya/"
 slug: dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii

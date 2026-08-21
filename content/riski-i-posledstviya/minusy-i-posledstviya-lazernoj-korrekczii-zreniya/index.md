@@ -2,6 +2,30 @@
 title: "Минусы и последствия лазерной коррекции зрения, которые скрывают врачи — реальные риски и осложнения"
 slug: minusy-i-posledstviya-lazernoj-korrekczii-zreniya-kotorye-skryvayut-vrachi
 aliases:
+  - /chto-delat-esli/esli-posle-lkz-stalo-huzhe/
+  - /faq/
+  - /faq/rasshifrovka-oftalmologicheskih-terminov/
+  - /oslozhneniya/2024-10-16-lasik-i-bolshie-zrachki-istoriya-bolezni-1/
+  - /oslozhneniya/2024-10-16-lasik-i-bolshie-zrachki-istoriya-bolezni-2/
+  - /oslozhneniya/bol-posle-lazernoj-korrekczii-zreniya/
+  - /oslozhneniya/mushki-v-glazah-posle-lazernoj-korrekczii/
+  - /oslozhneniya/neperenosimost-ekranov-posle-lazernoj-korrekczii-zreniya/
+  - /oslozhneniya/pochemu-smile-ne-delayut-dokorrekciyu/
+  - /oslozhneniya/relex-smile-oslozhneniya-i-riski/
+  - /oslozhneniya/stoit-li-delat-lazernuyu-korrekciyu-zreniya/
+  - /ostrota-zreniya-ne-garantiya-kachestva/
+  - /pobochnye-effekty/chuvstvitelnost-k-sinemu-cvetu-i-gadzhetam-posle-lkz/
+  - /pobochnye-effekty/halo-effect/
+  - /pochemu-smile-ne-bolee-bezopasen/
+  - /post/greeting/
+  - /relex-smile-oslozhneniya-i-riski/
+  - /riski-i-posledstviya/2025-04-09-mozhno-li-oslepnut-posle-lazernoj-korrekczii-zreniya-vrachi-oftalmologi-skryvayut-pravdu/
+  - /riski-i-posledstviya/kosmetika-pod-loskutom/
+  - /riski-i-posledstviya/lazernaya-korrekciya-pri-malom-minuse-riski/
+  - /riski-i-posledstviya/mif-o-bezopasnosti-smile/
+  - /riski-i-posledstviya/ostrota-zreniya-ne-garantiya-kachestva/
+  - /riski-i-posledstviya/pochemu-smile-ne-bolee-bezopasen/
+  - /riski-i-posledstviya/vozhdenie-nochyu-posle-lazernoj-korrekcii-sovety/
   - /riski-i-posledstviya/minusy-i-posledstviya-lazernoj-korrekczii-zreniya-kotorye-skryvayut-vrachi/
   - /riski-i-posledstviya/minusy-i-posledstviya-lazernoj-korrekczii-zreniya/
   - /minusy-i-posledstviya-lazernoj-korrekczii-zreniya/

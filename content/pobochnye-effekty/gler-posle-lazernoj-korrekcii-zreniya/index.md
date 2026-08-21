@@ -2,6 +2,20 @@
 title: Глэр эффект после лазерной коррекции зрения
 slug: gler-posle-lazernoj-korrekcii-zreniya
 aliases:
+  - /effekt-zvyozdochek-svetovye-bliki-starbursts/
+  - /kak-vidyat-fonari-posle-lkz/
+  - /oreoly-i-galo/
+  - /pobochnye-effekty/2025-04-03-gler-posle-lazernoj-korrekcii-zreniya/
+  - /pobochnye-effekty/2025-04-15-effekt-zvyozdochek-svetovye-bliki-starbursts/
+  - /pobochnye-effekty/2025-04-15-oreoly-i-galo/
+  - /pobochnye-effekty/oreoly-i-galo/
+  - /pobochnye-effekty/starburst/
+  - /pobochnye-effekty/starbursts-posle-lasik/
+  - /riski-i-posledstviya/kak-vidyat-fonari-posle-lkz-foto-effektov/
+  - /riski-i-posledstviya/kak-vidyat-fonari-posle-lkz/
+  - /riski-i-posledstviya/oslozhneniya/problemy-nochnogo-zreniya/
+  - /riski-i-posledstviya/starburst-i-oreoly-nochyu/
+  - /starburst-i-oreoly-nochyu/
   - /pobochnye-effekty/gler-posle-lazernoj-korrekcii-zreniya/
   - /gler-posle-lazernoj-korrekcii-zreniya/
 

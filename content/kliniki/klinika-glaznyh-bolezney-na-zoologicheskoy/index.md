@@ -26,16 +26,18 @@ tags:
   - obzor-klinik
   - negativnyj-opyt
 aliases:
-  - /kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/
+  - /smile-pro-moskva-smilepro-moscow-razoblachenie/
+  - /smile-pro-moskva-razoblachenie/
   - /smilepro-moscow/
   - /kliniki/smilepro-moscow/
+  - /kliniki/smile-pro-zoologicheskaya-adres-licenziya/
+  - /smile-pro-zoologicheskaya-adres-licenziya/
+  - /kliniki/klinika-glaznyh-bolezney-moskva-proverka/
+  - /klinika-glaznyh-bolezney-moskva-proverka/
+  - /kliniki/klinika-glaznye-bolezni/
+  - /klinika-glaznye-bolezni/
   - /kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/
-  - /kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/
-  - /kliniki/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/
-  - /kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/
-  - /kliniki/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/
-  - /kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/
-  - /kliniki/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/
+  - /klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/
 ---
 
 «Клиника глазных болезней» на **Зоологической улице, дом 22, Москва** — одно из самых раскрученных мест лазерной коррекции в столице, работающее через сайт **smilepro.moscow** под брендом **Клиника SmilePro** (ранее EyeWorld).

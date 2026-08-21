@@ -17,6 +17,9 @@ keywords:
   - ласик при простуде
   - смile при орви
   - когда нельзя делать коррекцию зрения
+
+aliases:
+  - /riski-i-posledstviya/pochemu-nelzya-delat-lkz-pri-prostude/
 ---
 
 ## Мнение форумов, клиник и врачей: две взаимоисключающие позиции

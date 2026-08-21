@@ -20,6 +20,9 @@ tags:
   - voprosy-i-otvety
   - alternativy
   - reabilitaciya
+
+aliases:
+  - /riski-i-posledstviya/kogda-mozhno-linzy-posle-lkz/
 ---
 
 ## Почему нельзя надевать линзы сразу после операции

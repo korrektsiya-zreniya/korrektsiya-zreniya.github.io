@@ -9,6 +9,9 @@ keywords:
   - твердотельный лазер для глаз
   - uv solid state laser ablation
   - лазерная коррекция без запаха
+
+aliases:
+  - /oborudovanie/ziemer-aquariuz/
 ---
 
 **Ziemer AQUARIUZ** — это "черный лебедь" в мире лазерной коррекции. Это **не** эксимерный лазер (как все остальные: Alcon, Zeiss MEL 90, Schwind) и **не** фемтосекундный лазер. Это первый в мире **твердотельный лазер** (Solid-State Laser) для рефракционной абляции.

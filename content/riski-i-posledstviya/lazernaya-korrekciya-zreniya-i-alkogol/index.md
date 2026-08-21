@@ -15,6 +15,9 @@ tags:
   - reabilitaciya
   - zazhivlenie
 type: post
+
+aliases:
+  - /riski-i-posledstviya/lazernaya-korrekciya-zreniya-i-alkogol/
 ---
 
 «А пиво-то можно?» — один из самых частых вопросов перед и после операции. Клиники говорят «нельзя пару дней». На деле всё сложнее.

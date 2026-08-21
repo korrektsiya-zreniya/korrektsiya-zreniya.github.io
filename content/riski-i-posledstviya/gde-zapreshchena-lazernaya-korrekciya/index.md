@@ -16,6 +16,7 @@ keywords:
   - "лазерная коррекция зрения запрещена"
   - "fda lasik warnings"
 aliases:
+  - /riski-i-posledstviya/gde-zapreshchena-lazernaya-korrekciya/
   - "/где-запрещена-лазерная-коррекция-зрения-почему-lasik-ограничивают-в-европе-и-сша/"
 slug: gde-zapreshchena-lazernaya-korrekciya
 ---

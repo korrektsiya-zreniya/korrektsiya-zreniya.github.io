@@ -19,6 +19,9 @@ keywords:
   - лазер ziemer отзывы врачей
   - femto z8 vs visumax
 weight: -5
+
+aliases:
+  - /oborudovanie/femto-z8-neo-ziemer-razbor/
 ---
 
 ## Введение: что такое FEMTO Z8 NEO и почему о нём нужно говорить

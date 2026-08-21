@@ -6,6 +6,7 @@ slug: "glaznaya-klinika-kirioko-krasnodar"
 description: "Обзор клиники Глазная клиника «Кири-Око» в Краснодар. Отзывы пациентов о лазерной коррекции зрения, оборудование, методы коррекции."
 city: "Краснодар"
 aliases:
+  - /kliniki/glaznaya-klinika-kirioko-krasnodar/
   - /kliniki/glaznaya-klinika-kirioko/
   - /glaznaya-klinika-kirioko/
 tags:

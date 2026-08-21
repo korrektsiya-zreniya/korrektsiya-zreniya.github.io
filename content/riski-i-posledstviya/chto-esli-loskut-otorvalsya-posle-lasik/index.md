@@ -17,6 +17,9 @@ tags:
   - oslozhneniya
 thumbnail: "/chto-esli-loskut-otorvalsya-posle-lasik/flap-loss.webp"
 type: post
+
+aliases:
+  - /riski-i-posledstviya/chto-esli-loskut-otorvalsya-posle-lasik/
 ---
 
 ## Отвечаем сразу: НЕТ, лоскут не вырастет заново

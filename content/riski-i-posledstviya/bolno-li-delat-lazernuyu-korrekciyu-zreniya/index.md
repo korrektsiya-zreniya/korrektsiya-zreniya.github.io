@@ -16,6 +16,7 @@ keywords:
   - "все минусы операции ласик на глазах"
   - "больно ли делать лазерную коррекцию"
 aliases:
+  - /riski-i-posledstviya/bolno-li-delat-lazernuyu-korrekciyu-zreniya/
   - "/больно-ли-делать-лазерную-коррекцию-зрения-вся-правда-об-операции-и-отходняке/"
 slug: bolno-li-delat-lazernuyu-korrekciyu-zreniya
 ---

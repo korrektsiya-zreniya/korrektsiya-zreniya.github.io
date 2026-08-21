@@ -31,6 +31,7 @@ tags:
   - posledstviya
   - video
 aliases:
+  - /novosti/2025-07-28-broken-eyes-2024-dokumentalnyj-film-o-posledstviyah-i-pobochnyh-effektah-lazernoj-korrekczii-zreniya/
   - /broken-eyes-2024-документальный-фильм-о-последствиях-и-побочных-эффектах-лазерной-коррекции-зрения/
   - /novosti/broken-eyes-2024-dokumentalnyj-film-o-posledstviyah-i-pobochnyh-effektah-lazernoj-korrekczii-zreniya/
 ---

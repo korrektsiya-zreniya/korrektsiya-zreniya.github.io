@@ -14,6 +14,7 @@ keywords:
   - "синдром визуального снега"
   - "шум в глазах после коррекции"
 aliases:
+  - /oslozhneniya/vizualnyy-sneg-posle-lazernoy-korrekcii/
   - "/синдром-визуального-снега-visual-snow-после-лазерной-коррекции-зрения/"
 slug: vizualnyy-sneg-posle-lazernoy-korrekcii
 ---

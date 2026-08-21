@@ -2,6 +2,7 @@
 title: Кастомизированные склеральные линзы с коррекцией аберраций пациентам после ЛКЗ
 slug: kastomizirovannye-skleralnye-linzy-s-korrekcziej-aberraczij-paczientam-posle-lkz
 aliases:
+  - /novosti/2024-04-22-kastomizirovannye-skleralnye-linzy-s-korrekcziej-aberraczij-paczientam-posle-lkz/
   - /novosti/kastomizirovannye-skleralnye-linzy-s-korrekcziej-aberraczij-paczientam-posle-lkz/
 date: 2024-04-22
 

@@ -15,6 +15,9 @@ tags:
   - kachestvo-zhizni
   - voprosy-i-otvety
 type: post
+
+aliases:
+  - /riski-i-posledstviya/profprigodnost-posle-lkz-mashinisty-piloty/
 ---
 
 Мечта о небе, железной дороге или службе в правоохранительных органах часто разбивается о проблемы со зрением. Казалось бы, лазерная коррекция зрения (ЛКЗ) — идеальное решение: сделал операцию и получил заветную «единицу».

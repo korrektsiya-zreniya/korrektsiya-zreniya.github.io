@@ -2,6 +2,7 @@
 title: "Почему после лазерной коррекции зрения один глаз видит хуже другого: 7 причин и что делать"
 slug: posle-lazernoj-korrekcii-odin-glaz-vidit-huzhe-drugogo
 aliases:
+  - /oslozhneniya/posle-lazernoj-korrekcii-odin-glaz-vidit-huzhe-drugogo/
   - /faq/pochemu-odin-glaz-vidit-huzhe/
   - /oslozhneniya/odin-glaz-vidit-huzhe-drugogo-posle-korrekcii/
   - /oslozhneniya/pochemu-odin-glaz-stal-huzhe-videt-posle-lazernoj-korrekczii/

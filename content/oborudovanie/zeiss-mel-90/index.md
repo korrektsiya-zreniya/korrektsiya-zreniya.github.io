@@ -4,6 +4,9 @@ slug: zeiss-mel-90
 description: "Обзор эксимерного лазера ZEISS MEL 90. Особенности переключения частоты 250/500 Гц, технология Triple-A и использование в ReLEx SMILE (для докоррекций)."
 date: 2026-01-28
 type: post
+
+aliases:
+  - /oborudovanie/zeiss-mel-90/
 ---
 
 **ZEISS MEL 90** — это "рабочая лошадка" компании Carl Zeiss. Если вам делают [SMILE](/smile-posledstviya-i-oslozhneniya/), этот лазер не используется (там работает VisuMax). Но если вам нужна докоррекция после SMILE или вы делаете PRESBYOND, вы встретитесь именно с MEL 90.

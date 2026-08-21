@@ -20,6 +20,7 @@ keywords:
   - форум о лазерной коррекции смайл
   - сайт vseosmile ru обман
 aliases:
+  - /forum-vseosmile-ru-otzyvy-razvod-pravda/
   - /vseosmile-ru-otzyvy/
   - /forum-vseosmile-ru/
   - /mify-o-lkz/vseosmile-ru-otzyvy/

@@ -17,6 +17,9 @@ tags:
   - lasik
   - istorii-paczientov
 type: post
+
+aliases:
+  - /riski-i-posledstviya/sportsmeny-posle-lazernoj-korrekcii-zreniya/
 ---
 
 Клиники лазерной коррекции обожают хвастаться знаменитыми спортсменами, которые сделали LASIK: Тайгер Вудс, ЛеБрон Джеймс, Грег Мэддакс. Но о тех, кому операция сломала карьеру или зрение, они молчат.

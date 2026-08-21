@@ -17,6 +17,7 @@ keywords:
   - "mirvaso гало эффект"
   - "не проходит гало после коррекции"
 aliases:
+  - /riski-i-posledstviya/kak-umenshit-galo-i-glare-posle-korrekcii/
   - "/как-уменьшить-гало-после-лазерной-коррекции-правда-о-чудо-каплях/"
   - /metody-lecheniya/kak-umenshit-galo-i-glare-posle-korrekcii/
 slug: kak-umenshit-galo-i-glare-posle-korrekcii

@@ -8,6 +8,9 @@ keywords:
   - allegretto wave eye-q 400hz
   - лазер аллегретто отзывы
   - allegretto vs ex500
+
+aliases:
+  - /oborudovanie/alcon-allegretto-wave-eye-q/
 ---
 
 Если EX500 — это современный спорткар, то **Allegretto Wave Eye-Q** — это надежный немецкий седан 2010-х годов. Это предшественник современной линейки Wavelight, который до сих пор верой и правдой служит во многих клиниках (особенно в региональных и бюджетных).

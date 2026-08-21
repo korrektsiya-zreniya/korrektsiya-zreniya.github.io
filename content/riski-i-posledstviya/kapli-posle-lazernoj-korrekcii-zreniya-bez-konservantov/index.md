@@ -16,6 +16,7 @@ keywords:
   - "перед коррекцией зрения нужно ли какие нибудь капли закапать"
   - "нужно ли капать глазные капли перед лазерным лечением глаукомы"
 aliases:
+  - /riski-i-posledstviya/kapli-posle-lazernoj-korrekcii-zreniya-bez-konservantov/
   - "/капли-после-лазерной-коррекции-зрения-зачем-выжигают-глаза-консервантами/"
 slug: kapli-posle-lazernoj-korrekcii-zreniya-bez-konservantov
 ---

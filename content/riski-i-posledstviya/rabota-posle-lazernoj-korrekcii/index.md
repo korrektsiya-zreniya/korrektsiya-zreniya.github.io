@@ -21,6 +21,7 @@ keywords:
   - "ночное вождение после лазерной коррекции"
   - "водительские права после лазерной коррекции"
 aliases:
+  - /riski-i-posledstviya/rabota-posle-lazernoj-korrekcii/
   - "/skolko-dney-vosstanovlenie-posle-lazernoj-korrekcii/"
 slug: rabota-posle-lazernoj-korrekcii
 ---

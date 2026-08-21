@@ -20,6 +20,9 @@ tags:
   - topografiya
 thumbnail: "/kastomizirovannaya-lazernaya-korrekciya-neregulyarnaya-rogovica/tcat-ablation.webp"
 type: post
+
+aliases:
+  - /oslozhneniya/kastomizirovannaya-lazernaya-korrekciya-neregulyarnaya-rogovica/
 ---
 
 Вы сделали лазерную коррекцию. Прошли годы, а зрение не радует: двоится, расплывается в сумерках, вокруг фар — звёздные лучи, которые не исчезают ни днём, ни ночью. Вы идёте к окулисту, делаете топографию, и врач говорит: «У вас децентрированная зона абляции» или «Малая оптическая зона». Звучит как приговор. Но это не приговор. Это — исправимо.

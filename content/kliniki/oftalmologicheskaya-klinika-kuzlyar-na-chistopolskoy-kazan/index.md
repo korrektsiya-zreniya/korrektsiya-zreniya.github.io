@@ -6,6 +6,7 @@ slug: "oftalmologicheskaya-klinika-kuzlyar-na-chistopolskoy-kazan"
 description: "Обзор клиники Офтальмологическая клиника «Кузляр» на Чистопольской в Казань. Отзывы пациентов о лазерной коррекции зрения, оборудование, методы коррекции."
 city: "Казань"
 aliases:
+  - /kliniki/oftalmologicheskaya-klinika-kuzlyar-na-chistopolskoy-kazan/
   - /oftalmologicheskaya-klinika-kuzlyar-na-chistopolskoy/
 tags:
   - obzor-klinik

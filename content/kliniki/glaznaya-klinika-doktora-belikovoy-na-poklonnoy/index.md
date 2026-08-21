@@ -13,6 +13,7 @@ tags:
   - obzor-klinik
   - kak-vybrat-kliniku
 aliases:
+  - /kliniki/glaznaya-klinika-doktora-belikovoy-na-poklonnoy/
   - /glaznaya-klinika-doktora-belikovoy/
 ---
 

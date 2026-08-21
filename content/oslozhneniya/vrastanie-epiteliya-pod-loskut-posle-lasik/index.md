@@ -13,6 +13,7 @@ keywords:
   - "lasik докоррекция осложнения врастания"
   - "epithelial ingrowth lasik"
 aliases:
+  - /oslozhneniya/vrastanie-epiteliya-pod-loskut-posle-lasik/
   - "/врастание-эпителия-невидимая-угроза-после-lasik-и-докоррекции/"
 slug: vrastanie-epiteliya-pod-loskut-posle-lasik
 ---

@@ -14,6 +14,9 @@ tags:
   - otzyvy
   - riski
 type: post
+
+aliases:
+  - /riski-i-posledstviya/delayut-li-programmisty-lazernuyu-korrekciyu/
 ---
 
 Среди программистов и системных администраторов отношение к лазерной коррекции крайне неоднозначное. С одной стороны — дискомфорт от очков в наушниках, с другой — риск потерять профпригодность.

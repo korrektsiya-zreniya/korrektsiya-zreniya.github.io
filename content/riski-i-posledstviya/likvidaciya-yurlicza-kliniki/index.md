@@ -19,6 +19,7 @@ keywords:
   - куда подать иск если клиника ликвидирована
   - ликвидация ооо клиники что с договором
 aliases:
+  - /riski-i-posledstviya/likvidaciya-yurlicza-kliniki/
   - /likvidacija-jurlica-kliniki/
 ---
 

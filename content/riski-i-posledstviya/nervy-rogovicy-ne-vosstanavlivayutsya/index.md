@@ -15,6 +15,7 @@ tags:
   - suhost-glaz
   - issledovaniya
 aliases:
+  - /riski-i-posledstviya/nervy-rogovicy-ne-vosstanavlivayutsya/
   - /issledovaniya/nervy-rogovicy-ne-vosstanavlivayutsya/
 ---
 

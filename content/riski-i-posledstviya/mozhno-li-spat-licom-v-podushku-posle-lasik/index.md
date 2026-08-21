@@ -18,6 +18,9 @@ tags:
   - reabilitaciya
 thumbnail: "/mozhno-li-spat-licom-v-podushku-posle-lasik/son-posle-lasik.webp"
 type: post
+
+aliases:
+  - /riski-i-posledstviya/mozhno-li-spat-licom-v-podushku-posle-lasik/
 ---
 
 Пациенты после LASIK часто получают от хирурга список «нельзя»: не тереть глаза, не заниматься контактным спортом, не попадать под удары. Но один вопрос остаётся без ответа: **можно ли спать лицом в подушку?**

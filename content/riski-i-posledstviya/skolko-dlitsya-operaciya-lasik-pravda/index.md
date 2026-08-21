@@ -13,6 +13,7 @@ keywords:
   - "болезненность лазерной коррекции"
   - "мифы о быстроте ласика"
 aliases:
+  - /riski-i-posledstviya/skolko-dlitsya-operaciya-lasik-pravda/
   - "/10-минут-операции-против-всей-жизни-скорость-как-главный-маркетинговый-трюк/"
   - /voprosy-i-otvety/skolko-dlitsya-operaciya-lasik-pravda/
 slug: skolko-dlitsya-operaciya-lasik-pravda

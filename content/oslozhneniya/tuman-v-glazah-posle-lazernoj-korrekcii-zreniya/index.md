@@ -16,6 +16,7 @@ keywords:
   - "мутное зрение после коррекции"
   - "пелена перед глазами после смайл"
 aliases:
+  - /oslozhneniya/tuman-v-glazah-posle-lazernoj-korrekcii-zreniya/
   - "/туман-в-глазах-после-лазерной-коррекции-зрения-отек-сухость-или-хейз/"
 slug: tuman-v-glazah-posle-lazernoj-korrekcii-zreniya
 ---

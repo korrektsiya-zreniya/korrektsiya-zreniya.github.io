@@ -17,6 +17,7 @@ keywords:
   - "после лазерной коррекции зрения потом от физической нагрузки зрение может падать"
   - "можно ли физическая нагрузка после лазерного коррекции зрения"
 aliases:
+  - /riski-i-posledstviya/sport-posle-lazernoj-korrekcii-zreniya-ogranicheniya/
   - "/спорт-после-лазерной-коррекции-какие-физические-нагрузки-запрещены-навсегда/"
 slug: sport-posle-lazernoj-korrekcii-zreniya-ogranicheniya
 ---

@@ -19,6 +19,9 @@ tags:
   - oms
 thumbnail: "/kak-strahovka-vozmestila-lazernuyu-korrekciyu-zreniya/strahovka-vozmestila.webp"
 type: post
+
+aliases:
+  - /pravo/kak-strahovka-vozmestila-lazernuyu-korrekciyu-zreniya/
 ---
 
 После неудачной лазерной коррекции зрения вопрос денег встаёт так же остро, как вопрос здоровья. Лечение осложнений стоит сотни тысяч рублей: склеральные линзы, кросс-линкинг роговицы, повторные операции, бесконечные курсы увлажняющих капель и противовоспалительных препаратов. Не каждый может выложить такую сумму из своего кармана.

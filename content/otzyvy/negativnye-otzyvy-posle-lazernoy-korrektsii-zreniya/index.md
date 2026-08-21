@@ -13,6 +13,7 @@ tags:
 keywords:
   - "Слепота"
 aliases:
+  - /otzyvy/negativnye-otzyvy-posle-lazernoy-korrektsii-zreniya/
   - "/негативные-отзывы-о-лазерной-коррекции-зрения-о-чем-молчат-клиники/"
 slug: negativnye-otzyvy-posle-lazernoy-korrektsii-zreniya
 ---

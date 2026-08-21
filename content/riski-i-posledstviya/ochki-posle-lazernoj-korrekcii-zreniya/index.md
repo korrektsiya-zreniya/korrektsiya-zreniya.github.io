@@ -14,6 +14,9 @@ tags:
   - riski
   - reabilitaciya
 type: post
+
+aliases:
+  - /riski-i-posledstviya/ochki-posle-lazernoj-korrekcii-zreniya/
 ---
 
 Реклама обещает «жизнь без очков». Но правда в том, что многим пациентам приходится снова их надевать уже через год, а другим — сразу после выхода из клиники для специфических задач.

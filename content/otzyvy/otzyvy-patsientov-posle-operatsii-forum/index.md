@@ -20,6 +20,7 @@ tags:
   - mify-o-lkz
 type: post
 aliases:
+  - /otzyvy/otzyvy-patsientov-posle-operatsii-forum/
   - /otzyvy-patsientov-posle-operatsii-forum/
 ---
 

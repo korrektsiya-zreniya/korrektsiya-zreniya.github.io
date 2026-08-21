@@ -12,6 +12,9 @@ keywords:
 tags:
   - obzor-klinik
   - kak-vybrat-kliniku
+
+aliases:
+  - /novosti/bolnichnyj-posle-lazernoj-korrekcii-v-chastnoj-klinike/
 ---
 
 <div style="background-color: #fff3cd; color: #856404; padding: 15px; border-radius: 4px; margin-bottom: 20px; border-left: 5px solid #ffeeba; font-size: 0.9em;">

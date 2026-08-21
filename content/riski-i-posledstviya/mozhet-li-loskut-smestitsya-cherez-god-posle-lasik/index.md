@@ -20,6 +20,9 @@ tags:
   - lasik
 thumbnail: "/mozhet-li-loskut-smestitsya-cherez-god-posle-lasik/loskut-god.webp"
 type: post
+
+aliases:
+  - /riski-i-posledstviya/mozhet-li-loskut-smestitsya-cherez-god-posle-lasik/
 ---
 
 Вы сделали LASIK или Femto-LASIK год назад. Зрение отличное, глаза не беспокоят. Однажды утром вы просыпаетесь, трёте глаз от души — и вдруг чувствуете боль, картинка «плывёт», появился туман. Паника: *«Неужели лоскут сдвинулся?! Мне же говорили — через полгода он полностью прирастёт!»*

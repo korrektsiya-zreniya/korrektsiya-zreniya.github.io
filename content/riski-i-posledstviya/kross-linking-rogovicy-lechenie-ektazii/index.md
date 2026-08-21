@@ -15,6 +15,7 @@ tags:
   - ektaziya
   - lechenie
 aliases:
+  - /riski-i-posledstviya/kross-linking-rogovicy-lechenie-ektazii/
   - /lechenie-oslozhnenij/kross-linking-rogovicy-lechenie-ektazii/
 ---
 

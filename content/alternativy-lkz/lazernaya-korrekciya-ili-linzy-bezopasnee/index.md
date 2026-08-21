@@ -21,6 +21,7 @@ keywords:
   - "контактные линзы риски осложнения"
   - "очки безопаснее лазерной коррекции"
 aliases:
+  - /lazernaya-korrekciya-ili-linzy-bezopasnee/
   - "/lkz-ili-linzy-chto-bezopasnee/"
 ---
 

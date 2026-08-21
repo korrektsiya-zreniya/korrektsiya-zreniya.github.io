@@ -14,6 +14,9 @@ tags:
   - oslozhneniya
   - nochnoe-zrenie
 type: post
+
+aliases:
+  - /oslozhneniya/poliomiya-prizrachnye-izobrazheniya-posle-lkz/
 ---
 
 Если после операции вы видите не просто двоение, а «шлейфы», «тени» или **очень много призрачных изображений** от одного источника света — это состояние называется **полиопия**.

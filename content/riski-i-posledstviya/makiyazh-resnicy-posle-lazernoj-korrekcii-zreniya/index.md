@@ -14,6 +14,7 @@ keywords:
   - "ламинирование ресниц после лазерной коррекции зрения"
   - "почему после лазерной коррекции зрения нельзя красить ресницы"
 aliases:
+  - /riski-i-posledstviya/makiyazh-resnicy-posle-lazernoj-korrekcii-zreniya/
   - "/макияж-и-ресницы-после-лазерной-коррекции-красота-или-слепота/"
 slug: makiyazh-resnicy-posle-lazernoj-korrekcii-zreniya
 ---

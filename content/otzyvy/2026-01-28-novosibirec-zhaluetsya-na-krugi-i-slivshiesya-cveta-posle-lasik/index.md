@@ -2,6 +2,7 @@
 title: "«Круги и слившиеся светофоры»: водитель потерял ночное зрение после лазерной коррекции. Ошибка врачей?"
 slug: novosibirec-zhaluetsya-na-krugi-i-slivshiesya-cveta-posle-lasik
 aliases:
+  - /otzyvy/2026-01-28-novosibirec-zhaluetsya-na-krugi-i-slivshiesya-cveta-posle-lasik/
   - /otzyvy/novosibirec-zhaluetsya-na-krugi-i-slivshiesya-cveta-posle-lasik/
   - /novosibirec-zhaluetsya-na-krugi-i-slivshiesya-cveta-posle-lasik/
 type: post

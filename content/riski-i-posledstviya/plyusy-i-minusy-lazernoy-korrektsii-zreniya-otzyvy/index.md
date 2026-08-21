@@ -13,6 +13,7 @@ keywords:
   - "правдивые результаты после коррекции зрения лазером"
   - "жизнь после лазерной коррекции зрения отзывы"
 aliases:
+  - /riski-i-posledstviya/plyusy-i-minusy-lazernoy-korrektsii-zreniya-otzyvy/
   - "/плюсы-и-минусы-лазерной-коррекции-зрения-стоит-ли-рисковать-здоровьем/"
 slug: plyusy-i-minusy-lazernoy-korrektsii-zreniya-otzyvy
 ---

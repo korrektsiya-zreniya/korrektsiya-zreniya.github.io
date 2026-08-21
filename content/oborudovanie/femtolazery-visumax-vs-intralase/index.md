@@ -16,6 +16,9 @@ keywords:
   - "какой фемтолазер лучше"
   - "femtolaser visumax отзывы"
   - "femto ldv vs visumax"
+
+aliases:
+  - /oborudovanie/femtolazery-visumax-vs-intralase/
 ---
 
 ## Роль фемтосекундного лазера в коррекции зрения

@@ -9,6 +9,9 @@ tags:
   - oslozhneniya
 description: "«У нас такое впервые», «Вы — единственный пациент с такой проблемой» — почему врачи лгут об уникальности ваших осложнений и как это разрушает психику."
 image: "gaslighting-in-ophthalmology-first-patient-syndrome/marketing-scam-100-percent.jpg"
+
+aliases:
+  - /riski-i-posledstviya/gaslighting-in-ophthalmology-first-patient-syndrome/
 ---
 
 Вы приходите к хирургу через месяц после операции. Ваши глаза горят огнем, изображение двоится, а ночные фонари превратились в гигантские взрывы. Вы ждете помощи. Но вместо этого слышите фразу, которая становится началом психологического кошмара:

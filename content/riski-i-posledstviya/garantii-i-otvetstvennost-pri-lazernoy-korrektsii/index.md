@@ -16,6 +16,7 @@ keywords:
   - "суд с клиникой лазерной коррекции"
   - "осложнения лазерной коррекции кто виноват"
 aliases:
+  - /riski-i-posledstviya/garantii-i-otvetstvennost-pri-lazernoy-korrektsii/
   - "/гарантии-на-лазерную-коррекцию-зрения-несет-ли-клиника-ответственность-за-результат/"
 slug: garantii-i-otvetstvennost-pri-lazernoy-korrektsii
 ---

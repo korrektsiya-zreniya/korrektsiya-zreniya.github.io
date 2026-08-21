@@ -17,6 +17,9 @@ tags:
   - protivopokazaniya
   - oslozhneniya
 type: post
+
+aliases:
+  - /riski-i-posledstviya/lazernaya-korrekciya-pri-raznom-minuse/
 ---
 
 «У меня минус три — мне же точно можно?» — самый частый вопрос. Ответ зависит не только от диоптрий, но и от толщины роговицы, размера зрачка и десятка других параметров. Разберём каждый случай.

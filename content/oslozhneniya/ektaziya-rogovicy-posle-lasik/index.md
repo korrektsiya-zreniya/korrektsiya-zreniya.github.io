@@ -15,6 +15,7 @@ keywords:
   - "выпячивание роговицы после операции"
   - "кросслинкинг после lasik"
 aliases:
+  - /oslozhneniya/ektaziya-rogovicy-posle-lasik/
   - "/эктазия-роговицы-keratoconus-после-lasik-как-лазер-разрушает-биомеханику-глаза/"
 slug: ektaziya-rogovicy-posle-lasik
 ---

@@ -17,6 +17,7 @@ keywords:
   - "можно ли после операции на глаза носить линзы"
   - "можно ли после коррекции зрения носить линзы"
 aliases:
+  - /riski-i-posledstviya/mozhno-li-nosit-linzy-posle-korrektsii/
   - "/можно-ли-носить-линзы-после-лазерной-коррекции-зрения/"
 slug: mozhno-li-nosit-linzy-posle-korrektsii
 ---

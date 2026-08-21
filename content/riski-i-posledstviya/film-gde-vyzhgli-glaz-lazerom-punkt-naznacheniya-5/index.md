@@ -20,6 +20,7 @@ keywords:
   - "может ли лазер сжечь глаз"
 slug: film-gde-vyzhgli-glaz-lazerom-punkt-naznacheniya-5
 aliases:
+  - /riski-i-posledstviya/film-gde-vyzhgli-glaz-lazerom-punkt-naznacheniya-5/
   - "/film-gde-lazernoy-korrektsiey-vyzhgli-glaz/"
   - "/punkt-naznacheniya-glaza/"
   - "/punkt-naznacheniya-korrekciya-zreniya/"

@@ -16,6 +16,7 @@ tags:
 
 type: post
 aliases:
+  - /riski-i-posledstviya/nauchnye-issledovaniya-o-lazernoj-korrekczii-zreniya/
   - /issledovaniya/nauchnye-issledovaniya-o-lazernoj-korrekczii-zreniya/
 ---
 

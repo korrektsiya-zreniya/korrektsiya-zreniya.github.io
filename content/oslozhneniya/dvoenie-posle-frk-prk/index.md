@@ -17,7 +17,8 @@ keywords:
   - "двоится после фоторефракционной кератэктомии"
   - "трансфрк двоение"
   - "гостинг после фрк"
-aliases: []
+aliases:
+  - /oslozhneniya/dvoenie-posle-frk-prk/ []
 slug: dvoenie-posle-frk-prk
 ---
 

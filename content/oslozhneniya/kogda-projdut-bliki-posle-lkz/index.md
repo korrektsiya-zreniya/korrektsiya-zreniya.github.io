@@ -19,6 +19,7 @@ keywords:
   - блики после smile pro через сколько
   - не проходят блики после лазерной коррекции что делать
 aliases:
+  - /oslozhneniya/kogda-projdut-bliki-posle-lkz/
   - /kogda-proydut-bliki-posle-lkz/
 ---
 

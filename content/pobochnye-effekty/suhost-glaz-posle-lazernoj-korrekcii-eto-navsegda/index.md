@@ -17,6 +17,9 @@ tags:
   - otzyvy
 thumbnail: "/suhost-glaz-posle-lazernoj-korrekcii-eto-navsegda/suhost-glaz-realnye-istorii.webp"
 type: post
+
+aliases:
+  - /pobochnye-effekty/suhost-glaz-posle-lazernoj-korrekcii-eto-navsegda/
 ---
 
 Главный вопрос, который люди задают после операции — и на который клиники дают самый уклончивый ответ: **пройдёт ли сухость глаз, или это теперь навсегда?**

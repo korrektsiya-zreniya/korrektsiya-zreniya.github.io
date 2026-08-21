@@ -13,6 +13,7 @@ keywords:
   - "потеря зрения последствия операции на глаза"
   - "ослеп после лазерной коррекции зрения истории"
 aliases:
+  - /riski-i-posledstviya/mozhno-li-oslepink-posle-lazernoj-korrekcii/
   - "/можно-ли-ослепнуть-после-лазерной-коррекции-правда-об-инвалидности/"
 slug: mozhno-li-oslepink-posle-lazernoj-korrekcii
 ---

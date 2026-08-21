@@ -15,6 +15,9 @@ tags:
   - oslozhneniya
   - povtornaya-operaciya
 type: post
+
+aliases:
+  - /riski-i-posledstviya/skolko-raz-mozhno-delat-lazernuyu-korrekciyu/
 ---
 
 Короткий ответ: **формально — несколько раз. Практически — каждая следующая операция опаснее предыдущей, и рано или поздно роговица заканчивается.**

@@ -16,6 +16,7 @@ keywords:
   - "регресс после ласик"
   - "навсегда ли делается лазерная коррекция зрения"
 aliases:
+  - /riski-i-posledstviya/na-skolko-let-hvataet-lazernoj-korrekcii-zreniya/
   - "/на-сколько-лет-хватает-лазерной-коррекции-зрения-почему-минус-всегда-возвращается/"
 slug: na-skolko-let-hvataet-lazernoj-korrekcii-zreniya
 ---

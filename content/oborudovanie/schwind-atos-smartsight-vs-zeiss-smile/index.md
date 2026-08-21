@@ -19,6 +19,7 @@ keywords:
   - "микрорез лазерная коррекция"
   - "visumax atos сравнение"
 aliases:
+  - /oborudovanie/schwind-atos-smartsight-vs-zeiss-smile/
   - "/schwind-atos-smartsight-или-zeiss-smile-visumax-какой-микрорез-выбрать-чтобы-не-ослепнуть/"
 slug: schwind-atos-smartsight-vs-zeiss-smile
 ---

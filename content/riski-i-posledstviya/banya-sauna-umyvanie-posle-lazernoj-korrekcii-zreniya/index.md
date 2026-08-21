@@ -14,6 +14,7 @@ keywords:
   - "можно ли мыться после лазерной коррекции зрения"
   - "через сколько можно ходить в баню после коррекции зрения"
 aliases:
+  - /riski-i-posledstviya/banya-sauna-umyvanie-posle-lazernoj-korrekcii-zreniya/
   - "/баня-сауна-и-умывание-после-лазерной-коррекции-гигиена-без-риска/"
 slug: banya-sauna-umyvanie-posle-lazernoj-korrekcii-zreniya
 ---

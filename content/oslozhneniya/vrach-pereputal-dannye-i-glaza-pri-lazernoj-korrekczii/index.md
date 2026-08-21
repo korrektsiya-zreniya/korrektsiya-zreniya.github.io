@@ -12,6 +12,9 @@ keywords:
   - "в лазер ввели чужие данные"
   - "человеческий фактор в офтальмологии"
 slug: vrach-pereputal-dannye-i-glaza-pri-lazernoj-korrekczii
+
+aliases:
+  - /oslozhneniya/vrach-pereputal-dannye-i-glaza-pri-lazernoj-korrekczii/
 ---
 
 В рекламных проспектах клиник микрохирургии глаза процесс лазерной коррекции описывается как чудо абсолютной, космической точности: _«Умный лазер делает всё сам, 100% компьютерный контроль исключает любые ошибки»_.

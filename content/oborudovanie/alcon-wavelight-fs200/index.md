@@ -4,6 +4,9 @@ slug: alcon-wavelight-fs200
 description: "Обзор фемтосекундного лазера Alcon FS200. Самое быстрое создание лоскута для LASIK и проблема Opaque Bubble Layer (OBL)."
 date: 2026-01-28
 type: post
+
+aliases:
+  - /oborudovanie/alcon-wavelight-fs200/
 ---
 
 **Alcon Wavelight FS200** часто работает в паре с эксимером EX500. Вместе они образуют "Refractive Suite" — самую быструю связку оборудования на рынке.

@@ -15,6 +15,7 @@ tags:
   - zazhivlenie
   - issledovaniya
 aliases:
+  - /riski-i-posledstviya/prochnost-loskuta-issledovanie-2-4-proczenta/
   - /issledovaniya/prochnost-loskuta-issledovanie-2-4-proczenta/
 ---
 

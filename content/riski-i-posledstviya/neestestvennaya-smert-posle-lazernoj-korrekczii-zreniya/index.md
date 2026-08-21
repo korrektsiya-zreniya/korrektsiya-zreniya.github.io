@@ -15,6 +15,7 @@ keywords:
   - "хроническая боль после ласика"
   - "лишился карьеры после лазерной коррекции"
 aliases:
+  - /riski-i-posledstviya/neestestvennaya-smert-posle-lazernoj-korrekczii-zreniya/
   - /depressiya-i-suicid-posle-lasik/
   - /oslozhneniya/lazernaya-korrekciya-i-depressiya/
   - /otzyvy/depressiya-i-suicid-posle-lasik/

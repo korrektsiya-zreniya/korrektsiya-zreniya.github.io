@@ -9,6 +9,9 @@ keywords:
   - smartsight vs smile
   - лазерная коррекция smartsight отзывы
   - schwind atos характеристики
+
+aliases:
+  - /oborudovanie/schwind-atos/
 ---
 
 **Schwind Atos** — это ответ немецкой инженерии на монополию ZEISS. Долгое время (более 10 лет) операция по удалению лентикулы выполнялась только на лазерах VisuMax (SMILE). Schwind Atos нарушил эту тишину, представив технологию **SmartSight**.

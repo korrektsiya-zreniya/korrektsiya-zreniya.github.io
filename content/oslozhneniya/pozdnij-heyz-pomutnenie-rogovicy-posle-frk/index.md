@@ -12,6 +12,9 @@ keywords:
   - "регресс после фрк"
   - "haze роговица"
 slug: pozdnij-heyz-pomutnenie-rogovicy-posle-frk
+
+aliases:
+  - /oslozhneniya/pozdnij-heyz-pomutnenie-rogovicy-posle-frk/
 ---
 
 Считается, что результаты лазерной коррекции зрения стабильны, а все осложнения и побочные эффекты проявляются исключительно в первые месяцы восстановления. Однако существует патология, которая рушит этот миф — **поздний хейз (Late-Onset Corneal Haze)**.

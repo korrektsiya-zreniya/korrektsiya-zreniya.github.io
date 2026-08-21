@@ -26,6 +26,7 @@ keywords:
   - смайл или фемтоласик сравнение
   - почему smile pro такой дорогой
 aliases:
+  - /riski-i-posledstviya/smile-vs-smile-pro-sravnenie/
   - /femtolasik-vs-smile-sravnenie/
   - /kakoj-metod-lazernoj-korrekcii-luchshe/femtolasik-vs-smile-sravnenie/
   - /kakoj-metod-lazernoj-korrekcii-luchshe/nuzhno-li-pereplachivat-za-smile-pro/

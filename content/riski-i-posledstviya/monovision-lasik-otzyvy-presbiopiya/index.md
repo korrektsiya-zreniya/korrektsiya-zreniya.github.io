@@ -16,6 +16,7 @@ keywords:
   - "пресбиласик цена и отзывы"
   - "monovision lasik последствия"
 aliases:
+  - /riski-i-posledstviya/monovision-lasik-otzyvy-presbiopiya/
   - "/моновижн-monovision-и-пресбиласик-как-офтальмологи-ломают-мозгу-3d-зрение/"
 slug: monovision-lasik-otzyvy-presbiopiya
 ---

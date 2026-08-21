@@ -16,6 +16,7 @@ keywords:
   - "какие последствия могут быть после лазерной коррекции зрения"
   - "опасна ли коррекция зрения"
 aliases:
+  - /riski-i-posledstviya/pochemu-posle-lkz-padaet-zrenie-regress/
   - "/почему-после-лазерной-коррекции-зрения-снова-падает-зрение-регресс-эктазия-и-скрытые-риски/"
 slug: pochemu-posle-lkz-padaet-zrenie-regress
 ---

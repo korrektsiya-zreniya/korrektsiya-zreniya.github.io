@@ -18,6 +18,9 @@ keywords:
   - лазерная коррекция и парфюм
   - лкз и аэрозоли
   - че через сколько можно брызгаться духами после ласик
+
+aliases:
+  - /riski-i-posledstviya/duhi-i-dezodorant-posle-lazernoy-korrekcii/
 ---
 
 ## Введение: почему о духах молчат в клиниках

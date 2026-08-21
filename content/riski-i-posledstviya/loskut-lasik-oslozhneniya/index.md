@@ -20,6 +20,9 @@ keywords:
   - "осложнения флэпа ласик"
   - "стринги лоскута ласик"
   - "dlk после ласик"
+
+aliases:
+  - /riski-i-posledstviya/loskut-lasik-oslozhneniya/
 ---
 
 ## Осложнения лоскута при LASIK

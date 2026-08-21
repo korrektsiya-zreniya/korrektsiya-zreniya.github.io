@@ -16,6 +16,9 @@ tags:
   - kachestvo-zhizni
 type: post
 weight: 45
+
+aliases:
+  - /riski-i-posledstviya/skolko-vremeni-spat-na-spine-posle-lazernoj-korrekcii/
 ---
 
 После лазерной коррекции зрения (ЛКЗ) пациент получает длинный список ограничений, и одно из самых неудобных касается сна. Многим кажется странным требование контролировать позу во время бессознательного состояния.

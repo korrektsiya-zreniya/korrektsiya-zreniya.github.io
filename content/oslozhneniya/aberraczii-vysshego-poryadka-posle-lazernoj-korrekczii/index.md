@@ -16,6 +16,7 @@ keywords:
   - "сферические аберрации ласик"
   - "hoa лазерная коррекция глаза"
 aliases:
+  - /oslozhneniya/aberraczii-vysshego-poryadka-posle-lazernoj-korrekczii/
   - "/аберрации-высшего-порядка-hoa-почему-зрение-100-но-всё-двоится/"
 slug: aberraczii-vysshego-poryadka-posle-lazernoj-korrekczii
 ---

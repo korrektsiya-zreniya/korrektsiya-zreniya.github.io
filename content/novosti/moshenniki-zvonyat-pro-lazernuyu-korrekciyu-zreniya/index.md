@@ -21,6 +21,9 @@ tags:
   - obman
 thumbnail: "/moshenniki-zvonyat-pro-lazernuyu-korrekciyu-zreniya/moshenniki-zvonki.webp"
 type: post
+
+aliases:
+  - /novosti/moshenniki-zvonyat-pro-lazernuyu-korrekciyu-zreniya/
 ---
 
 Если вам хоть раз звонили с незнакомого номера и спрашивали про лазерную коррекцию зрения — вы не одиноки. За последний год резко выросло количество жалоб на такие звонки. Людям предлагают «бесплатную операцию», проводят «опросы пациентов», дарят «подарки» — и всё это с одной целью: выманить деньги или личные данные.

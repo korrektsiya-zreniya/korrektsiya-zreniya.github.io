@@ -14,6 +14,7 @@ keywords:
   - "можно ли спать без маски после коррекции зрения"
   - "смещение лоскута во сне после операции"
 aliases:
+  - /oslozhneniya/kak-spat-posle-lazernoj-korrekcii-zreniya/
   - "/как-спать-после-лазерной-коррекции-зрения-можно-ли-на-животе-или-на-боку/"
 slug: kak-spat-posle-lazernoj-korrekcii-zreniya
 ---

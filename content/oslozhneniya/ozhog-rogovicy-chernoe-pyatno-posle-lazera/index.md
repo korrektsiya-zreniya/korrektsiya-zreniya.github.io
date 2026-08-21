@@ -13,6 +13,7 @@ keywords:
   - "черное пятно перед глазом после операции лазером"
   - "ожог роговицы лазером симптомы"
 aliases:
+  - /oslozhneniya/ozhog-rogovicy-chernoe-pyatno-posle-lazera/
   - "/ожог-роговицы-и-черное-пятно-перед-глазом-после-лазерной-коррекции/"
 slug: ozhog-rogovicy-chernoe-pyatno-posle-lazera
 ---

@@ -20,6 +20,7 @@ tags:
 type: post
 weight: 130
 aliases:
+  - /riski-i-posledstviya/oftalmologam-predlagayut-lkz-besplatno-no-oni-ne-delayut/
   - /pochemu-vrachi-oftalmologi-ne-delayut-lkz/
   - /pochemu-oftalmologi-v-ochkah/
 ---

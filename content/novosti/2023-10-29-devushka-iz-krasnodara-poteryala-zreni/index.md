@@ -6,6 +6,7 @@ thumbnail: /devushka-iz-krasnodara-poteryala-zrenie-i-oslepla-posle-lasik/devush
 
 slug: devushka-iz-krasnodara-poteryala-zrenie-i-oslepla-posle-lasik
 aliases:
+  - /novosti/2023-10-29-devushka-iz-krasnodara-poteryala-zreni/
   - /девушка-из-краснодара-потеряла-зрение-и-ослепла-после-lasik/
 type: post
 description: "Девушка из Краснодара ослепла после LASIK из-за ошибки врача и сбоя оборудования. Врачи затягивали с лечением, что привело к потере зрения."

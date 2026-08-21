@@ -13,6 +13,7 @@ keywords:
   - "капли для глаз после ласика пожизненно"
   - "нейропатическая боль после коррекции зрения"
 aliases:
+  - /oslozhneniya/sindrom-suhogo-glaza-posle-lasik/
   - "/сухость-глаза-после-ласик-пожизненная-зависимость-от-капель/"
 slug: sindrom-suhogo-glaza-posle-lasik
 ---

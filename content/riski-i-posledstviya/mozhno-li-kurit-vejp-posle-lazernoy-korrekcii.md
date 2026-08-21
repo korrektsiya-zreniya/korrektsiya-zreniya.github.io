@@ -18,6 +18,9 @@ keywords:
   - вейпинг и глазная хирургия
   - диффузный ламеллярный кератит вейп
   - DLK после вейпа
+
+aliases:
+  - /riski-i-posledstviya/mozhno-li-kurit-vejp-posle-lazernoy-korrekcii/
 ---
 
 ## «Я после операции вышел на крыльцо, затянулся — и глаз заплыл»

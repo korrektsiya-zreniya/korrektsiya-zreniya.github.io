@@ -19,6 +19,9 @@ tags:
   - sovety-i-rekomendatsii
 thumbnail: "/kak-zhivut-posle-neudachnogo-lasika/zhizn-posle-neudachnogo-lasika.webp"
 type: post
+
+aliases:
+  - /riski-i-posledstviya/kak-zhivut-posle-neudachnogo-lasika/
 ---
 
 ## Реальность после неудачной операции: какие симптомы мешают жить

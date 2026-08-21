@@ -13,6 +13,7 @@ keywords:
   - "истощение роговицы лазером"
   - "правда о ласике и здоровье глаз"
 aliases:
+  - /riski-i-posledstviya/vreden-li-lazer-dlya-glaz/
   - "/анатомический-вред-лазерной-коррекции-как-разрушается-глаз/"
 slug: vreden-li-lazer-dlya-glaz
 ---

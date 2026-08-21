@@ -16,6 +16,7 @@ tags:
   - oslozhneniya
 type: post
 aliases:
+  - /pravo/medekspertiza-po-lkz-fikciya/
   - /posts/medexpertiza-po-lkz-eto-fikciya/
 ---
 

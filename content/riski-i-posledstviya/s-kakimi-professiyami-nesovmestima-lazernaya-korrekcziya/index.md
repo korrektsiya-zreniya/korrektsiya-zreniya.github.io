@@ -17,6 +17,7 @@ keywords:
   - "комиссия влэк после лазерной коррекции"
   - "lasik для военных"
 aliases:
+  - /riski-i-posledstviya/s-kakimi-professiyami-nesovmestima-lazernaya-korrekcziya/
   - "/с-какими-профессиями-несовместима-лазерная-коррекция-зрения/"
 slug: s-kakimi-professiyami-nesovmestima-lazernaya-korrekcziya
 ---

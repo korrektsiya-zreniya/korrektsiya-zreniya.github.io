@@ -16,6 +16,9 @@ tags:
   - pobochnye-effekty
   - kak-vybrat-kliniku
 type: post
+
+aliases:
+  - /riski-i-posledstviya/intralase-fs150-obzor-tekhnologii/
 ---
 
 В мире офтальмологии технологии стареют быстро. Однако, просматривая прайс-листы современных клиник, вы часто встретите упоминание лазера **IntraLase FS150**. Эта модель была представлена компанией Abbott (ныне Johnson & Johnson) более десяти лет назад.

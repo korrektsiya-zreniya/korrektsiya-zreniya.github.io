@@ -12,6 +12,9 @@ keywords:
   - лазер алкон отзывы
   - ex500 vs visx
   - абляция роговицы ласик
+
+aliases:
+  - /oborudovanie/alcon-wavelight-ex500/
 ---
 
 # Alcon WaveLight EX500: Самый быстрый эксимерный лазер или скрытая угроза?

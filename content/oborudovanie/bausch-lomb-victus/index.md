@@ -8,6 +8,9 @@ keywords:
   - bausch lomb victus характеристики
   - фемтолазер виктус
   - victus vs intralase
+
+aliases:
+  - /oborudovanie/bausch-lomb-victus/
 ---
 
 **Victus** — это уникальная платформа от Bausch + Lomb. В отличие от специализированных лазеров (как VisuMax или FS200), Victus создавался как **универсал**.

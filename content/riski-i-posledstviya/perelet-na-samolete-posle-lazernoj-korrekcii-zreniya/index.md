@@ -16,6 +16,9 @@ tags:
   - sovety
 type: post
 weight: 95
+
+aliases:
+  - /riski-i-posledstviya/perelet-na-samolete-posle-lazernoj-korrekcii-zreniya/
 ---
 
 Часто пациенты приезжают на лазерную коррекцию зрения в другой город или даже страну. Естественный вопрос: «Если операция прошла успешно, можно ли мне завтра лететь домой?»

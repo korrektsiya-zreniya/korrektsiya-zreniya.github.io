@@ -16,6 +16,9 @@ tags:
   - pobochnye-effekty
   - kachestvo-zhizni
 type: post
+
+aliases:
+  - /riski-i-posledstviya/starburst-i-vertikalnoe-dvoenie/
 ---
 
 Многие пациенты после лазерной коррекции зрения (LASIK, Femto-LASIK, SMILE) сталкиваются с тем, что мир в темное время суток перестает быть четким. Вместо аккуратных точек света они видят огромные «звезды», длинные лучи или странное вытягивание светящихся объектов вверх или вниз.

@@ -2,6 +2,7 @@
 title: "Симптомы смещения лоскута после LASIK — что делать при травме глаза"
 slug: smeshhenie-loskuta-posle-mesyaca-simptomy
 aliases:
+  - /oslozhneniya/smeshhenie-loskuta-posle-mesyaca-simptomy/
   - /mozhet-li-smestitsya-loskut-cherez-mesyac/
 description: "Риск смещения лоскута через месяц после операции. Может ли флэп оторваться, что будет, если ударили в глаз, и как понять, что произошла травма."
 thumbnail: "/smeshhenie-loskuta-posle-mesyaca-simptomy/smeshhenie-loskuta-simptomy.webp"

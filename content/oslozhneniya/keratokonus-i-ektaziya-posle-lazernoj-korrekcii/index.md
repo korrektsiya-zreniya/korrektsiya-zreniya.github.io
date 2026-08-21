@@ -15,6 +15,7 @@ keywords:
   - "роговица после лазерной коррекции"
   - "кератоконус симптомы и лечение"
 aliases:
+  - /oslozhneniya/keratokonus-i-ektaziya-posle-lazernoj-korrekcii/
   - "/кератоконус-и-эктазия-после-лазерной-коррекции-когда-роговица-плывёт/"
 slug: keratokonus-i-ektaziya-posle-lazernoj-korrekcii
 ---

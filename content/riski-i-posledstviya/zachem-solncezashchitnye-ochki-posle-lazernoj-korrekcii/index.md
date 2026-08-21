@@ -16,6 +16,9 @@ tags:
   - kachestvo-zhizni
 type: post
 weight: 65
+
+aliases:
+  - /riski-i-posledstviya/zachem-solncezashchitnye-ochki-posle-lazernoj-korrekcii/
 ---
 
 После лазерной коррекции зрения (ЛКЗ) вы увидите людей в темных очках даже в пасмурную погоду или в помещении. Это не попытка скрыть следы операции от коллег, а критически важное условие сохранения результата.

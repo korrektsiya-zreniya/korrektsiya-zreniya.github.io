@@ -14,6 +14,7 @@ keywords:
   - "пплк перед лазерной коррекцией развод на деньги"
   - "неудачная лазерная коагуляция сетчатки"
 aliases:
+  - /oslozhneniya/lazernaya-koagulyaciya-setchatki-chto-eto-takoe/
   - "/пплк-сетчатки-коммерческий-развод-или-необходимость-вся-правда-об-укреплении/"
 slug: lazernaya-koagulyaciya-setchatki-chto-eto-takoe
 ---

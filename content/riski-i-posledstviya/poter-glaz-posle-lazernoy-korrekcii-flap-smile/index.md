@@ -21,6 +21,9 @@ keywords:
   - "потёр глаз после лазерной коррекции"
   - "зажмурился после ласик"
 slug: "poter-glaz-posle-lazernoy-korrekcii-flap-smile"
+
+aliases:
+  - /riski-i-posledstviya/poter-glaz-posle-lazernoy-korrekcii-flap-smile/
 ---
 
 Люди делают лазерную коррекцию и верят, что глаз после неё — как новый. Хирурги говорят: «Через месяц можете жить обычной жизнью, флэп прирастёт». Это **ложь**.

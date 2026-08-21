@@ -15,6 +15,9 @@ keywords:
   - сдвинулся лоскут после коррекции зрения
   - самодиагностика лоскута роговицы
 image: "mozhno-li-samomu-opredelit-chto-loskut-sdvinulsya/sdvig-loskuta-simptomy.webp"
+
+aliases:
+  - /riski-i-posledstviya/mozhno-li-samomu-opredelit-chto-loskut-sdvinulsya/
 ---
 
 Пациентов после LASIK и Femto-LASIK обычно предупреждают: «Если будет резкая боль, слезотечение, ухудшение зрения — срочно к врачу». Но на практике симптомы дислокации лоскута могут быть неочевидными. Разберём, что реально можно почувствовать и заметить самостоятельно, а что требует только врачебного осмотра.

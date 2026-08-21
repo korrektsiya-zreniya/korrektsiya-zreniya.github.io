@@ -2,6 +2,7 @@
 title: Канал Lazerstop – отзывы пациента МНТК Микрохирургия глаза им Федорова
 slug: kanal-lazerstop-paczient-mntk-mikrohirurgiya-glaza-im-fedorova
 aliases:
+  - /otzyvy/2025-04-08-kanal-lazerstop-paczient-mntk-mikrohirurgiya-glaza-im-fedorova/
   - /otzyvy/kanal-lazerstop-paczient-mntk-mikrohirurgiya-glaza-im-fedorova/
   - /kanal-lazerstop-paczient-mntk-mikrohirurgiya-glaza-im-fedorova/
   - /laserstop/

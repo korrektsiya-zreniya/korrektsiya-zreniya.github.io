@@ -14,6 +14,7 @@ keywords:
   - "почему после лазерной коррекции вблизи плохо видно в 45 лет"
   - "лазерная коррекция в 40 лет плюсы и минусы"
 aliases:
+  - /riski-i-posledstviya/dilemma-40-let-lazernaya-korrekciya-mnenie/
   - "/дилемма-42-лет-лазерная-коррекция-близорукости-стоит-ли-делать-в-этом-возрасте/"
 slug: dilemma-40-let-lazernaya-korrekciya-mnenie
 ---

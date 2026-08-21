@@ -15,6 +15,9 @@ keywords:
   - eye tracking лазерная коррекция
   - страх ослепнуть во время операции
 image: "mozhno-li-dvigat-glazom-vo-vremya-korrekcii/dvizhenie-glazom-lkz.webp"
+
+aliases:
+  - /riski-i-posledstviya/mozhno-li-dvigat-glazom-vo-vremya-korrekcii/
 ---
 
 Один из самых частых страхов перед кабинетом лазерного хирурга: «А что, если я моргну, чихну или случайно отведу взгляд, и лазер прожжет мне глаз насквозь?». Клиники обычно успокаивают пациентов, говоря о «совершенных системах защиты», но реальность несколько сложнее.

@@ -13,6 +13,7 @@ keywords:
   - "кружится голова после операции на глаза"
   - "адаптация мозга к новому зрению симптомы"
 aliases:
+  - /oslozhneniya/nejroadaptaciya-kak-mozg-privykaet-k-zreniyu/
   - "/нейроадаптация-после-лазерной-коррекции-почему-мозг-не-видит-новое-зрение/"
 slug: nejroadaptaciya-kak-mozg-privykaet-k-zreniyu
 ---

@@ -19,6 +19,7 @@ keywords:
   - "откат зрения после коррекции"
   - "регрессия зрения после lasik"
 aliases:
+  - /riski-i-posledstviya/otkat-zreniya-posle-lazernoj-korrekcii/
   - "/может-ли-испортиться-зрение-после-лазерной-коррекции-откат-зрения-минус-и-астигматизм/"
 slug: otkat-zreniya-posle-lazernoj-korrekcii
 ---

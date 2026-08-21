@@ -5,6 +5,9 @@ date: 2026-05-23T22:00:00+03:00
 draft: true
 tags:
   - seo
+
+aliases:
+  - /riski-i-posledstviya/seo-plan-zoologicheskaya-kokin-pozharitsky/
 ---
 
 ## Цель

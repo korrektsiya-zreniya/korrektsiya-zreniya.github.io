@@ -16,6 +16,9 @@ keywords:
   - обман в клиниках офтальмологии
   - вся правда о lasik статистика
 image: "kak-nas-obmanyvayut-v-lazernoj-korrekcii-zreniya/marketing-obman.webp"
+
+aliases:
+  - /riski-i-posledstviya/kak-nas-obmanyvayut-v-lazernoj-korrekcii-zreniya/
 ---
 
 Лазерная коррекция зрения преподносится клиниками как «чудо-технология», которая за 15 минут избавляет от очков навсегда. Но за глянцевыми буклетами с улыбающимися людьми скрывается индустрия, построенная на маркетинговых манипуляциях и замалчивании статистики.

@@ -15,6 +15,7 @@ keywords:
   - "опасна ли дешевая лазерная коррекция"
   - "стоит ли экономить на лазерной коррекции зрения"
 aliases:
+  - /riski-i-posledstviya/chem-lazernaya-korrekciya-za-30-tysyach-otlichaetsya-ot-100/
   - "/чем-отличается-лазерная-коррекция-за-30-тысяч-от-операции-за-100-тысяч/"
 slug: chem-lazernaya-korrekciya-za-30-tysyach-otlichaetsya-ot-100
 ---

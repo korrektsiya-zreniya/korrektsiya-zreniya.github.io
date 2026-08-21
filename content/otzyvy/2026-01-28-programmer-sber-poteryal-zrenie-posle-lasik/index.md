@@ -2,6 +2,7 @@
 title: "Программист Сбера: «Я потерял карьеру из-за лазерной коррекции зрения». Личный опыт"
 slug: programmer-sber-poteryal-zrenie-posle-lasik
 aliases:
+  - /otzyvy/2026-01-28-programmer-sber-poteryal-zrenie-posle-lasik/
   - /otzyvy/programmer-sber-poteryal-zrenie-posle-lasik/
   - /programmer-sber-poteryal-zrenie-posle-lasik/
 type: post

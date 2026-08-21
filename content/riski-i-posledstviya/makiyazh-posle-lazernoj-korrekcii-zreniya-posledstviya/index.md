@@ -14,6 +14,9 @@ tags:
   - reabilitaciya
   - riski
 type: post
+
+aliases:
+  - /riski-i-posledstviya/makiyazh-posle-lazernoj-korrekcii-zreniya-posledstviya/
 ---
 
 Многие пациентки спрашивают: «Можно ли делать макияж через две недели после операции на глаза?». Ответ зависит от типа косметики и того, насколько бережно вы её снимаете.

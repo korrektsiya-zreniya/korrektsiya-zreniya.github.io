@@ -13,6 +13,7 @@ keywords:
   - "почему после коррекции зрения стал плюс"
   - "регресс после лазерной коррекции отзывы"
 aliases:
+  - /oslozhneniya/posle-lazernoj-korrekcii-poyavilsya-plyus/
   - "/после-лазерной-коррекции-появился-плюс-почему-зрение-уходит-в-дальнозоркость/"
 slug: posle-lazernoj-korrekcii-poyavilsya-plyus
 ---

@@ -17,6 +17,7 @@ keywords:
   - "реабилитация после лкз"
 
 aliases:
+  - /ogranicheniya-posle-lkz-polnyy-spisok/
   - /oslozhneniya/ogranicheniya-posle-lazernoj-korrekcii-zreniya/
   - /riski-i-posledstviya/chto-nelzya-delat-posle-lazernoj-korrekcii/
   - /пожизненные-ограничения-что-вам-нельзя-будет-делать-после-лкз/

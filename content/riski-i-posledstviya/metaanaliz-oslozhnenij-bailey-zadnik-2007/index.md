@@ -14,6 +14,7 @@ tags:
   - issledovaniya
   - statistika
 aliases:
+  - /riski-i-posledstviya/metaanaliz-oslozhnenij-bailey-zadnik-2007/
   - /issledovaniya/metaanaliz-oslozhnenij-bailey-zadnik-2007/
 ---
 

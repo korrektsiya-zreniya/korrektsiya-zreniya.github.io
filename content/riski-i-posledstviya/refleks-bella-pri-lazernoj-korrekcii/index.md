@@ -17,6 +17,7 @@ keywords:
   - "потеря вакуума suction loss"
   - "айтрекер лазера точность"
 aliases:
+  - /riski-i-posledstviya/refleks-bella-pri-lazernoj-korrekcii/
   - /refleks-bella/
   - /riski-i-posledstviya/refleks-bella/
 ---

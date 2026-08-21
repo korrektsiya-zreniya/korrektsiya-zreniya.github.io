@@ -19,6 +19,7 @@ keywords:
   - "коррекция зрения медицинская помощь или косметология"
   - "право на бесплатное зрение"
 aliases:
+  - /riski-i-posledstviya/lazernaya-korrekciya-zreniya-po-oms/
   - "/лазерная-коррекция-зрения-по-омс-бесплатно-миф-или-реальный-шанс/"
   - /voprosy-i-otvety/lazernaya-korrekciya-zreniya-po-oms/
   - /pravo/lazernaya-korrekciya-zreniya-po-oms/

@@ -16,6 +16,9 @@ tags:
   - kachestvo-zhizni
 type: post
 weight: 70
+
+aliases:
+  - /riski-i-posledstviya/absolyutno-bezboleznennaya-operaciya-mif/
 ---
 
 В каждой рекламной брошюре вы прочтете фразу: **«Операция абсолютно безболезненна, используются современные капли-анестетики»**. Это полуправда, которая вводит в заблуждение миллионы людей.

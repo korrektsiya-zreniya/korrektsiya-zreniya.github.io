@@ -14,6 +14,7 @@ tags:
   - obzor-klinik
   - kak-vybrat-kliniku
 aliases:
+  - /kliniki/oftalmologicheskaya-klinika-sadko-vizhu-na-bolshoy-pokrovskoy/
   - /sadko-vizhu-nizhniy-novgorod/
 ---
 

@@ -22,6 +22,7 @@ keywords:
   - "врачи-офтальмологи не делают LASIK"
 draft: false
 aliases:
+  - /riski-i-posledstviya/pochemu-oftalmologi-ne-delayut-lkz/
   - /oslozhneniya/pochemu-vrachi-ne-provodjat-lasik-na-sobstvennyh-glazah/
   - /riski-i-posledstviya/mnenie-oftalmologov-o-lazernoj-korrekcii/
   - /riski-i-posledstviya/pochemu-oftalmologi-hodyat-v-ochkah-i-ne-delayut-sebe-lasik/

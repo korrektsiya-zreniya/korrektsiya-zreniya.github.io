@@ -16,6 +16,9 @@ keywords:
   - "mel 80 vs mel 90"
   - "лучший эксимерный лазер"
   - "сравнение лазеров для коррекции зрения"
+
+aliases:
+  - /oborudovanie/eksimernye-lazery-sravnenie/
 ---
 
 ## Ключевые параметры эксимерных лазеров

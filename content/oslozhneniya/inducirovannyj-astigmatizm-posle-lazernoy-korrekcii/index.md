@@ -14,6 +14,7 @@ keywords:
   - "астигматизм после смайл"
   - "зрение скачет после операции"
 aliases:
+  - /oslozhneniya/inducirovannyj-astigmatizm-posle-lazernoy-korrekcii/
   - "/индуцированный-неправильный-астигматизм-после-лазерной-коррекции-зрения/"
 slug: inducirovannyj-astigmatizm-posle-lazernoy-korrekcii
 ---

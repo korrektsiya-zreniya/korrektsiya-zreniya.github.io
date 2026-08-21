@@ -14,6 +14,9 @@ tags:
   - bolnichnyj
   - kliniki
 type: post
+
+aliases:
+  - /dayut-li-bolnichnyy-posle-lkz-v-omikron/
 ---
 
 ## Дают ли больничный после коррекции в клинике Омикрон?

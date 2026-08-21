@@ -13,6 +13,7 @@ keywords:
   - "неудачные операции на глаза в японии 1950-е"
   - "почему врачи офтальмологи в японии носят очки"
 aliases:
+  - /riski-i-posledstviya/pochemu-v-yaponii-zapreshchena-lazernaya-korrekciya/
   - "/правда-ли-что-в-японии-запрещена-лазерная-коррекция-зрения/"
 slug: pochemu-v-yaponii-zapreshchena-lazernaya-korrekciya
 ---

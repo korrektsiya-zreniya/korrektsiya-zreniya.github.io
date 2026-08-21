@@ -17,6 +17,7 @@ keywords:
   - "беременность после лазерной коррекции"
   - "стоит ли делать лазерную коррекцию зрения до беременности"
 aliases:
+  - /riski-i-posledstviya/beremennost-i-rody-posle-lazernoj-korrekczii/
   - "/беременность-и-естественные-роды-после-лазерной-коррекции-зрения-о-чем-молчат-врачи/"
   - "/mozhno-li-rozhat-posle-lazernoj-korrekcii-zreniya-beremennost/"
   - "/mozhno-li-rozhat-estestvenno-posle-lkz/"

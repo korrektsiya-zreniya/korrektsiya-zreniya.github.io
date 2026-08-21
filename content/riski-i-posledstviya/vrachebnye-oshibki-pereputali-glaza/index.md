@@ -16,6 +16,9 @@ tags:
   - sudebnaya-praktika
   - oslozhneniya
 type: post
+
+aliases:
+  - /riski-i-posledstviya/vrachebnye-oshibki-pereputali-glaza/
 ---
 
 Лазерная коррекция зрения часто преподносится как полностью автоматизированная процедура, где «всё делает робот». Но на самом деле лазер — это лишь инструмент в руках человека. А людям свойственно ошибаться.

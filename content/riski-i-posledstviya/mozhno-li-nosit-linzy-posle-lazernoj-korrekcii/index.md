@@ -16,6 +16,7 @@ keywords:
   - "зрение упало после ласик можно ли линзы"
   - "очки или линзы после лазерной коррекции"
 aliases:
+  - /riski-i-posledstviya/mozhno-li-nosit-linzy-posle-lazernoj-korrekcii/
   - "/можно-ли-носить-мягкие-контактные-линзы-мкл-после-лазерной-коррекции-зрения/"
 slug: mozhno-li-nosit-linzy-posle-lazernoj-korrekcii
 ---

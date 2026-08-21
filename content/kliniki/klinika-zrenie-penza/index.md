@@ -13,6 +13,7 @@ tags:
   - obzor-klinik
   - kak-vybrat-kliniku
 aliases:
+  - /kliniki/klinika-zrenie-penza/
   - /glaznaya-klinika-na-lenina-penza/
 ---
 

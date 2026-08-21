@@ -16,6 +16,9 @@ keywords:
   - "wavefront guided lasik"
   - "topography guided lasik"
   - "персонализированная лазерная коррекция"
+
+aliases:
+  - /oborudovanie/volnovoj-front-i-topoabliaciya/
 ---
 
 ## Что такое волновой фронт

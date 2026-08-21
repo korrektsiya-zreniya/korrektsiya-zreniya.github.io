@@ -16,6 +16,7 @@ keywords:
   - "лазерная коррекция зрения плюсы и минусы отзывы"
   - "плюсы и минусы лазерной коррекции зрения"
 aliases:
+  - /riski-i-posledstviya/plyusy-i-minusy-lazernoj-korrekcii-zreniya-otzyvy/
   - "/плюсы-и-минусы-лазерной-коррекции-зрения-вся-правда-о-чем-молчат-клиники/"
 slug: plyusy-i-minusy-lazernoj-korrekcii-zreniya-otzyvy
 ---

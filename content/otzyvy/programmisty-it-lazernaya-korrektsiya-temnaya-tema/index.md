@@ -16,6 +16,7 @@ keywords:
   - "после лазерной коррекции ндут буквы на телефоне gosthing"
   - "ласённая коррекция для программистов"
 aliases:
+  - /otzyvy/programmisty-it-lazernaya-korrektsiya-temnaya-tema/
   - "/почему-программисты-жалеют-о-лазерной-коррекции-двоение-ghosting-белого-кода-на-темном-фоне/"
 slug: programmisty-it-lazernaya-korrektsiya-temnaya-tema
 ---

@@ -2,6 +2,7 @@
 title: "Чат пациентов: Где искать правду и поддержку пострадавшим от лазерной коррекции?"
 slug: chat-postradavshih-ot-lazernoj-korrekcii-zreniya
 aliases:
+  - /novosti/2026-01-30-chat-postradavshih-ot-lazernoj-korrekcii-zreniya/
   - /novosti/chat-postradavshih-ot-lazernoj-korrekcii-zreniya/
 type: post
 date: 2026-01-28

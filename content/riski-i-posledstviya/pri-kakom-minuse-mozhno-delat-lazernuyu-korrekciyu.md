@@ -16,6 +16,9 @@ keywords:
   - лазерная коррекция при минус 10
   - до скольки диоптрий делают лкз
   - thin cornea laser correction range
+
+aliases:
+  - /riski-i-posledstviya/pri-kakom-minuse-mozhno-delat-lazernuyu-korrekciyu/
 ---
 
 ## Что говорят стандарты: официальные цифры

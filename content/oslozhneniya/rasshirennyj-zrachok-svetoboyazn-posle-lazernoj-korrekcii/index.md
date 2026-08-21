@@ -14,6 +14,7 @@ keywords:
   - "светобоязнь после операции на глаза"
   - "анизокория после лазерной коррекции"
 aliases:
+  - /oslozhneniya/rasshirennyj-zrachok-svetoboyazn-posle-lazernoj-korrekcii/
   - "/зрачки-и-светобоязнь-после-лазерной-коррекции-почему-мир-стал-слишком-ярким/"
 slug: rasshirennyj-zrachok-svetoboyazn-posle-lazernoj-korrekcii
 ---

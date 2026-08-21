@@ -7,6 +7,7 @@ thumbnail: /devushke-iz-orenburga-udalili-glaz-posle-lazernoj-korrekcii-zreniya/
 tags:
   - depressiya
 aliases:
+  - /novosti/2025-02-18-devushke-udalili-glaz-posle-lazernoj-korrekcii-zreniya/
   - /novosti/devushke-iz-orenburga-udalili-glaz-posle-lazernoj-korrekcii-zreniya/
   - /девушке-из-оренбурга-удалили-глаз-после-лазерной-коррекции-зрения/
   - /devushka-poteryala-glaz-posle-lazernoj-korrekczii-zreniya/

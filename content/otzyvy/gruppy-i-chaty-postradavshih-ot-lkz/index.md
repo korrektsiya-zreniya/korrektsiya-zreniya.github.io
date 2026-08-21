@@ -16,6 +16,7 @@ keywords:
   - "негативные отзывы лазерная коррекция форум"
   - "lasik complications support group"
 aliases:
+  - /otzyvy/gruppy-i-chaty-postradavshih-ot-lkz/
   - "/группы-и-чаты-пострадавших-от-лазерной-коррекции-зрения/"
 slug: gruppy-i-chaty-postradavshih-ot-lkz
 ---

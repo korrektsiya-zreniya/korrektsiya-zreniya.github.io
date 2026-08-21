@@ -9,6 +9,9 @@ keywords:
   - johnson johnson elita отзывы
   - silk vs smile
   - биконвексная лентикула
+
+aliases:
+  - /oborudovanie/johnson-johnson-elita/
 ---
 
 **ELITA** — это новейшая платформа от гиганта Johnson & Johnson Vision. Она выполняет процедуру с красивым маркетинговым названием **SILK** (Smooth Incision Lenticule Keratomileusis).

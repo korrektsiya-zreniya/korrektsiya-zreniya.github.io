@@ -14,6 +14,7 @@ tags:
   - obzor-klinik
   - kak-vybrat-kliniku
 aliases:
+  - /kliniki/glaznaya-klinika-otraslevoy-klinikodiagnosticheskiy-tsentr-gazprom/
   - /gazpromovskaya-oftalmologicheskaya-klinika/
 ---
 

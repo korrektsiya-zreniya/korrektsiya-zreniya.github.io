@@ -14,6 +14,7 @@ keywords:
   - "алкоголь после лазерной коррекции зрения"
   - "через сколько после лазерной коррекции можно пить алкоголь"
 aliases:
+  - /riski-i-posledstviya/alkogol-posle-lazernoj-korrekcii-zreniya-sroki/
   - "/алкоголь-после-лазерной-коррекции-зрения-почему-даже-бокал-вина-это-риск/"
 slug: alkogol-posle-lazernoj-korrekcii-zreniya-sroki
 ---

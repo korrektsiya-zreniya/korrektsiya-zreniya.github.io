@@ -14,6 +14,9 @@ tags:
   - bolnichnyj
   - kliniki
 type: post
+
+aliases:
+  - /dayut-li-bolnichnyy-posle-lkz-v-tri-z/
 ---
 
 **Клиника 3Z (Три З)** — федеральная сеть офтальмологических центров с отделениями в Москве, Краснодаре, Перми и других городах России. Клиника предлагает все основные методы лазерной коррекции: SMILE Pro (на VisuMax 800), Femto Super LASIK, классический LASIK и TransPRK. Подробный обзор оборудования и методик — в [отдельной статье о клинике](/oftalmologicheskaya-klinika-na-krasnyh-partizan-ranee-triz/).

@@ -16,6 +16,7 @@ tags:
   - obzor-klinik
   - kak-vybrat-kliniku
 aliases:
+  - /kliniki/oftalmologicheskaya-klinika-kuzlyar/
   - /kuzlyar-samara-otzyvy/
   - /kuzlyar-samara/
 ---

@@ -13,6 +13,7 @@ keywords:
   - "осложнения лазерной коррекции при высокой близорукости"
   - "толщина роговицы для лазерной коррекции"
 aliases:
+  - /riski-i-posledstviya/lazernaya-korrekciya-pri-vysokoj-miopii-riski/
   - "/коррекция-при-высокой-миопии-почему-оперировать-большой-минус-смертельно-опасно-для-роговицы/"
 slug: lazernaya-korrekciya-pri-vysokoj-miopii-riski
 ---

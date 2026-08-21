@@ -19,6 +19,7 @@ keywords:
   - срыв вакуума suction loss если дернуть глазом
   - саккады глаза во время лазерной коррекции
 aliases:
+  - /riski-i-posledstviya/chto-budet-esli-dernut-glazom-vo-vremya-lazernoj-korrekcii/
   - /riski-i-posledstviya/chto-budet-esli-dernut-glazom-vo-vremya-lasik/
   - /riski-i-posledstviya/chto-budet-esli-dernut-glazom-vo-vremya-operacii/
   - /riski-i-posledstviya/chto-budet-esli-poshevelit-glazom-vo-vremya-lazernoj-korrekczii/

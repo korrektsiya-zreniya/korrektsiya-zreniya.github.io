@@ -22,6 +22,9 @@ tags:
   - obzor-klinik
   - negativnyj-opyt
   - otzyvy
+
+aliases:
+  - /kliniki/pozharitsky-md-otzyvy/
 ---
 
 ## Кто такой Пожарицкий М.Д.

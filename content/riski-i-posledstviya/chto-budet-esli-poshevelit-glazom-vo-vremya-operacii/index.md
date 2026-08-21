@@ -16,6 +16,9 @@ tags:
   - kachestvo-zhizni
 type: post
 weight: 55
+
+aliases:
+  - /riski-i-posledstviya/chto-budet-esli-poshevelit-glazom-vo-vremya-operacii/
 ---
 
 Вы, наверное, слышали в рекламе клиник про эксимерные лазеры с **Eye-tracking 1000 Гц**. Звучит убедительно: _«Луч всегда следует за глазом»_, _«операция максимально безопасна»_, _«результат точен до микрона»_.

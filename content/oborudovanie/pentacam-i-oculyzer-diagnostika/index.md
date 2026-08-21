@@ -17,6 +17,9 @@ keywords:
   - "пентакам диагностика"
   - "кератотопограмма расшифровка"
   - "диагностика перед лазерной коррекцией"
+
+aliases:
+  - /oborudovanie/pentacam-i-oculyzer-diagnostika/
 ---
 
 ## Что такое Pentacam и Oculyzer (Окулайзер) в офтальмологии

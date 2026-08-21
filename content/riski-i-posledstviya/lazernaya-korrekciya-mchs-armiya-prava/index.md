@@ -15,6 +15,7 @@ keywords:
   - "работа в мчс со зрением после операции"
   - "медкомиссия на водительское удостоверение после лазерной коррекции"
 aliases:
+  - /riski-i-posledstviya/lazernaya-korrekciya-mchs-armiya-prava/
   - "/лазерная-коррекция-зрения-и-работа-мчс-спасатели-и-служба-в-армии/"
   - /voprosy-i-otvety/lazernaya-korrekciya-mchs-armiya-prava/
 slug: lazernaya-korrekciya-mchs-armiya-prava

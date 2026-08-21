@@ -20,6 +20,7 @@ tags:
   - otzyvy
 
 aliases:
+  - /otzyvy/programmist-sberbank-lazernaya-korrekciya/
   - /otzyvy/istoriya-programmista-sbera-posle-lasik/
   - /история-программиста-сбербанка-аудиозапись-которая-разрушает-мифы-о-lasik/
 ---

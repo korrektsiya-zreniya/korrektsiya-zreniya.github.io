@@ -18,6 +18,7 @@ tags:
 type: post
 weight: 40
 aliases:
+  - /riski-i-posledstviya/udar-v-glaz-posle-lasik-poterya-zreniya/
   - /lazernaya-korrekciya-ot-udara/
 ---
 

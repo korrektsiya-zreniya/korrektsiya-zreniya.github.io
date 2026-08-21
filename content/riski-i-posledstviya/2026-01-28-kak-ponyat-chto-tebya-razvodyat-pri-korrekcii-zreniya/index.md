@@ -2,6 +2,7 @@
 title: "Как понять, что тебя разводят при коррекции зрения? Чек-лист обмана в клиниках"
 slug: kak-ponyat-chto-tebya-razvodyat-pri-korrekcii-zreniya
 aliases:
+  - /riski-i-posledstviya/2026-01-28-kak-ponyat-chto-tebya-razvodyat-pri-korrekcii-zreniya/
   - /riski-i-posledstviya/kak-ponyat-chto-tebya-razvodyat-pri-korrekcii-zreniya/
 type: post
 date: 2026-01-28

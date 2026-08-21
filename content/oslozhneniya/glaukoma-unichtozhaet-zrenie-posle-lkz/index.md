@@ -14,6 +14,7 @@ keywords:
   - "контроль внутриглазного давления после операции"
   - "селективная лазерная трабекулопластика слт"
 aliases:
+  - /oslozhneniya/glaukoma-unichtozhaet-zrenie-posle-lkz/
   - "/глаукома-и-лазерная-коррекция-как-операция-скрывает-потерю-зрения/"
 slug: glaukoma-unichtozhaet-zrenie-posle-lkz
 ---

@@ -18,6 +18,9 @@ tags:
   - obzor-klinik
   - negativnyj-opyt
   - otzyvy
+
+aliases:
+  - /kliniki/vrach-kokin-otzyvy/
 ---
 
 ## Кто такой врач Кокин

@@ -13,6 +13,7 @@ tags:
   - obzor-klinik
   - kak-vybrat-kliniku
 aliases:
+  - /kliniki/meditsinskiy-tsentr-millenium-klinik/
   - /meditsinskiy-tsentr-millenium-klinik-kazan/
 ---
 

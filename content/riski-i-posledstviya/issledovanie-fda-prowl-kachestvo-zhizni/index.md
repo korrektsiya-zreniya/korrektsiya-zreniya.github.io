@@ -15,6 +15,7 @@ tags:
   - issledovaniya
   - kachestvo-zhizni
 aliases:
+  - /riski-i-posledstviya/issledovanie-fda-prowl-kachestvo-zhizni/
   - /issledovaniya/issledovanie-fda-prowl-kachestvo-zhizni/
 ---
 

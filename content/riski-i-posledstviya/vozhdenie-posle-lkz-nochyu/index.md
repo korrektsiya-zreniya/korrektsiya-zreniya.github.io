@@ -20,6 +20,7 @@ keywords:
   - пупиллометрия размер зрачка в темноте ласик
   - можно ли водить машину ночью после лазерной коррекции
 aliases:
+  - /riski-i-posledstviya/vozhdenie-posle-lkz-nochyu/
   - /vozhdenie-nochyu-posle-lazernoj-korrekcii-sovety/
   - /kak-vidyat-fonari-posle-lkz/
   - /kak-vidyat-fonari-posle-lkz-foto-effektov/

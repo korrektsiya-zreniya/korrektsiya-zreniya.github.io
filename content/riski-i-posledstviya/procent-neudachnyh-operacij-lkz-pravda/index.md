@@ -13,6 +13,7 @@ keywords:
   - "результаты лазерной коррекции через 10 лет статистика"
   - "неудачный ласик процент осложнений"
 aliases:
+  - /riski-i-posledstviya/procent-neudachnyh-operacij-lkz-pravda/
   - "/реальный-процент-неудачных-операций-о-чем-молчат-клиники-лкз/"
 slug: procent-neudachnyh-operacij-lkz-pravda
 ---

@@ -13,6 +13,7 @@ tags:
   - obzor-klinik
   - kak-vybrat-kliniku
 aliases:
+  - /kliniki/kaluzhskaya-klinika-mtk-mikrohirurgiya-glaza-na-lenina-tula/
   - /kaluzhskaya-klinika-mtk-mikrohirurgiya-glaza-tula/
 ---
 

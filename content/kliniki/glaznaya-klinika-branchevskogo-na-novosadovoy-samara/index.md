@@ -6,6 +6,7 @@ slug: "glaznaya-klinika-branchevskogo-na-novosadovoy-samara"
 description: "Обзор клиники «Глазная клиника Бранчевского» на Ново-Садовой в Самара. Отзывы пациентов о лазерной коррекции зрения, оборудование, методы коррекции."
 city: "Самара"
 aliases:
+  - /kliniki/glaznaya-klinika-branchevskogo-na-novosadovoy-samara/
   - /glaznaya-klinika-branchevskogo-na-prospekte-lenina/
   - /kliniki/glaznaya-klinika-branchevskogo-na-novosadovoy/
   - /kliniki/glaznaya-klinika-branchevskogo-na-prospekte-lenina/

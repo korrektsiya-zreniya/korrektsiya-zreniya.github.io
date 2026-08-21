@@ -23,6 +23,7 @@ keywords:
   - стоимость смайл про в москве
   - клиники лазерной коррекции зрения смайл про
 aliases:
+  - /riski-i-posledstviya/smile-pro-kliniki-moskve-gde-delayut/
   - /gde-delayut-smile-pro-v-moskve/
 ---
 

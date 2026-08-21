@@ -15,6 +15,7 @@ keywords:
   - моррис уокслер петиция
   - официальная статистика осложнений
 aliases:
+  - /riski-i-posledstviya/oficialnaya-poziciya-fda-o-riskah-lazernoj-korrekczii/
   - /issledovaniya/oficialnaya-poziciya-fda-o-riskah-lazernoj-korrekczii/
 ---
 

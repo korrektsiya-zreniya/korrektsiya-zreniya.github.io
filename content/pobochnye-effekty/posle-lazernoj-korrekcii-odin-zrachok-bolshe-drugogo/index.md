@@ -17,6 +17,9 @@ tags:
   - anizokoriya
 thumbnail: "/posle-lazernoj-korrekcii-odin-zrachok-bolshe-drugogo/raznye-zrachki.webp"
 type: post
+
+aliases:
+  - /pobochnye-effekty/posle-lazernoj-korrekcii-odin-zrachok-bolshe-drugogo/
 ---
 
 Утром после лазерной коррекции вы смотрите в зеркало и замечаете: один зрачок заметно больше другого. Паника — первая реакция. Неужели хирург повредил глаз? Может быть, это начало отслойки сетчатки? Или инсульт?

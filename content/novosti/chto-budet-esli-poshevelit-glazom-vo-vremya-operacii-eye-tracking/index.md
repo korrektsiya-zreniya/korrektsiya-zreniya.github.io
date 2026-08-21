@@ -13,6 +13,9 @@ keywords:
   - точность эксимерного лазера
   - саккады глаз
   - 1000 гц айтрекер
+
+aliases:
+  - /novosti/chto-budet-esli-poshevelit-glazom-vo-vremya-operacii-eye-tracking/
 ---
 
 Вы, наверное, слышали в рекламе клиник про эксимерные лазеры с системой слежения за глазом (eye-tracking) частотой 1000 Гц и выше. Звучит убедительно:

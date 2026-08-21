@@ -13,6 +13,7 @@ keywords:
   - "регресс после лазерной коррекции"
   - "можно ли делать лазерную коррекцию дважды"
 aliases:
+  - /oslozhneniya/povtornaya-lazernaya-korrekciya-zreniya-zachem/
   - "/повторная-коррекция-зрения-ловушка-докоррекции-и-почему-это-опасно/"
 slug: povtornaya-lazernaya-korrekciya-zreniya-zachem
 ---

@@ -14,6 +14,7 @@ keywords:
   - "коагулят не сформировался что делать"
   - "риск отслойки после неудачного лазера"
 aliases:
+  - /oslozhneniya/ne-poluchilos-prikrepit-setchatku-lazerom/
   - "/не-получилось-прикрепить-сетчатку-глаза-лазером-почему-пплк-не-помогает/"
 slug: ne-poluchilos-prikrepit-setchatku-lazerom
 ---

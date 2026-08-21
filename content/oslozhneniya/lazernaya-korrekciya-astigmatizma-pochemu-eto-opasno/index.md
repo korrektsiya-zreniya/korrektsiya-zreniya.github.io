@@ -13,6 +13,7 @@ keywords:
   - "двоение в глазах после лазерной коррекции"
   - "нерегулярный астигматизм после операции"
 aliases:
+  - /oslozhneniya/lazernaya-korrekciya-astigmatizma-pochemu-eto-opasno/
   - "/иллюзия-ровной-роговицы-почему-лазер-часто-не-справляется-с-астигматизмом/"
 slug: lazernaya-korrekciya-astigmatizma-pochemu-eto-opasno
 ---

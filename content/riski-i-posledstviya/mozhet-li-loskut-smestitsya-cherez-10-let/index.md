@@ -20,6 +20,9 @@ tags:
   - lasik
 thumbnail: "/mozhet-li-loskut-smestitsya-cherez-10-let/loskut-10-let.webp"
 type: post
+
+aliases:
+  - /riski-i-posledstviya/mozhet-li-loskut-smestitsya-cherez-10-let/
 ---
 
 Пациенты, сделавшие LASIK 10 лет назад, часто считают, что опасность позади. «Десять лет прошло — лоскут прирос намертво, можно жить спокойно». Но так ли это? Разберём, что говорит наука о прочности роговичного лоскута спустя десятилетие, и может ли он сместиться.

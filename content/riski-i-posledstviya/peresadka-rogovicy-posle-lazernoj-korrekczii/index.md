@@ -15,6 +15,7 @@ tags:
   - keratoplastika
   - ektaziya
 aliases:
+  - /riski-i-posledstviya/peresadka-rogovicy-posle-lazernoj-korrekczii/
   - /lechenie-oslozhnenij/peresadka-rogovicy-posle-lazernoj-korrekczii/
 ---
 

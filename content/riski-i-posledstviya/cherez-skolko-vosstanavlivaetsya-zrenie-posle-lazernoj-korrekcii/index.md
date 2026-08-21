@@ -16,6 +16,9 @@ tags:
   - reabilitaciya
   - zazhivlenie
 type: post
+
+aliases:
+  - /riski-i-posledstviya/cherez-skolko-vosstanavlivaetsya-zrenie-posle-lazernoj-korrekcii/
 ---
 
 Клиники обещают «зрение на следующий день». На деле — полное восстановление может занять от **нескольких недель до года**. А некоторые побочные эффекты не проходят вообще.

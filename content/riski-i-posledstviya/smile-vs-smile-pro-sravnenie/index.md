@@ -26,16 +26,10 @@ keywords:
   - смайл или фемтоласик сравнение
   - почему smile pro такой дорогой
 aliases:
-  - /smile-vs-smile-pro-sravnenie/
-  - /smile-vs-smile-pro-sravnenie/
+  - /smile-ili-smile-pro/
+  - /smile-vs-smile-pro/
   - /nuzhno-li-pereplachivat-za-smile-pro/
   - /kakoj-metod-lazernoj-korrekcii-vybrat/nuzhno-li-pereplachivat-za-smile-pro/
-  - /smile-vs-smile-pro-sravnenie/
-  - /riski-i-posledstviya/smile-vs-smile-pro-sravnenie/
-  - /smile-vs-smile-pro-sravnenie/
-  - /riski-i-posledstviya/smile-vs-smile-pro-sravnenie/
-  - /smile-vs-smile-pro-sravnenie/
-  - /smile-vs-smile-pro-sravnenie/
   - /minimalnaya-tolschina-smile-pro/
   - /riski-i-posledstviya/minimalnaya-tolschina-smile-pro/
   - /smile-pro-plus-limitations/

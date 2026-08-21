@@ -44,7 +44,7 @@ aliases:
 
 <div style="background: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin: 20px 0;">
 <strong>⚠️ Будьте внимательны при выборе клиники в Москве:</strong><br>
-В Москве ряд клиник продают SMILE PRO через скидочные купоны и агрессивную контекстную рекламу. Полный разбор схемы купонного маркетинга читайте в расследовании: <strong><a href="/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/">Smile Pro Москва — вся правда о клинике smilepro.moscow на Зоологической 22</a></strong> (где директор клиники Пожарицкий М.Д. публично оскорбляет пострадавших пациентов, называя их «шизофрениками» в <a href="https://t.me/lasik_chat/256833">чате Telegram</a>).
+В Москве ряд клиник продают SMILE PRO через скидочные купоны и агрессивную контекстную рекламу. Полный разбор схемы купонного маркетинга читайте в расследовании: <strong><a href="/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/">Smile Pro Москва — вся правда о клинике smilepro.moscow на Зоологической 22</a></strong> (где директор клиники Пожарицкий М.Д. опубликовал резкий ответ авторам критических отзывов в <a href="https://t.me/lasik_chat/256833">чате Telegram</a>).
 </div>
 
 ---

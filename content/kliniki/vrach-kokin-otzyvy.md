@@ -90,7 +90,7 @@ tags:
 **Связанные страницы:**
 - 🔗 [Клиника глазных болезней на Зоологической, 22 — все отзывы](/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 - 🔗 [SmilePro.Moscow — разбор клиники](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
-- 🔗 [Пожарицкий М.Д. — угрозы пациентам](/pozharitsky-md-otzyvy/)
+- 🔗 [Пожарицкий М.Д. — отзывы и ответы клиники](/pozharitsky-md-otzyvy/)
 - 🔗 [Программист Сбербанка — полная история](/programmist-sberbank-lazernaya-korrekciya/)
 
 

@@ -44,6 +44,6 @@ keywords:
   img_before="/images/double_vision_before.webp"
   img_after="/images/double_vision_after.webp"
   text="Двоение"
-  link="/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekczii-zreniya">}}
+  link="/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii">}}
 
 {{< /cards >}}

@@ -23,25 +23,25 @@ keywords:
 Результат: прогрессирующая потеря зрения, которую **невозможно исправить очками**.
 
 <figure style="text-align: center;">
-  <img src="/images/ectasia_registry.webp" alt="Топограмма роговицы с кератоэктазией">
-  <figcaption>Красная зона показывает патологическое выпячивание роговицы после LASIK.</figcaption>
+  <img src="/images/post_lasik_ectasia_topography.webp" alt="Компьютерная кератотопография: эктазия роговицы после LASIK">
+  <figcaption>Красная зона на кератотопограмме (Zeiss Atlas) показывает патологическое выпячивание и крутизну роговицы (красный конус) после LASIK.</figcaption>
 </figure>
 
 ### Как это выглядит в реальности:
 
 <figure style="text-align: center;">
-  <img src="/images/corneal_ectasia.webp" alt="Фото эктазии роговицы (вид сбоку)">
-  <figcaption>Вид сбоку: роговица неестественно выпячивается конусом вперед.</figcaption>
+  <img src="/images/lasik-ectasia.webp" alt="Фото эктазии роговицы (вид сбоку)">
+  <figcaption>Вид сбоку при биомикроскопии: роговица неестественно выпячивается конусом вперед под внутриглазным давлением.</figcaption>
 </figure>
 
 <figure style="text-align: center;">
-  <img src="/images/post_lasik_ectasia.webp" alt="Эктазия после LASIK">
-  <figcaption>Тяжелая эктазия после лазерной коррекции.</figcaption>
+  <img src="/images/post_lasik_ectasia.webp" alt="Кератотопограмма правого глаза (OD): тяжелая эктазия после LASIK">
+  <figcaption>Кератотопограмма правого глаза (OD): тяжелая деформация и неравномерная крутизна роговицы (данные д-ра Эдварда Бошника).</figcaption>
 </figure>
 
 <figure style="text-align: center;">
-  <img src="/images/post_lasik_ectasia_topography.webp" alt="Топография эктазии">
-  <figcaption>Компьютерная топография: типичная картина 'красного конуса' у пациента после LASIK.</figcaption>
+  <img src="/images/corneal_ectasia.webp" alt="Кератотопограмма левого глаза (OS): прогрессирующая эктазия">
+  <figcaption>Кератотопограмма левого глаза (OS): выраженная эктазия с асимметричным выпячиванием оптической зоны.</figcaption>
 </figure>
 
 ## Почему это происходит? (Биомеханика)

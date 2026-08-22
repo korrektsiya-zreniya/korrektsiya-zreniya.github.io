@@ -105,7 +105,7 @@ keywords:
 
 ### Исследование Leonardi и соавторов (Eye, 2023)
 
-Крупное наблюдательное исследование в итальянском университете, 228 пациентов с болью в глазах:
+Крупное наблюдательное исследование в итальянском университете, 228 пациентов с болью в глазах:[^2]
 
 - **76 пациентов** имели хроническую глазную боль (>1 месяца).
 - **9 из 76** были диагностированы как центральная нейропатическая роговичная боль (на основании S-LANSS, отсутствия патологических признаков и негативной реакции на анестетик).
@@ -121,7 +121,7 @@ keywords:
 
 ### Мета-анализ Moshirfar и соавторов (PMC, 2021)
 
-Ретроспективный.case series нейропатической роговичной боли после LASIK:
+Ретроспективный.case series нейропатической роговичной боли после LASIK:[^3]
 
 - У **43,6%** пациентов с нейропатической болью был диагностирован сопутствующий аффективный расстройство.
 - **40,9%** принимали анксиолитики.
@@ -140,7 +140,7 @@ keywords:
 
 ### Teo и соавторы (BJO, 2025): факторы риска
 
-Последнее крупное исследование нейропатической роговичной боли после рефракционной хирургии:
+Последнее крупное исследование нейропатической роговичной боли после рефракционной хирургии:[^4]
 
 - Частота встречаемости: **13,3%** (SMILE) и **10,5%** (LASIK).
 - У пациентов с NCP обнаружена значительно **сниженная длина нервных волокон** (p=0,02) и **повышенная фрактальная размерность** (p=0,003).
@@ -533,6 +533,9 @@ Intense Pulsed Light — метод, изначально разработанн
 ## Источники
 
 [^1]: Lam B.L., Schuman G.L., et al. *Reported visual impairment and risk of suicide: the 1986-1996 national health interview surveys.* **Archives of Ophthalmology**, 2008;126(7):975–980. [PMID: 18625946](https://pubmed.ncbi.nlm.nih.gov/18625946/).
+[^2]: Leonardi A., Feuerman O.M., Salami E., Lazzarini S., et al. *Coexistence of neuropathic corneal pain, corneal nerve abnormalities, depression, and low quality of life.* **Eye (London)**, 2024;38(3):499–506. [PMID: 37620513](https://pubmed.ncbi.nlm.nih.gov/37620513/).
+[^3]: Moshirfar M., et al. *Neuropathic Corneal Pain Following LASIK Surgery: A Retrospective Case Series.* **Ophthalmology and Therapy**, 2021;10(3):677–689. [PMID: 34129211](https://pubmed.ncbi.nlm.nih.gov/34129211/).
+[^4]: Teo C.H.Y., et al. *Neuropathic corneal pain following refractive surgery: risk factors, clinical manifestations, imaging and proteomic characteristics.* **British Journal of Ophthalmology**, 2025;109(7):747–755. [PMID: 39880672](https://pubmed.ncbi.nlm.nih.gov/39880672/).
 
 ---
 

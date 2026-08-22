@@ -68,7 +68,7 @@ tags:
 
 1. **Декомпенсация скрытых форий:** До операции близорукость часто сопровождается скрытым расхождением зрительных осей (экзофорией), которое легко компенсировалось миопическим фокусом.
 2. **Мышечный конфликт:** После перевода в «ноль» глазу требуется сильная аккомодация, которая автоматически стимулирует избыточную конвергенцию. Наружные и внутренние прямые мышцы глаза начинают непрерывно бороться за удержание единой точки фиксации.
-3. **Мышечная астенопия:** Пациент испытывает тянущую, распирающую боль глубоко в глазницах, отдающую в виски, лоб и затылочные мышцы шеи.
+3. **Мышечная астенопия:** Пациент испытывает тянущую, распирающую боль глубоко в глазницах, отдающую в виски, лоб и затылочные мышцы шеи.[^3]
 
 ---
 
@@ -112,6 +112,7 @@ tags:
 
 [^1]: Rosenfield M. *Computer vision syndrome: a review of ocular causes and potential treatments.* **Ophthalmic & Physiological Optics**, 2011;31(5):502–515. [PMID: 21480937](https://pubmed.ncbi.nlm.nih.gov/21480937/).
 [^2]: Coles-Brennan C., Sulley A., Young G. *Management of digital eye strain.* **Clinical and Experimental Optometry**, 2018;101(2):181–192. [PMID: 29797453](https://pubmed.ncbi.nlm.nih.gov/29797453/).
+[^3]: Xu Z., Dong S., Yu S., Wu Y. *Evaluation of Early Accommodation Outcomes Following Femtosecond Laser-Assisted in situ Keratomileusis and Small Incision Lenticule Extraction.* **Seminars in Ophthalmology**, 2025;40(3):196–203. [PMID: 39290163](https://pubmed.ncbi.nlm.nih.gov/39290163/).
 
 ---
 

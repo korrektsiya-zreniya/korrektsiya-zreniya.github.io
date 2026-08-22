@@ -104,7 +104,7 @@ SMILE выполняется на немецких лазерах Carl Zeiss Vis
 ## Связанные расследования и материалы
 
 **Полезные материалы по теме:**
-- [Где делают SMILE PRO в Москве: обзор клиник и разоблачение](/smile-pro-kliniki-v-moskve-gde-delayut/)
+- [Как проверить клинику перед операцией: руководство](/kak-vybrat-hirurga-lkz/)
 - [SMILE PRO в Казани: клиники и лазеры](/geografiya/smile-pro-kliniki-v-kazani-gde-delayut/)
 - [Последствия и осложнения после операции SMILE](/smile-posledstviya-i-oslozhneniya/)
 - [Почему врачи-офтальмологи сами носят очки и не делают ЛКЗ](/pochemu-oftalmologi-ne-delayut-lkz/)

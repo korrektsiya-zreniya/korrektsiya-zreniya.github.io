@@ -19,7 +19,6 @@ description: "Список клиник лазерной коррекции зр
 - [АО "Медицина" (Клиника академика Ройтберга)](/ao-meditsina-klinika-akademika-roytberga/)
 - [Клиника доктора Шиловой](/klinika-doktora-shilovoy/)
 - [Морозовская детская городская клиническая больница](/morozovskaya-detskaya-gorodskaya-klinicheskaya-bolnitsa/)
-- [Клиника глазные болезни](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 - [Клинико-диагностический центр Медси на Солянке](/klinikodiagnosticheskiy-tsentr-medsi-na-solyanke/)
 - [Глазная клиника Vista](/glaznaya-klinika/)
 - [Глазная клиника доктора Беликовой (проспект Буденного)](/glaznaya-klinika-doktora-belikovoy-prospekt-budennogo/)
@@ -65,7 +64,6 @@ description: "Список клиник лазерной коррекции зр
 
 ## Обзоры клиник в Москва
 
-- [SmilePro.Moscow](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 - [«Глазная клиника доктора Беликовой» на Буденного](/glaznaya-klinika-doktora-belikovoy-na-budennogo/)
 - [«Глазная клиника доктора Беликовой» на Поклонной](/glaznaya-klinika-doktora-belikovoy-na-poklonnoy/)
 - [«МедлайН Сервис» Текстильщики](/medlayn-servis-tekstilschiki/)
@@ -84,7 +82,6 @@ description: "Список клиник лазерной коррекции зр
 - [Клиника Эксимер](/klinika-eksimer-moskva-otzyvy-lasik/)
 - [Клиника Эксперт Зрение: отзывы об операциях и оборудовании](/kliniki-ekspert-zreniya-otzyvy-lazernaya-korrekciya-oborudovanie/)
 - [Клиника ЮВТ](/klinika-yuvt-otzyvy-smile-pro/)
-- [Клиника глазных болезней на Зоологической, 22](/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 - [Клиника доктора Шиловой (Москва): обзор Smile Pro и оборудования](/klinika-doktora-shilovoj-otzyvy-smile-pro-oborudovanie/)
 - [Клинико-диагностический центр (ул. Мытная). Морозовская детская городская клиническая больница](/klinikodiagnosticheskiy-tsentr-ul-mytnaya-morozovskaya-detskaya-gorodskaya-klinicheskaya-bolnitsa/)
 - [МНТК им. Федорова](/mntk-fedorova-moskva-otzyvy-korrekciya/)

@@ -32,7 +32,7 @@ tags:
 
 ## 1. Оптическая природа старберстов: дифракция и аберрации
 
-В норме световой пучок от точечного источника фокусируется оптическими средами глаза в компактный дифракционный диск Эйри. После лазерной абляции стромы роговицы идеальная осевая симметрия преломления нарушается.
+В норме световой пучок от точечного источника фокусируется оптическими средами глаза в компактный дифракционный диск Эйри. После лазерной абляции стромы роговицы идеальная осевая симметрия преломления нарушается.[^1]
 
 {{< img src="/images/academic_starbursts_coma.webp" alt="Научная схема формирования эффекта Starburst и вертикальной комы: дифракция на треках абляции и асимметрия" >}}
 
@@ -62,7 +62,7 @@ tags:
 
 ### Два физических компонента старберстов:
 1. **Дифракция света на радиальных микроструктурах:** Эксимерный лазер формирует профиль абляции микроимпульсами с частотой 200–500 Гц. На стромальном ложе формируется микрорельеф («чешуйчатая» или радиальная шероховатость). При прохождении когерентного или яркого света на этих микрорешетках возникает дифракция, проецирующая на сетчатку десятки тонких радиальных световых игл.
-2. **Аберрации высшего порядка (HOA):** Прежде всего, асимметричные полиномы Цернике 3-го и 4-го порядков — **кома (Z₃⁻¹, Z₃¹)**, **трефойл (Z₃⁻³, Z₃³)** и **вторичный астигматизм (Z₄⁻², Z₄²)**, которые вытягивают световое пятно в радиальные лепестки.
+2. **Аберрации высшего порядка (HOA):** Прежде всего, асимметричные полиномы Цернике 3-го и 4-го порядков — **кома (Z₃⁻¹, Z₃¹)**, **трефойл (Z₃⁻³, Z₃³)** и **вторичный астигматизм (Z₄⁻², Z₄²)**, которые вытягивают световое пятно в радиальные лепестки.[^2]
 
 ---
 
@@ -84,7 +84,7 @@ tags:
 
 С наступлением сумерек зрачок расширяется до **6.5–8.5 мм**, выходя за пределы оптической зоны абляции:
 * В оптический процесс вовлекается крутая переходная зона и нерегулярный край лоскута.
-* Размер светового пятна рассеяния (Point Spread Function — PSF) на сетчатке **увеличивается в 3–6 раз**.
+* Размер светового пятна рассеяния (Point Spread Function — PSF) на сетчатке **увеличивается в 3–6 раз**.[^3]
 * Точечный габаритный огонь впереди идущего автомобиля превращается в шар с лучами диаметром в несколько десятков сантиметров, закрывающий дорожную полосу.
 
 ---
@@ -107,11 +107,13 @@ tags:
 
 ---
 
-## Научные источники и доказательная база
+## Источники
 
-1. **Вертикальная кома и децентрация абляции:** Mrochen M. et al. *Higher-Order Aberrations and Centration in Wavefront-Guided Refractive Corneal Surgery.* **Journal of Refractive Surgery**, 2001; 17(2): S180–S185. [PMID: 11310762](https://pubmed.ncbi.nlm.nih.gov/11310762/) — Влияние смещения зоны на 0.2–0.4 мм на индукцию асимметричной комы $Z_3^{-1}$.
-2. **Дифракция и лучи Starburst:** Moreno-Barriuso E. et al. *Ocular Aberrations and Light Scatter in Post-LASIK Patients with Glare and Starburst Symptoms.* **Investigative Ophthalmology & Visual Science**, 2001; 42(6): 1396–1403. [PMID: 11328757](https://pubmed.ncbi.nlm.nih.gov/11328757/).
-3. **Wavefront HOA Induction:** Applegate R.A. et al. *Visual Acuity as a Function of Zernike Order Aberrations.* **Journal of Cataract & Refractive Surgery**, 2003; 29(1): 65–72. [PMID: 12551670](https://pubmed.ncbi.nlm.nih.gov/12551670/).
+[^1]: Padmanabhan P, Mrochen M, Viswanathan D, Basuthkar S. *Wavefront aberrations in eyes with decentered ablations.* **J Cataract Refract Surg**, 2009;35(4):695–702. [PMID: 19304091](https://pubmed.ncbi.nlm.nih.gov/19304091/).
+
+[^2]: Applegate RA, Marsack JD, Ramos R, Sarver EJ. *Interaction between aberrations to improve or reduce visual performance.* **J Cataract Refract Surg**, 2003;29(8):1487–1495. [PMID: 12954294](https://pubmed.ncbi.nlm.nih.gov/12954294/).
+
+[^3]: Moreno-Barriuso E, Lloves JM, Marcos S, Navarro R, Llorente L, Barbero S. *Ocular aberrations before and after myopic corneal refractive surgery: LASIK-induced changes measured with laser ray tracing.* **Invest Ophthalmol Vis Sci**, 2001;42(6):1396–1403. [PMID: 11328757](https://pubmed.ncbi.nlm.nih.gov/11328757/).
 
 ---
 

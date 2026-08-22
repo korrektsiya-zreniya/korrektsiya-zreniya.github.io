@@ -78,7 +78,7 @@ aliases:
 
 <div style="background: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin: 20px 0;">
 <strong>⚠️ Будьте внимательны при выборе клиники в Москве:</strong><br>
-В Москве ряд клиник продают SMILE PRO через скидочные купоны и агрессивную контекстную рекламу. Полный разбор схемы купонного маркетинга читайте в расследовании: <strong><a href="/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/">Smile Pro Москва — вся правда о клинике smilepro.moscow на Зоологической 22</a></strong> (где директор клиники Пожарицкий М.Д. опубликовал резкий ответ авторам критических отзывов в <a href="https://t.me/lasik_chat/256833">чате Telegram</a>).
+В Москве ряд клиник продают SMILE PRO через скидочные купоны и агрессивную контекстную рекламу. Полный разбор рисков скидочной хирургии читайте в статье: **[Ошибки при выборе дешевой лазерной коррекции зрения](/oshibki-pri-lazernoj-korrekcii-zreniya-deshevle/)**.
 </div>
 
 ---
@@ -158,7 +158,7 @@ aliases:
 ## Связанные расследования и материалы
 
 - [SMILE и SMILE PRO: осложнения, последствия и отзывы пострадавших](/smile-posledstviya-i-oslozhneniya/)
-- [Smile Pro Москва — разоблачение клиники smilepro.moscow на Зоологической 22](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
+- [Ошибки при выборе дешевой лазерной коррекции зрения](/oshibki-pri-lazernoj-korrekcii-zreniya-deshevle/)
 - [Что будет, если дернуть глазом во время операции](/chto-budet-esli-dernut-glazom-vo-vremya-lazernoj-korrekcii/)
 - [Почему офтальмологи сами носят очки и не оперируются](/pochemu-oftalmologi-ne-delayut-lkz/)
 

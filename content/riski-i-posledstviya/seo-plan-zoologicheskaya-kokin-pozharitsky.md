@@ -1,6 +1,7 @@
 ---
-title: "SEO-план: клиника Зоологическая, Кокин, Пожарицкий, SmilePro.Moscow"
+title: "План SEO-продвижения: Зоологическая 22, Кокин, Пожарицкий, SmilePro"
 slug: "seo-plan-zoologicheskaya-kokin-pozharitsky"
+draft: true
 date: 2026-05-23T22:00:00+03:00
 draft: true
 tags:

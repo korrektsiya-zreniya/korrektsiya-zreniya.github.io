@@ -87,7 +87,7 @@ keywords:
 
 ## Связанные материалы:
 
-- 🔗 **[История программиста Сбербанка: потеря зрения после SMILE PRO](/programmist-sberbank-lazernaya-korrekciya/)**
+- 🔗 **[Клинический случай тяжелых оптических аберраций после ЛКЗ](/lasik-i-bolshie-zrachki-istoriya-bolezni-1/)**
 - 🔗 **[Почему на темной теме двоятся белые буквы (Ghosting)](/pobochnye-effekty/2026-01-28-belye-bukvy-dvoyatsya-ghosting-posle-lasik/)**
 - 🔗 **[Хронический синдром сухого глаза после операции](/pobochnye-effekty/suhost-glaz-posle-lazernoj-korrekcii-eto-navsegda/)**
 - 🔗 **[Почему после 40 лет после ЛКЗ плохо видно вблизи](/oslozhneniya/pochemu-posle-korrekczii-zreniya-vblizi-ploho-vidno/)**

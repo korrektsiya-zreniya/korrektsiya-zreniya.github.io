@@ -84,7 +84,7 @@ tags:
 
 ### Устаревший порог 250 мкм
 
-На протяжении многих лет в офтальмохирургическом сообществе существовал «золотой стандарт»: **RSB должен быть не менее 250 мкм**. Этот порог был предложен в эпоху первых микрокератомных операций и основан на теоретическом расчёте, что при RSB 250 мкм роговица способна выдерживать нормальное внутриглазное давление (12–21 мм рт. ст.) без прогрессирующей деформации.
+На протяжении многих лет в офтальмохирургическом сообществе существовал «золотой стандарт»: **RSB должен быть не менее 250 мкм**[^1]. Этот порог был предложен в эпоху первых микрокератомных операций и основан на теоретическом расчёте, что при RSB 250 мкм роговица способна выдерживать нормальное внутриглазное давление (12–21 мм рт. ст.) без прогрессирующей деформации.
 
 Однако последующие десятилетия клинического наблюдения показали, что порог 250 мкм **недостаточен**. Ключевые наблюдения:
 
@@ -119,7 +119,7 @@ PTA отражает **процент ткани роговицы, которы�
 
 ### Клиническое значение PTA
 
-Исследования Santhiago et al. (2012, 2014) показали:
+Исследования Santhiago et al. показали[^2]:
 
 - **PTA ≥ 40%** — риск развития прогрессирующей кератоэктазии возрастает в **5–8 раз** даже при идеальной предоперационной топографии.
 - **PTA ≥ 45%** — клинически значимый риск эктазии; такая операция считается **противопоказанной**.
@@ -240,7 +240,7 @@ RSB уже на пределе. А если исходная CCT была 500 м
 
 ### Шаймпфлюг-топография Pentacam
 
-Pentacam (Oculus) — стандарт диагностики роговицы после ЛКЗ ([подробнее о диагностике Pentacam](/pentacam-i-oculyzer-diagnostika/)). Ключевые карты:
+Pentacam (Oculus) — стандарт диагностики роговицы после ЛКЗ[^3] ([подробнее о диагностике Pentacam](/pentacam-i-oculyzer-diagnostika/)). Ключевые карты:
 
 1. **Пахиметрическая карта** — толщина роговицы в центре и по периферии. После LASIK центральная толщина снижена, но критичнее — **пахиметрический профиль**: роговица не должна истончаться более чем на 30–40 мкм к периферии от оптической зоны (признак механической нестабильности).
 
@@ -328,11 +328,13 @@ PTA (Percent Tissue Altered) — это процент ткани роговиц
 
 Кросслинкинг (CXL) — это процедура укрепления роговицы с помощью рибофлавина и ультрафиолетового излучения (365 нм). Она образует новые поперечные связи между коллагеновыми фибриллами, увеличивая механическую прочность роговицы на 10–15%. Кросслинкинг показан при прогрессирующей эктазии, forme fruste кератоконусе и профилактически у пациентов с высоким риском.
 
-## Научные источники и доказательная база
+## Источники
 
-1. **Биомеханический предел остаточного ложа стромы:** Seiler T. et al. *Iatrogenic Keratectasia after Laser in Situ Keratomileusis (LASIK).* **Journal of Refractive Surgery**, 1998; 14(3): 312–317. [PMID: 9641420](https://pubmed.ncbi.nlm.nih.gov/9641420/) — Первое в мире описание критической толщины стромального ложа.
-2. **Концепция PTA (Percent Tissue Altered):** Santhiago M.R. et al. *Role of Percent Tissue Altered in Predicting Ectasia after LASIK.* **Journal of Cataract & Refractive Surgery**, 2015; 41(5): 1109–1115. [PMID: 26049635](https://pubmed.ncbi.nlm.nih.gov/26049635/).
-3. **Безопасность тонких роговиц и Шаймпфлюг-скрининг:** Ambrosio R. Jr. et al. *Corneal Biomechanics and Tomography in Screening for Ectasia Susceptibility.* **Journal of Refractive Surgery**, 2017; 33(4): 266–277. [PMID: 28400534](https://pubmed.ncbi.nlm.nih.gov/28400534/).
+[^1]: Seiler T, Koufala K, Richter G. *Iatrogenic keratectasia after laser in situ keratomileusis.* **Journal of Refractive Surgery**, 1998;14(3):312–317. [PMID: 9641422](https://pubmed.ncbi.nlm.nih.gov/9641422/).
+
+[^2]: Santhiago MR, Smadja D, Gomes BF, Mello GR, Monteiro ML, Wilson SE, Randleman JB. *Association between the percent tissue altered and post-laser in situ keratomileusis ectasia in eyes with normal preoperative topography.* **American Journal of Ophthalmology**, 2014;158(1):87–95.e1. [PMID: 24727263](https://pubmed.ncbi.nlm.nih.gov/24727263/).
+
+[^3]: Ambrosio R Jr, Belin MW. *Corneal ectasia after LASIK despite low preoperative risk: tomographic and biomechanical findings in the unoperated, stable, fellow eye.* **Journal of Refractive Surgery**, 2010;26(11):906–911. [PMID: 20481412](https://pubmed.ncbi.nlm.nih.gov/20481412/).
 
 ---
 

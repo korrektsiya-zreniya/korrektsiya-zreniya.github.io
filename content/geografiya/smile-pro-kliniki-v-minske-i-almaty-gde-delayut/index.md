@@ -103,7 +103,7 @@ aliases:
 ## Связанные расследования и материалы
 
 **Полезные материалы по теме:**
-- [Где делают SMILE PRO в Москве: обзор клиник и разоблачение](/smile-pro-kliniki-v-moskve-gde-delayut/)
+- [Как проверить клинику перед операцией: руководство](/kak-vybrat-hirurga-lkz/)
 - [SMILE PRO в Санкт-Петербурге: клиники и цены](/geografiya/smile-pro-kliniki-v-spb-gde-delayut/)
 - [SMILE PRO в Казани: клиники и лазеры](/geografiya/smile-pro-kliniki-v-kazani-gde-delayut/)
 - [Последствия и осложнения операции SMILE](/smile-posledstviya-i-oslozhneniya/)

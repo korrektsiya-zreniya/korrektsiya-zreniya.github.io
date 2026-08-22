@@ -316,3 +316,43 @@ h3, h4, h5, h6,
   font-weight: 700;
   border-radius: 4px;
 }
+
+/* Responsive Table Wrapper & Mobile Overflow Fix */
+.content table,
+.content__holder table,
+.post__content table,
+.main table,
+article table {
+  display: block;
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch;
+  margin: 1.5rem 0;
+  border-collapse: collapse;
+  box-sizing: border-box;
+}
+
+.content table th,
+.content table td,
+.post__content table th,
+.post__content table td,
+article table th,
+article table td {
+  padding: 8px 10px;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  vertical-align: top;
+}
+
+@media (max-width: 768px) {
+  .content table th,
+  .content table td,
+  .post__content table th,
+  .post__content table td,
+  article table th,
+  article table td {
+    padding: 6px 8px;
+    font-size: 0.84rem;
+  }
+}

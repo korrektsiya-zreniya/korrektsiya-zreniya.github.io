@@ -3,7 +3,6 @@ title: "План SEO-продвижения: Зоологическая 22, Ко
 slug: "seo-plan-zoologicheskaya-kokin-pozharitsky"
 draft: true
 date: 2026-05-23T22:00:00+03:00
-draft: true
 tags:
   - seo
 

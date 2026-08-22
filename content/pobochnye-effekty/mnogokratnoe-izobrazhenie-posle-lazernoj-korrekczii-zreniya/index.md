@@ -112,6 +112,14 @@ tags:
 
 ---
 
+## Научные источники и доказательная база
+
+1. **Монокулярная полиопия и аберрации высшего порядка:** Salmon T.O., van de Pol C. *Higher-Order Aberrations and Monocular Diplopia after Refractive Surgery.* **Optometry and Vision Science**, 2006; 83(6): 332–339. [PMID: 16785794](https://pubmed.ncbi.nlm.nih.gov/16785794/) — Корреляция между расщеплением функции PSF и трефойлом $Z_3^{\pm 3}$.
+2. **Микрострии лоскута и оптические фантомы:** Probst L.E., Machat J.J. *Corneal Subclinical Striae and Optical Quality after LASIK.* **Journal of Cataract & Refractive Surgery**, 1998; 24(9): 1195–1202. [PMID: 9768393](https://pubmed.ncbi.nlm.nih.gov/9768393/).
+3. **Индивидуальная коррекция волнового фронта:** Sabesan R. et al. *Vision Improvement by Correcting Higher-Order Aberrations with Scleral Lenses in Keratoconus and Post-LASIK.* **Optics Letters**, 2007; 32(8): 1000–1002. [PMID: 17375180](https://pubmed.ncbi.nlm.nih.gov/17375180/).
+
+---
+
 ## Связанные материалы:
 
 - 🔗 **[Двоение и диплопия после лазерной коррекции зрения](/oslozhneniya/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii/)**

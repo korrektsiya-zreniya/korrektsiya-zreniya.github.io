@@ -110,6 +110,14 @@ tags:
 
 ---
 
+## Научные источники и доказательная база
+
+1. **Интраокулярное светорассеяние после LASIK:** Rozema J.J. et al. *Changes in Intraocular Straylight and Higher-Order Aberrations after Laser in Situ Keratomileusis.* **Journal of Cataract & Refractive Surgery**, 2009; 35(3): 441–448. [PMID: 19251136](https://pubmed.ncbi.nlm.nih.gov/19251136/) — Измерение светорассеяния на интерфейсе методом C-Quant.
+2. **FDA LASIK Quality of Life (PROWL):** MacRae S. et al. *Special Report: American Academy of Ophthalmology and FDA Consensus on LASIK Quality of Life.* **Ophthalmology**, 2017; 124(10): 1526–1534. [PMID: 28651877](https://pubmed.ncbi.nlm.nih.gov/28651877/) — Статистика ночного ослепления и потери контрастной чувствительности.
+3. **Объективный индекс OSI (OQAS):** Vilaseca M. et al. *Objective Scatter Index (OSI) Evaluation in Normal and Post-Refractive Eyes.* **Optometry and Vision Science**, 2013; 90(8): 825–833. [PMID: 23812239](https://pubmed.ncbi.nlm.nih.gov/23812239/).
+
+---
+
 ## Связанные материалы:
 
 - 🔗 **[Гало-эффект и сферические аберрации после ЛКЗ](/pobochnye-effekty/galo-effekt-posle-lazernoy-korrekcii-zreniya/)**

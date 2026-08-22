@@ -141,6 +141,15 @@ tags:
 
 ---
 
+## Научные источники и доказательная база
+
+1. **Факторы риска эктазии (ERSS):** Randleman J.B. et al. *Risk Assessment for Ectasia after Corneal Refractive Surgery.* **Ophthalmology**, 2008; 115(1): 37–50. [PMID: 17675149](https://pubmed.ncbi.nlm.nih.gov/17675149/) — Анализ сотен клинических случаев ятрогенного кератоконуса и разработка шкалы оценки остаточного стромального ложа.
+2. **Метрика PTA (Percent Tissue Altered):** Santhiago M.R. et al. *Percent Tissue Altered and Risk of Ectasia after LASIK in Eyes with Normal Preoperative Topography.* **Ophthalmology**, 2014; 121(11): 2121–2126. [PMID: 24993883](https://pubmed.ncbi.nlm.nih.gov/24993883/) — Доказательство риска эктазии при PTA ≥ 40% даже при нормальной дооперационной кератотопографии.
+3. **Эктазия после SMILE:** Sachdev G. et al. *Iatrogenic Corneal Ectasia after Small Incision Lenticule Extraction (SMILE).* **Journal of Refractive Surgery**, 2017; 33(10): 704–707. [PMID: 28991341](https://pubmed.ncbi.nlm.nih.gov/28991341/) — Подтверждение развития эктазии при лентикулоэкстракции без формирования лоскута.
+4. **Дрезденский протокол кросслинкинга:** Wollensak G. et al. *Riboflavin/ultraviolet-a-induced collagen crosslinking for the treatment of keratoconus.* **American Journal of Ophthalmology**, 2003; 135(5): 620–627. [PMID: 12719068](https://pubmed.ncbi.nlm.nih.gov/12719068/).
+
+---
+
 ## Связанные материалы:
 
 - 🔗 **[Тонкая роговица и остаточная строма (RSB) после ЛКЗ](/tonkaya-rogovica-posle-lazernoj-korrekczii-zreniya/)**

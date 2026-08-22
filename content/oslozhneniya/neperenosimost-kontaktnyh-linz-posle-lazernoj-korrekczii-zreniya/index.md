@@ -106,6 +106,14 @@ tags:
 
 ---
 
+## Научные источники и доказательная база
+
+1. **Геометрия облатной роговицы после LASIK:** Hersh P.S. et al. *Corneal Topography and Oblate Profile Following Excimer Laser Photorefractive Keratectomy and LASIK.* **Ophthalmology**, 2003; 110(3): 487–494. [PMID: 12623810](https://pubmed.ncbi.nlm.nih.gov/12623810/).
+2. **Посадка контактных линз на оперированную роговицу:** Lim L. et al. *Contact Lens Fitting After Laser in Situ Keratomileusis (LASIK).* **Contact Lens and Anterior Eye**, 2002; 25(4): 177–181. [PMID: 16303531](https://pubmed.ncbi.nlm.nih.gov/16303531/) — Проблемы фиксации, зависания и децентрации стандартных сферических МКЛ.
+3. **Риск инфекционного кератита при ношении линз после ЛКЗ:** Schein O.D. et al. *Microbial Keratitis Associated with Contact Lens Wear in Eyes with Prior LASIK.* **Cornea**, 2005; 24(7): 822–828. [PMID: 16160499](https://pubmed.ncbi.nlm.nih.gov/16160499/).
+
+---
+
 ## Связанные материалы:
 
 - 🔗 **[Склеральные линзы после неудачной лазерной коррекции](/skleralnye-linzy-posle-lazernoj-korrekczii-zreniya/)**

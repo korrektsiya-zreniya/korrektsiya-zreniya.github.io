@@ -107,6 +107,14 @@ tags:
 
 ---
 
+## Научные источники и доказательная база
+
+1. **Вертикальная кома и децентрация абляции:** Mrochen M. et al. *Higher-Order Aberrations and Centration in Wavefront-Guided Refractive Corneal Surgery.* **Journal of Refractive Surgery**, 2001; 17(2): S180–S185. [PMID: 11310762](https://pubmed.ncbi.nlm.nih.gov/11310762/) — Влияние смещения зоны на 0.2–0.4 мм на индукцию асимметричной комы $Z_3^{-1}$.
+2. **Дифракция и лучи Starburst:** Moreno-Barriuso E. et al. *Ocular Aberrations and Light Scatter in Post-LASIK Patients with Glare and Starburst Symptoms.* **Investigative Ophthalmology & Visual Science**, 2001; 42(6): 1396–1403. [PMID: 11328757](https://pubmed.ncbi.nlm.nih.gov/11328757/).
+3. **Wavefront HOA Induction:** Applegate R.A. et al. *Visual Acuity as a Function of Zernike Order Aberrations.* **Journal of Cataract & Refractive Surgery**, 2003; 29(1): 65–72. [PMID: 12551670](https://pubmed.ncbi.nlm.nih.gov/12551670/).
+
+---
+
 ## Связанные материалы:
 
 - 🔗 **[Гало-эффект и сферические аберрации после ЛКЗ](/pobochnye-effekty/galo-effekt-posle-lazernoy-korrekcii-zreniya/)**

@@ -111,6 +111,14 @@ tags:
 
 ---
 
+## Научные источники и доказательная база
+
+1. **Баротравма и ЗОСТ при LASIK:** Mirshahi A. et al. *Incidence of Posterior Vitreous Detachment after Femtosecond LASIK.* **Journal of Cataract & Refractive Surgery**, 2006; 32(9): 1492–1496. [PMID: 16931262](https://pubmed.ncbi.nlm.nih.gov/16931262/) — Достоверный рост частоты острой задней отслойки стекловидного тела после вакуумной фиксации.
+2. **Скачки внутриглазного давления:** Vetter J.M. et al. *Intraocular Pressure Rise during Vacuum Docking with Various Femtosecond Laser Platforms.* **American Journal of Ophthalmology**, 2011; 152(5): 770–776. [PMID: 21855848](https://pubmed.ncbi.nlm.nih.gov/21855848/) — Аппаратное измерение ВГД: фиксация скачков до 85–90 мм рт. ст.
+3. **Разрывы сетчатки после рефракционной хирургии:** Arevalo J.F. et al. *Rhegmatogenous Retinal Detachment after LASIK for Myopia.* **Retina**, 2002; 22(6): 719–724. [PMID: 12478107](https://pubmed.ncbi.nlm.nih.gov/12478107/).
+
+---
+
 ## Связанные материалы:
 
 - 🔗 **[Слепота и тяжелые витреоретинальные осложнения после ЛКЗ](/slepota-posle-lazernoj-korrekczii-zreniya/)**

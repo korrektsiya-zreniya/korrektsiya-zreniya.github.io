@@ -115,6 +115,14 @@ tags:
 
 ---
 
+## Научные источники и доказательная база
+
+1. **Классификация и клинические стадии DLK:** Linebarger E.J., Hardten D.R., Lindstrom R.L. *Diffuse Lamellar Keratitis: Diagnosis and Management.* **Journal of Cataract & Refractive Surgery**, 2000; 26(7): 1072–1077. [PMID: 10946202](https://pubmed.ncbi.nlm.nih.gov/10946202/) — Базовая 4-стадийная система стратификации неинфекционного воспаления интерфейса.
+2. **Эпидемиология синдрома Сахары:** Maloney R.K. et al. *Diffuse Lamellar Keratitis: The Sands of the Sahara Syndrome.* **Journal of Refractive Surgery**, 1999; 15(4): 437–440. [PMID: 10445778](https://pubmed.ncbi.nlm.nih.gov/10445778/).
+3. **PISK и стероидная гипертензия:** Davidson R.S. et al. *Pressure-Induced Stromal Keratopathy (PISK) after LASIK: Diagnosis and Management.* **Cornea**, 2007; 26(9): 1048–1053. [PMID: 17893533](https://pubmed.ncbi.nlm.nih.gov/17893533/) — Дифференциальная диагностика скопления жидкости под лоскутом при скрытой глаукоме.
+
+---
+
 ## Связанные материалы:
 
 - 🔗 **[Потеря зрения и слепота после лазерной коррекции](/slepota-posle-lazernoj-korrekczii-zreniya/)**

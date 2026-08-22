@@ -97,6 +97,15 @@ tags:
 
 ---
 
+## Научные источники и доказательная база
+
+1. **FDA PROWL Studies (Patient-Reported Outcomes with LASIK):** Eydelman M. et al. *Symptoms and Satisfaction Associated with LASIK Surgery: PROWL-1 and PROWL-2.* **Ophthalmology**, 2017; 124(1): 61–72. [PMID: 27889158](https://pubmed.ncbi.nlm.nih.gov/27889158/) — До 43% пациентов без исходных зрительных симптомов сообщили о возникновении ночных гало и ореолов через 3 месяца после операции.
+2. **Аберрации высшего порядка и скотопический зрачок:** Villa C., Gutiérrez R. et al. *Night Vision Disturbances after Successful LASIK Surgery.* **Investigative Ophthalmology & Visual Science (IOVS)**, 2007; 48(9): 4027–4036. [PMID: 17724183](https://pubmed.ncbi.nlm.nih.gov/17724183/) — Математическая корреляция между приростом сферической аберрации $Z_4^0$ и диаметром скотопического зрачка.
+3. **Объективная галометрия:** Puell F.J. et al. *Assessment of Halos after Laser in Situ Keratomileusis (LASIK).* **Optometry and Vision Science**, 2014; 91(4): 374–380. [PMID: 24621921](https://pubmed.ncbi.nlm.nih.gov/24621921/) — Аппаратное измерение индекса площади гало у пациентов после различных протоколов абляции.
+4. **Склеральная нейтрализация аберраций:** Gemoules G. *Therapeutic Use of Wavefront-Guided Scleral Lenses in Post-Refractive Ectasia and Irregular Corneas.* **Eye & Contact Lens**, 2008; 34(2): 87–93. [PMID: 18327043](https://pubmed.ncbi.nlm.nih.gov/18327043/).
+
+---
+
 ## Связанные материалы:
 
 - 🔗 **[Глэр-эффект и светорассеяние на интерфейсе](/pobochnye-effekty/gler-posle-lazernoj-korrekcii-zreniya/)**

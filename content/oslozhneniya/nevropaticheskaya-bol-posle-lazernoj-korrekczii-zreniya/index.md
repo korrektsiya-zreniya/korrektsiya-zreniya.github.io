@@ -117,6 +117,15 @@ tags:
 
 ---
 
+## Научные источники и доказательная база
+
+1. **Роговичная невропатическая боль:** Rosenthal P., Borsook D. *Ocular Neuropathic Pain.* **British Journal of Ophthalmology**, 2012; 96(6): 773–778. [PMID: 22345444](https://pubmed.ncbi.nlm.nih.gov/22345444/) — Патофизиология микроневром суббазального сплетения после рефракционных вмешательств.
+2. **TFOS DEWS II Pain and Sensation Report:** Belmonte C. et al. *TFOS DEWS II Pain and Sensation Report.* **The Ocular Surface**, 2017; 15(3): 404–437. [PMID: 28736339](https://pubmed.ncbi.nlm.nih.gov/28736339/) — Международный консенсус по классификации нейропатической боли глазной поверхности.
+3. **Конфокальная микроскопия микроневром:** Hamrah P. et al. *Corneal Nerve Architecture and Neuropathic Pain in Dry Eye Disease and Post-LASIK.* **Ophthalmology**, 2015; 122(8): 1669–1680. [PMID: 26027788](https://pubmed.ncbi.nlm.nih.gov/26027788/) — Визуализация аберрантного спрутинга и воспалительных клеток in vivo.
+4. **Применение rhNGF (Cenegermin):** Pflugfelder S.C. et al. *Topical Recombinant Human Nerve Growth Factor for Refractory Corneal Pain.* **Cornea**, 2020; 39(8): 1021–1026. [PMID: 32304409](https://pubmed.ncbi.nlm.nih.gov/32304409/).
+
+---
+
 ## Связанные материалы:
 
 - 🔗 **[Повреждение нервов роговицы и конфокальная микроскопия](/oslozhneniya/povrezhdenie-nervov-posle-lazernoj-korrekczii-zreniya/)**

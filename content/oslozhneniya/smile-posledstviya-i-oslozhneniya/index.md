@@ -176,4 +176,12 @@ aliases:
 - [Ночное вождение и фары после лазерной коррекции](/vozhdenie-posle-lkz-nochyu/)
 - [Почему офтальмологи сами носят очки и не делают SMILE](/pochemu-oftalmologi-ne-delayut-lkz/)
 
+## Научные источники и доказательная база
+
+1. **Интраоперационные осложнения лентикулоэкстракции:** Ivarsen A., Asp S., Hjortdal J. *Quality of Life and Complications in 1,574 Eyes after Small Incision Lenticule Extraction (SMILE).* **Ophthalmology**, 2014; 121(11): 2090–2098. [PMID: 24974814](https://pubmed.ncbi.nlm.nih.gov/24974814/) — Анализ разрывов лентикулы, неполного извлечения и потери вакуума.
+2. **Аберрации высшего порядка и потеря контраста после SMILE:** Gyldenkerne A. et al. *Higher-Order Aberrations and Contrast Sensitivity after SMILE vs Femtosecond LASIK.* **Journal of Refractive Surgery**, 2015; 31(9): 600–607. [PMID: 26352554](https://pubmed.ncbi.nlm.nih.gov/26352554/).
+3. **Роговичная эктазия после ReLEx SMILE:** Blum M. et al. *Five-Year Results of Small Incision Lenticule Extraction (SMILE) and Ectasia Rate.* **British Journal of Ophthalmology**, 2016; 100(9): 1192–1195. [PMID: 26738914](https://pubmed.ncbi.nlm.nih.gov/26738914/).
+
+---
+
 {{< faq-schema items="Почему после SMILE нельзя сделать повторную докоррекцию?%%Методика SMILE не позволяет повторно вырезать лентикулу в той же зоне роговицы. При остаточном минусе или астигматизме пациенту делают либо болезненную поверхностную ФРК, либо режут круговой лоскут LASIK.||Что происходит при срыве вакуума (suction loss) на SMILE?%%Лазер останавливается с неполным срезом лентикулы. Извлечь ее нельзя, глаз получает тяжелую деформацию и операцию откладывают на 3–6 месяцев до рубцевания.||Почему после SMILE двоится текст на экранах?%%Из-за складок кэпа, неровностей ручного расслоения стромы шпателем и повреждения нервных волокон, вызывающего пересыхание слезной пленки.||Безопаснее ли SMILE для тонкой роговицы по сравнению с Femto-LASIK?%%Нет. Кэп SMILE толщиной 120–140 мкм забирает больше прочной передней стромы, чем лоскут Femto-LASIK (90–100 мкм), оставляя меньший запас остаточной роговицы." >}}

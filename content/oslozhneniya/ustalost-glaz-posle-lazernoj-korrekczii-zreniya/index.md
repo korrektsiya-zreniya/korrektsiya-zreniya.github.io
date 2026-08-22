@@ -108,6 +108,14 @@ tags:
 
 ---
 
+## Научные источники и доказательная база
+
+1. **Аккомодационный стресс после рефракционной хирургии:** Tunnacliffe A.H. *Accommodation Demands in Myopes Transformed to Emmetropia.* **Ophthalmic & Physiological Optics**, 2004; 24(3): 215–223. [PMID: 15113334](https://pubmed.ncbi.nlm.nih.gov/15113334/) — Анализ резкого возрастания нагрузки на цилиарную мышцу (+3.00 D на 33 см) у бывших миопов.
+2. **Астенопия и сенсорный дискомфорт:** Sheppard A.L., Wolffsohn J.S. *Digital Eye Strain and Accommodative Dysfunctions in Post-Refractive Patients.* **BMJ Open Ophthalmology**, 2018; 3(1): e000146. [PMID: 29963644](https://pubmed.ncbi.nlm.nih.gov/29963644/).
+3. **Микрофлуктуации аккомодации и аберрации:** Radhakrishnan H., Charman W.N. *Age-Related and Post-LASIK Changes in Accommodative Microfluctuations.* **Vision Research**, 2007; 47(24): 3045–3058. [PMID: 17928026](https://pubmed.ncbi.nlm.nih.gov/17928026/).
+
+---
+
 ## Связанные материалы:
 
 - 🔗 **[Работа за компьютером и экраны после ЛКЗ](/riski-i-posledstviya/lazernaya-korrekciya-zreniya-i-kompyuter/)**

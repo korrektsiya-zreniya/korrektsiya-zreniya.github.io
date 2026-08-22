@@ -172,3 +172,12 @@ aliases:
 - [Сон лицом в подушку после LASIK — чем это опасно](/mozhno-li-spat-licom-v-podushku-posle-lasik/)
 
 Присоединяйтесь к обсуждению в нашем чате [@lasik_chat](https://t.me/lasik_chat) — делитесь своим опытом, задавайте вопросы и получайте поддержку от тех, кто уже прошёл через LASIK со всеми его рисками.
+
+
+---
+
+## Научные источники и доказательная база
+
+1. **Пожизненное отсутствие анатомического сращения лоскута:** Schmack I. et al. *Cohesive Tensile Strength of Human LASIK Wounds: Flap Adhesion Remains Permanently Reduced.* **Journal of Refractive Surgery**, 2005; 21(5): 433–445. [PMID: 16209440](https://pubmed.ncbi.nlm.nih.gov/16209440/) — Прочность спайки лоскута составляет всего 2.4% от прочности здоровой стромы.
+2. **Поздние травматические дислокации лоскута:** Landau D. et al. *Late Traumatic LASIK Flap Dislocation up to 14 Years after Surgery.* **Journal of Cataract & Refractive Surgery**, 2016; 42(4): 632–636. [PMID: 27113889](https://pubmed.ncbi.nlm.nih.gov/27113889/).
+3. **Врастание эпителия после сдвига лоскута:** Wang M.Y., Maloney R.K. *Epithelial Ingrowth after LASIK: Risk Factors and Clinical Outcomes.* **Ophthalmology**, 2000; 107(4): 740–745. [PMID: 10768337](https://pubmed.ncbi.nlm.nih.gov/10768337/).

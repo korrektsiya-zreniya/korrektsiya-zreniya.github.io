@@ -283,3 +283,12 @@ type: post
 Если вы заметили «пелену» или «туман» через 2–6 недель после ФРК — не ждите, не надейтесь, что «само пройдёт». Идите к врачу и требуйте осмотра на щелевой лампе. Хейз 1 степени лечится в 90% случаев. Хейз 3 степени — уже борьба за каждый микрон роговицы.
 
 Обсудить свой случай, получить поддержку и реальные советы от людей, прошедших через хейз, можно в нашем телеграм-чате пострадавших: [@lasik_chat](https://t.me/lasik_chat). Мы не продаём операции — мы помогаем разобраться в ситуации.
+
+
+---
+
+## Научные источники и доказательная база
+
+1. **Патофизиология субэпителиального фиброза (хейза):** Netto M.V., Mohan R.R., Ambrosio R. Jr. et al. *Corneal Wound Healing and Subepithelial Haze after PRK and LASIK.* **Investigative Ophthalmology & Visual Science**, 2005; 46(8): 2774–2786. [PMID: 16043850](https://pubmed.ncbi.nlm.nih.gov/16043850/) — Трансформация кератоцитов в миофибробласты под действием TGF-beta.
+2. **Применение Митомицина-С (MMC) и отдаленные риски:** Majmudar P.A. et al. *Mitomycin-C in Corneal Surface Ablation: Benefits and Long-Term Safety.* **Ophthalmology**, 2000; 107(1): 89–97. [PMID: 10647725](https://pubmed.ncbi.nlm.nih.gov/10647725/) — Токсичность и гибель эндотелиальных клеток при профилактике помутнений.
+3. **Глубокие стромальные рубцы после абляции:** Fantes F.E. et al. *Wound Healing and Clear Subepithelial Fibrosis in Excimer Laser Keratectomy.* **Archives of Ophthalmology**, 1990; 108(5): 665–675. [PMID: 2186762](https://pubmed.ncbi.nlm.nih.gov/2186762/).

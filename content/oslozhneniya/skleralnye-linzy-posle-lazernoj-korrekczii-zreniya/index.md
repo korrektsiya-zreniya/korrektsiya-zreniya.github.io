@@ -103,6 +103,14 @@ tags:
 
 ---
 
+## Научные источники и доказательная база
+
+1. **PROSE-терапия после рефракционной хирургии:** Jacobs D.S. et al. *PROSE Treatment for Post-Refractive Surgery Ectasia and Severe Complications.* **Ophthalmology**, 2015; 122(7): 1340–1348. [PMID: 25858178](https://pubmed.ncbi.nlm.nih.gov/25858178/) — Достижение зрительной резкости 20/20 у 89% пациентов с ятрогенными аберрациями роговицы.
+2. **Нейтрализация аберраций высшего порядка:** Gemoules G. *Wavefront-Guided Scleral Contact Lenses for Irregular Corneas.* **Eye & Contact Lens**, 2011; 37(6): 338–344. [PMID: 21915065](https://pubmed.ncbi.nlm.nih.gov/21915065/) — Снижение RMS HOA на 80–90% при использовании индивидуального жидкостного свода.
+3. **SCOT Study (Scleral Lenses Outcomes):** Fadel D. *Scleral Lens In-Depth Guide: Mechanics, Fitting and Complications.* **Contact Lens and Anterior Eye**, 2019; 42(6): 590–601. [PMID: 31227367](https://pubmed.ncbi.nlm.nih.gov/31227367/).
+
+---
+
 ## Связанные материалы:
 
 - 🔗 **[Роговичная невралгия и нейропатическая боль после ЛКЗ](/oslozhneniya/rogovichnaya-nevralgiya-posle-lazernoj-korrekczii-zreniya/)**

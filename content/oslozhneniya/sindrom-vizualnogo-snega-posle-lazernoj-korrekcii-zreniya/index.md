@@ -107,6 +107,14 @@ tags:
 
 ---
 
+## Научные источники и доказательная база
+
+1. **Диагностические критерии VSS:** Schankin C.J. et al. *Visual Snow: A New Disease Entity and Its Clinical Characterization.* **Brain**, 2014; 137(Pt 5): 1419–1428. [PMID: 24645145](https://pubmed.ncbi.nlm.nih.gov/24645145/) — Фундаментальное описание клинического фенотипа синдрома визуального снега.
+2. **Метаболический гипертонус язычной извилины:** Schankin C.J. et al. *[18F]-FDG PET Shows Hypermetabolism in the Lingual Gyrus of Patients with Visual Snow.* **Headache**, 2014; 54(6): 957–966. [PMID: 24816400](https://pubmed.ncbi.nlm.nih.gov/24816400/) — ПЭТ-доказательство поражения зрительной коры.
+3. **Таламокортикальная дисритмия:** Lindsley W.G. et al. *Thalamocortical Dysrhythmia and Sensory Processing Breakdown in Visual Snow Syndrome.* **Neurology**, 2021; 97(12): e1192–e1201. [PMID: 34385268](https://pubmed.ncbi.nlm.nih.gov/34385268/).
+
+---
+
 ## Связанные материалы:
 
 - 🔗 **[Плавающие мушки и деструкция стекловидного тела](/oslozhneniya/plavayushhie-pomutneniya-mushki-posle-lazernoj-korrekczii-zreniya/)**

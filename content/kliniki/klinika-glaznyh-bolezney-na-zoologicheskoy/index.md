@@ -1,7 +1,6 @@
 ---
 title: "Клиника SmilePro (smilepro.moscow) на Зоологической 22 (Москва): отзывы, врачи, цены и ЕГРЮЛ"
 slug: "klinika-glaznyh-bolezney-zoologicheskaya-otzyvy"
-draft: true
 description: "Клиника SmilePro (smilepro.moscow) в Москве на Зоологической 22 (ООО «Клиника Глазные Болезни»). Отзывы пациентов о SMILE Pro, врачи Кокин и Пожарицкий, цены 2026, лицензия и риски."
 city: "Москва"
 keywords:

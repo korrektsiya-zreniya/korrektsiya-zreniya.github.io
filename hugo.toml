@@ -154,6 +154,11 @@ url = "/otzyvy/"
 weight = 60
 
 [[menu.main]]
+name = "Открытые письма"
+url = "/pisma/"
+weight = 65
+
+[[menu.main]]
 name = "Судебные дела"
 url = "/sudebnye-dela/"
 weight = 70

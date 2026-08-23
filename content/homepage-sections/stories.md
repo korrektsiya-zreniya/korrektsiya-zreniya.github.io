@@ -61,6 +61,8 @@ keywords:
 
 Предостережения врача-офтальмолога и пациентов, чья жизнь разрушена после лазерной коррекции зрения. Они столкнулись с необратимыми осложнениями и потерей зрения.
 
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:480px;margin:1rem 0;"><iframe width="480" height="270" src="https://dzen.ru/embed/vdY0HCQZFWRU?from_block=partner&from=zen&mute=0&autoplay=0&tv=0" allow="autoplay; fullscreen; accelerometer; gyroscope; picture-in-picture; encrypted-media" data-testid="embed-iframe" frameborder="0" scrolling="no" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;"></iframe></div>
+
 [Что скрывают за ложными данными о 95-96% удовлетворенности пациентов? Прочитайте здесь, чтобы узнать правду.](/riski-i-posledstviya/)
 
 ## Регулирующие органы не принимают меры

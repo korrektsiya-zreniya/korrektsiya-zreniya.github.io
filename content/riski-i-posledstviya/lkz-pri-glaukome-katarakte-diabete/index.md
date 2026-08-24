@@ -128,3 +128,9 @@ aliases:
 - [Катаракта после LASIK](/katarakta-posle-lasik/) — почему она появляется раньше
 - [Диабет и лазерная коррекция](/lkz-pri-glaukome-katarakte-diabete/) — риски заживления и ретинопатии
 - [Противопоказания к лазерной коррекции зрения](/protivopokazaniya-k-lazernoj-korrekcii-zreniya/) — полный список и калькулятор риска
+
+<div class="related-block">
+**Важно по теме:**
+
+- [Глаукома и лазерная коррекция: как операция «скрывает» потерю зрения](/glaukoma-unichtozhaet-zrenie-posle-lkz/) — научный разбор искажений тонометрии
+</div>

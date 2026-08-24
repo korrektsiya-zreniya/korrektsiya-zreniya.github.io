@@ -92,3 +92,9 @@ LASIK продается как "вечная свобода", а докорре
 - [Симптомы и признаки врастания эпителия: как распознать вовремя](/vrastanie-epiteliya-pod-loskut-simptomy/)
 - [Почему докоррекция в разы опаснее первичной операции](/povtornaya-lazernaya-korrekcziya-dokorrekcziya/)
 - [Вступить в чат пострадавших от ЛКЗ в Telegram](https://t.me/lasik_chat)
+
+<div class="related-block">
+**Важно по теме:**
+
+- [Диффузный ламеллярный кератит (ДЛК) после LASIK](/diffuznyj-lamellyarnyj-keratit-dlk/) — синдром песков Сахары: стадии, счёт на сутки, отложенные формы через годы
+</div>

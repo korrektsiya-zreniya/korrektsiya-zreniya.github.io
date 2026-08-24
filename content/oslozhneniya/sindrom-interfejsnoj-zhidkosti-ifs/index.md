@@ -43,3 +43,9 @@ keywords:
 
 
 **Источник:** [LasikComplications.com](https://lasikcomplications.com/interface-fluid.html)
+
+<div class="related-block">
+**Важно по теме:**
+
+- [Диффузный ламеллярный кератит (ДЛК) после LASIK](/diffuznyj-lamellyarnyj-keratit-dlk/) — синдром песков Сахары: стадии, счёт на сутки, отложенные формы через годы
+</div>

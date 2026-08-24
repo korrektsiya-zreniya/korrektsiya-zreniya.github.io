@@ -69,3 +69,9 @@ aliases:
 ## Связанные расследования и материалы
 
 - [Акции и скидки на ЛКЗ: что скрывают клиники](/akcii-skidki-na-lazernuyu-korrekciyu/)
+
+<div class="related-block">
+**Важно по теме:**
+
+- [Информированное согласие на лазерную коррекцию: что должны рассказать](/informirovannoe-soglasie-na-lazernuyu-korrekciyu/) — требования FDA, красные флаги и чеклист пациента
+</div>

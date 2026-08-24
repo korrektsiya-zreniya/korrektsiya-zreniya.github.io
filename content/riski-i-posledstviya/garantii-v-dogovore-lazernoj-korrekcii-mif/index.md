@@ -89,3 +89,9 @@ aliases:
 
 - [Налоговый вычет за лазерную коррекцию: как вернуть 13%](/nalogovyj-vychet-za-lazernuyu-korrekciyu/)
 - [Ликвидация юрлица клиники](/likvidaciya-yurlicza-kliniki/)
+
+<div class="related-block">
+**Важно по теме:**
+
+- [Информированное согласие на лазерную коррекцию: что должны рассказать](/informirovannoe-soglasie-na-lazernuyu-korrekciyu/) — требования FDA, красные флаги и чеклист пациента
+</div>

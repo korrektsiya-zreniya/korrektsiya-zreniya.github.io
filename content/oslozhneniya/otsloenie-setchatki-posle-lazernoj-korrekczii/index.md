@@ -121,7 +121,7 @@ tags:
 **Важно по теме:**
 
 - [ППЛК: развод или необходимость](/lazernaya-koagulyaciya-setchatki-chto-eto-takoe/)
-- [Мушки в глазах после коррекции](/mushki-v-glazah-posle-lazernoj-korrekcii/)
+- [Мушки в глазах после коррекции](/mushki-v-glazah-posle-lazernoj-korrekczii/)
 - [Коррекция при высокой миопии: риски](/lazernaya-korrekciya-pri-vysokoj-miopii-riski/)
 - [ФРК vs LASIK](/riski-i-posledstviya/frk-lazernaya-korrekciya-zreniya/) — техника без вакуумного кольца
 - [Глаукома и зрительный нерв](/glaukoma-i-povrezhdenie-zritelnogo-nerva/) — второй «тихий» риск

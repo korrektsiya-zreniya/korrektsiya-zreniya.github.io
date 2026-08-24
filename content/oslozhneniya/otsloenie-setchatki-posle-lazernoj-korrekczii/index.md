@@ -27,7 +27,7 @@ tags:
 
 - сетчатка истончается, появляются периферические дистрофии (решётчатая, «улиточный след»);
 - стекловидное тело раньше времени разжижается и отслаивается от сетчатки;
-- при высокой миопии риск ревматогенной отслойки кратно выше, чем у эмметропа; систематизация эпидемиологии и факторов риска — у Бехракиса.[^1]
+- при высокой миопии риск ревматогенной отслойки кратно выше, чем у эмметропа; обзор эпидемиологии и факторов риска Bechrakis (Ophthalmologe)[^1] систематизирует эти механизмы.
 
 Коррекция роговицы не меняет ни ось глаза, ни качество сетчатки. Минус −8, «исправленный» лазером, остаётся глазом минус −8 по всем внутренним структурам.
 
@@ -35,11 +35,11 @@ tags:
 
 Для среза лоскута (LASIK) или лентикулы (SMILE) на глаз надевается вакуумное кольцо:
 
-- внутриглазное давление подскакивает с нормы (16–18 мм рт. ст.) до **65–200+ мм рт. ст.** на время сканирования; профили давления инструментально измерены в донорских глазах (Strohmaier);[^2]
+- внутриглазное давление подскакивает с нормы (16–18 мм рт. ст.) до **65–200+ мм рт. ст.** на время сканирования; лабораторное исследование на донорских глазах Strohmaier (IOVS) инструментально зафиксировало профили давления;[^2]
 - кровоток в сосудах сетчатки и головке зрительного нерва временно прекращается;
 - резкий перепад сдавливает стекловидное тело, которое тянет сетчатку в базальной зоне.
 
-Свежие данные прямо подтверждают связь: Wang (BMC Ophthalmol 2026) показал различную частоту **задней отслойки стекловидного тела** после трёх типов лазерных коррекций — механическое воздействие процедуры ускоряет PVD, а отслойка стекловидного тела — главный триггер разрывов сетчатки.[^3]
+Свежее клиническое сравнение Wang (BMC Ophthalmol, 2026) показало различную частоту **задней отслойки стекловидного тела** после трёх типов лазерных коррекций: механическое воздействие процедуры ускоряет PVD, а PVD — главный триггер разрывов сетчатки.[^3]
 
 ## Механизм №2: Ударные волны фемтолазера
 
@@ -47,9 +47,9 @@ tags:
 
 ## Масштаб проблемы: цифры
 
-- Серия Шринивасана (Indian J Ophthalmol): частота и факторы риска отслойки после LASIK — случаи развиваются преимущественно у высоких миопов, часто в первый год после операции;[^4]
-- Ультраширокопольная ОКТ-картина периферии молодых миопов (Koh, Ophthalmology): периферические витреоретинальные аномалии распространены уже в молодом возрасте — кандидаты на коррекцию приходят с преднастроенным риском;[^5]
-- Рекомендации по управлению периферическими дистрофиями (Venkatesh): большинство бессимптомных изменений наблюдения, но конкретные формы требуют барьера — [разбор ППЛК](/lazernaya-koagulyaciya-setchatki-chto-eto-takoe/).[^6]
+- Клиническая серия Srinivasan (Indian J Ophthalmol, 2021): частота и факторы риска отслойки после LASIK — случаи развиваются преимущественно у высоких миопов, часто в первый год после операции;[^4]
+- ОКТ-исследование периферии глазного дна Koh (Ophthalmology, 2024): периферические витреоретинальные аномалии распространены у молодых миопов ещё до операции — кандидаты приходят с преднастроенным риском;[^5]
+- Клинические рекомендации Venkatesh (Indian J Ophthalmol, 2022) по периферическим дистрофиям: большинство бессимптомных изменений наблюдения, но конкретные формы требуют барьера — [разбор ППЛК](/lazernaya-koagulyaciya-setchatki-chto-eto-takoe/).[^6]
 
 ## Ложное чувство безопасности: главная ловушка
 
@@ -129,9 +129,9 @@ tags:
 
 ## Источники
 
-[^1]: Обзор эпидемиологии ревматогенной отслойки сетчатки: почему близорукий глаз уязвим сам по себе. — Bechrakis N.E., et al. *Rhegmatogenous retinal detachment: Epidemiology and risk factors.* **Ophthalmologe**, 2018;115(2):163–178. [PMID: 29352407](https://pubmed.ncbi.nlm.nih.gov/29352407/)
-[^2]: Экспериментальное измерение давления внутри глаза во время работы вакуумного кольца и фемтосекундного лазера (донорские глаза): пики 65–200+ мм рт. ст. — Strohmaier C., et al. *Profiles of intraocular pressure in human donor eyes during femtosecond laser procedures — a comparative study.* **Investigative Ophthalmology & Visual Science**, 2013;54(1):522–528. [PMID: 23249707](https://pubmed.ncbi.nlm.nih.gov/23249707/)
-[^3]: Клиническое сравнение частоты задней отслойки стекловидного тела после трёх типов лазерной коррекции: процедуры ускоряют PVD — главный триггер разрывов сетчатки. — Wang W., et al. *Incidence of posterior vitreous detachment after three different types of laser refractive surgery.* **BMC Ophthalmology**, 2026. [PMID: 42477586](https://pubmed.ncbi.nlm.nih.gov/42477586/)
-[^4]: Серия случаев отслойки сетчатки после LASIK: кто заболевает, когда и с какими факторами риска (концентрация у высоких миопов, первый год). — Srinivasan R., et al. *Incidence and risk factors for retinal detachment following laser-assisted in-situ keratomileusis.* **Indian Journal of Ophthalmology**, 2021;69(7):1856–1860. [PMID: 34146043](https://pubmed.ncbi.nlm.nih.gov/34146043/)
-[^5]: Ультраширокопольная ОКТ периферии глазного дна у молодых близоруких кандидатов на коррекцию: дистрофии и аномалии есть ещё до операции. — Koh K., et al. *Ultra-Widefield-Guided Swept-Source OCT Findings of Peripheral Vitreoretinal Abnormality in Young Myopes.* **Ophthalmology**, 2024;131(4):434–444. [PMID: 37972896](https://pubmed.ncbi.nlm.nih.gov/37972896/)
-[^6]: Клинические рекомендации по ведению периферических дистрофий сетчатки: какие находки наблюдать, а какие лечить барьером. — Venkatesh R., et al. *Recommendations for management of peripheral retinal degenerations.* **Indian Journal of Ophthalmology**, 2022;70(10):3681–3686. [PMID: 36190072](https://pubmed.ncbi.nlm.nih.gov/36190072/)
+[^1]: Bechrakis N.E., et al. *Rhegmatogenous retinal detachment: Epidemiology and risk factors.* **Ophthalmologe**, 2018;115(2):163–178. [PMID: 29352407](https://pubmed.ncbi.nlm.nih.gov/29352407/).
+[^2]: Strohmaier C., et al. *Profiles of intraocular pressure in human donor eyes during femtosecond laser procedures — a comparative study.* **Investigative Ophthalmology & Visual Science**, 2013;54(1):522–528. [PMID: 23249707](https://pubmed.ncbi.nlm.nih.gov/23249707/).
+[^3]: Wang W., et al. *Incidence of posterior vitreous detachment after three different types of laser refractive surgery.* **BMC Ophthalmology**, 2026. [PMID: 42477586](https://pubmed.ncbi.nlm.nih.gov/42477586/).
+[^4]: Srinivasan R., et al. *Incidence and risk factors for retinal detachment following laser-assisted in-situ keratomileusis.* **Indian Journal of Ophthalmology**, 2021;69(7):1856–1860. [PMID: 34146043](https://pubmed.ncbi.nlm.nih.gov/34146043/).
+[^5]: Koh K., et al. *Ultra-Widefield-Guided Swept-Source OCT Findings of Peripheral Vitreoretinal Abnormality in Young Myopes.* **Ophthalmology**, 2024;131(4):434–444. [PMID: 37972896](https://pubmed.ncbi.nlm.nih.gov/37972896/).
+[^6]: Venkatesh R., et al. *Recommendations for management of peripheral retinal degenerations.* **Indian Journal of Ophthalmology**, 2022;70(10):3681–3686. [PMID: 36190072](https://pubmed.ncbi.nlm.nih.gov/36190072/).

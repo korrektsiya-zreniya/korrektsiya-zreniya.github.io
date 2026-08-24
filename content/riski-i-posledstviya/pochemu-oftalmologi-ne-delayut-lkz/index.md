@@ -231,7 +231,7 @@ type: post
 - [Необратимость лазерной коррекции зрения](/neobratimost-lazernoj-korrekczii-zreniya/) — почему удалённая ткань роговицы не вернётся
 - [Кератоконус (эктазия) после ЛКЗ](/keratokonus-posle-lazernoj-korrekczii-zreniya/) — цена ошибки отбора
 - [Пересадка роговицы после ЛКЗ](/peresadka-rogovicy-posle-lazernoj-korrekczii/) — финальная станция осложнений
-- [Суд с клиникой: инструкция](/sud-s-klinikoj-instrukcija/) — если осложнение уже случилось
+- [Суд с клиникой: инструкция](/sud-s-klinikoj-instrukciya/) — если осложнение уже случилось
 
 ## FAQ
 

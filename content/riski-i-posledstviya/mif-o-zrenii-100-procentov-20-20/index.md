@@ -113,7 +113,7 @@ type: post
 
 - [Размытое зрение (Blurry Vision) после LASIK](/razmytoe-zrenie-posle-lasik/) — механизмы потери качества
 - [Исследование FDA PROWL о качестве жизни](/issledovanie-fda-prowl-kachestvo-zhizni/)
-- [Официальная позиция FDA о рисках ЛКЗ](/oficialnaya-poziciya-fda-o-riskah-lazernoj-korrekcii/)
+- [Официальная позиция FDA о рисках ЛКЗ](/oficialnaya-poziciya-fda-o-riskah-lazernoj-korrekczii/)
 - [Ночное зрение после лазерной коррекции](/nochnoe-zrenie-posle-lazernoj-korrekczii/)
 - [Звёздные лучи (Starbursts)](/starbursts-luchi-ot-sveta-posle-lazernoy-korrekcii/)
 - [Как уменьшить гало и glare](/kak-umenshit-galo-i-glare-posle-korrekcii/)

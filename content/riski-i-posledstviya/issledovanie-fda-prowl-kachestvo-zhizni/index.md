@@ -1,6 +1,7 @@
 ---
 title: "Исследование FDA о качестве жизни после лазерной коррекции (PROWL)"
 slug: issledovanie-fda-prowl-kachestvo-zhizni
+image: "/images/fda_lasik.webp"
 type: post
 date: 2025-12-19
 description: "FDA PROWL по PubMed: психометрика опросника (Hays JAMA Ophth 2017), комментарий JAMA (Sugar), итоговый анализ Eydelman — до 46% новых визуальных симптомов, до 28% сухости. Продолжение мониторинга: Lobanoff 2026, Brunson 2025."
@@ -22,6 +23,11 @@ aliases:
 PROWL (Patient-Reported Outcomes With LASIK) — собственные проспективные исследования FDA о качестве жизни после коррекции. Не «анти-LASIK пропаганда» и не маркетинг клиник: данные, собранные регулятором США на его же деньги, стали основой пересмотра требований к информированию пациентов.
 
 Разбираем методологию, ключевые цифры и что PROWL означает для кандидата на операцию.
+
+<figure style="text-align: center;">
+  <img src="/images/fda_lasik.webp" alt="FDA и исследование PROWL: качество жизни после LASIK">
+  <figcaption>FDA провело собственные проспективные исследования качества жизни пациентов после LASIK (PROWL-1, PROWL-2)</figcaption>
+</figure>
 
 ## Дизайн: почему это исследование весит больше опросов клиник
 

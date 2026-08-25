@@ -40,7 +40,7 @@ aliases:
 
 У каждой склеральной линзы, как и у лазера, есть своя "оптическая зона" — центральная часть, которая правильно преломляет свет.
 
-Темнота заставляет наши зрачки расширяться. [Если ваш зрачок в темноте расширяется до 7.5 или даже 8 мм](/riski-i-posledstviya/pochemu-ne-stoit-delat-lkz-razmer-zrachka/), он может выйти за пределы рабочей оптической зоны склеральной линзы. Вы начнете улавливать свет краями линзы или искаженными (периферическими) зонами своей собственной роговицы, до которых линза не "дотянулась" идеально. В итоге ночью вы всё равно увидите гало и [старберсты (светящиеся ежи от фар)](/starbursts-luchi-ot-sveta-posle-lazernoy-korrekcii/).
+Темнота заставляет наши зрачки расширяться. [Если ваш зрачок в темноте расширяется до 7.5 или даже 8 мм](/riski-i-posledstviya/pochemu-ne-stoit-delat-lkz-razmer-zrachka/), он может выйти за пределы рабочей оптической зоны склеральной линзы. Вы начнете улавливать свет краями линзы или искаженными (периферическими) зонами своей собственной роговицы, до которых линза не "дотянулась" идеально. В итоге ночью вы всё равно увидите гало и [старберсты (светящиеся ежи от фар)](/starbursts-luchi-ot-sveta-posle-lazernoy-korrekcii/). Риск-факторный анализ Lim (Am J Ophthalmol, 2014) для ночных нарушений после имплантации ИКЛ подтвердил: большой зрачок относительно оптической зоны — независимый предиктор ночных засветов; механика та же и для любой линзы.[^4]
 
 ## 3. Плохая посадка, децентрация и слезная пленка
 
@@ -57,6 +57,8 @@ aliases:
 
 Чтобы убрать этот остаток, нужны ультра-индивидуальные **[кастомизированные волновые склеральные линзы](/kastomizirovannye-skleralnye-linzy-s-korrekcziej-aberraczij-paczientam-posle-lkz/)**, которые производятся пока только в единичных зарубежных лабораториях (таких как LaserFit, PROSE) за колоссальные суммы денег.
 
+Данные подтверждают оба тезиса. Клиническое исследование Masoud (Optom Vis Sci, 2026): wavefront-гайдед склеральные линзы улучшают качество зрения по сравнению со стандартными — но именно за счёт компенсации аберраций, то есть стандартная линза остаток не закрывает.[^1] Отчёт Gelles (Eye Contact Lens, 2026): даже при бинокулярном двоении помогает комбинация призм с impression-склеральными линзами и wavefront-оптимизацией — многоуровневое решение вместо одной «волшебной» посадки.[^2] Техническая работа Viviano (Sensors, 2026) показывает, что измерение HOA прямо в склеральной линзе стало воспроизводимым — кастомизация выходит из разряда экспериментов.[^3]
+
 ## Вердикт
 
 Склеральные линзы — это на данный момент лучшее и самое безопасное решение для медицинской реабилитации искаженных лазером глаз. Большинству пациентов они возвращают возможность жить и работать.
@@ -71,3 +73,10 @@ aliases:
 - [Белые буквы двоятся — гостинг](/belye-bukvy-dvoyatsya-ghosting-posle-lasik/)
 - [Двоение и засветы днём после ЛКЗ](/dvoenie-i-zasvety-dnem-posle-lkz/)
 - [Старберсты и вертикальное двоение](/starburst-i-vertikalnoe-dvoenie/)
+
+## Источники
+
+[^1]: Masoud O.H., et al. *Outcomes of wavefront-guided scleral lenses in keratoconus patients.* **Optometry and Vision Science**, 2026;103(8):e70092. [PMID: 42601594](https://pubmed.ncbi.nlm.nih.gov/42601594/).
+[^2]: Gelles J.D., et al. *Management of Binocular Diplopia With Prism Incorporated Ocular Impression-Based Scleral Lenses With and Without Wavefront-Guided Optics.* **Eye & Contact Lens**, 2026;52(6):245–251. [PMID: 42063191](https://pubmed.ncbi.nlm.nih.gov/42063191/).
+[^3]: Viviano F., et al. *In Vitro Repeatability and Inter-Device Agreement of Higher-Order Aberration Measurements in Scleral Lenses Using Two Hartmann-Shack Sensors.* **Sensors**, 2026;26(11). [PMID: 42280801](https://pubmed.ncbi.nlm.nih.gov/42280801/).
+[^4]: Lim D.H., et al. *Risk factors associated with night vision disturbances after phakic intraocular lens implantation.* **American Journal of Ophthalmology**, 2014;157(1):135–141.e1. [PMID: 24182745](https://pubmed.ncbi.nlm.nih.gov/24182745/).

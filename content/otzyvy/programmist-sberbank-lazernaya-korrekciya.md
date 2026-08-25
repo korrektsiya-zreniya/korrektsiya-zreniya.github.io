@@ -108,9 +108,6 @@ aliases:
 ---
 
 **Связанные страницы:**
-- 🔗 [Клиника глазных болезней на Зоологической — все отзывы](/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
-- 🔗 [SmilePro.Moscow — разбор клиники](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 - 🔗 [Врач Кокин — отзывы и правда](/vrach-kokin-otzyvy/)
-- 🔗 [Пожарицкий М.Д. — отзывы и ответы клиники](/pozharitsky-md-otzyvy/)
 - 🔗 [Стоит ли делать коррекцию при минус 2,5](/stoit-li-delat-lazernuyu-korrekciyu-pri-minus-2-5/)
 - 🔗 [Почему не стоит переплачивать за SMILE PRO](/smile-vs-smile-pro-sravnenie/)

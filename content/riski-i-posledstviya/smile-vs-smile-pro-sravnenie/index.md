@@ -46,13 +46,10 @@ aliases:
   - /riski-i-posledstviya/pochemu-korrekcziya-smile-pro-nebezopasna-otzyvy-paczientov/
   - /riski-i-posledstviya/rabota-za-kompyuterom-posle-smile-pro/
   - /riski-i-posledstviya/skolko-stoit-smile-pro-smajl-pro-stoimost/
-  - /riski-i-posledstviya/smile-pro-moskva-razoblachenie/
-  - /riski-i-posledstviya/smile-pro-moskva-smilepro-moscow-razoblachenie/
   - /riski-i-posledstviya/smile-pro-razvod-ili-net/
   - /riski-i-posledstviya/stoit-li-pereplachivat-za-smile-pro/
   - /skolko-stoit-smile-pro-smajl-pro-stoimost/
   - /smile-pro-korrekciya-zreniya-otzyvy-cena-riski/
-  - /smile-pro-moskva-smilepro-moscow-razoblachenie/
   - /smile-pro-razvod-ili-net/
   - /smile-pro-reabilitacziya-otzyvy/
   - /stoit-li-pereplachivat-za-smile-pro/
@@ -78,7 +75,7 @@ aliases:
 
 <div style="background: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin: 20px 0;">
 <strong>⚠️ Будьте внимательны при выборе клиники в Москве:</strong><br>
-В Москве ряд клиник продают SMILE PRO через скидочные купоны и агрессивную контекстную рекламу. Полный разбор схемы купонного маркетинга читайте в расследовании: <strong><a href="/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/">Smile Pro Москва — вся правда о клинике smilepro.moscow на Зоологической 22</a></strong> (где директор клиники Пожарицкий М.Д. опубликовал резкий ответ авторам критических отзывов в <a href="https://t.me/lasik_chat/256833">чате Telegram</a>).
+В Москве ряд клиник продают SMILE PRO через скидочные купоны и агрессивную контекстную рекламу. Полный разбор схемы купонного маркетинга читайте в расследовании: <strong><a href="/riski-i-posledstviya/smile-pro-kliniki-moskve-gde-delayut/">Smile Pro в Москве — где делают и как выбирать клинику</a></strong> (где директор клиники Пожарицкий М.Д. опубликовал резкий ответ авторам критических отзывов в <a href="https://t.me/lasik_chat/256833">чате Telegram</a>).
 </div>
 
 ---
@@ -158,7 +155,6 @@ aliases:
 ## Связанные расследования и материалы
 
 - [SMILE и SMILE PRO: осложнения, последствия и отзывы пострадавших](/smile-posledstviya-i-oslozhneniya/)
-- [Smile Pro Москва — разоблачение клиники smilepro.moscow на Зоологической 22](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 - [Что будет, если дернуть глазом во время операции](/chto-budet-esli-dernut-glazom-vo-vremya-lazernoj-korrekcii/)
 - [Почему офтальмологи сами носят очки и не оперируются](/pochemu-oftalmologi-ne-delayut-lkz/)
 

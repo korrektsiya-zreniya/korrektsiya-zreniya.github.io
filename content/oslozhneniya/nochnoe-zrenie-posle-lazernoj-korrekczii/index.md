@@ -1,12 +1,12 @@
 ---
-title: "Ночное зрение после лазерной коррекции: почему возникают гало, звёзды и блики?"
+title: "Гало ночью после ЛКЗ: до 46% пациентов по FDA"
 slug: nochnoe-zrenie-posle-lazernoj-korrekczii
 aliases:
   - /oreoly-i-galo/
   - /oslozhneniya/nochnoe-zrenie-posle-lazernoj-korrekczii/
 type: post
 date: 2025-12-19
-description: "До 46% пациентов жалуются на нарушения ночного зрения после LASIK и SMILE. Разбираемся, почему возникают гало (halos), звёздные вспышки (starbursts) и можно ли это исправить."
+description: "Почему после лазерной коррекции фары расплываются и ослепляют: до 46% пациентов по данным FDA PROWL. Проходит ли гало и кто рискует больше всех"
 keywords:
   - ночное зрение после ласик
   - гало эффект лечение

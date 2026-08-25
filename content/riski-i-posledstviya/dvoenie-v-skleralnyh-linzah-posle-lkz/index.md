@@ -76,7 +76,7 @@ aliases:
 
 ## Источники
 
-[^1]: Masoud O.H., et al. *Outcomes of wavefront-guided scleral lenses in keratoconus patients.* **Optometry and Vision Science**, 2026;103(8):e70092. [PMID: 42601594](https://pubmed.ncbi.nlm.nih.gov/42601594/).
-[^2]: Gelles J.D., et al. *Management of Binocular Diplopia With Prism Incorporated Ocular Impression-Based Scleral Lenses With and Without Wavefront-Guided Optics.* **Eye & Contact Lens**, 2026;52(6):245–251. [PMID: 42063191](https://pubmed.ncbi.nlm.nih.gov/42063191/).
-[^3]: Viviano F., et al. *In Vitro Repeatability and Inter-Device Agreement of Higher-Order Aberration Measurements in Scleral Lenses Using Two Hartmann-Shack Sensors.* **Sensors**, 2026;26(11). [PMID: 42280801](https://pubmed.ncbi.nlm.nih.gov/42280801/).
-[^4]: Lim D.H., et al. *Risk factors associated with night vision disturbances after phakic intraocular lens implantation.* **American Journal of Ophthalmology**, 2014;157(1):135–141.e1. [PMID: 24182745](https://pubmed.ncbi.nlm.nih.gov/24182745/).
+[^1]: Masoud O.H., Chang C.Y., Meghpara B.B., et al. *Outcomes of wavefront-guided scleral lenses in keratoconus patients.* **Optometry and Vision Science**, 2026;103(8):e70092. [PMID: 42601594](https://pubmed.ncbi.nlm.nih.gov/42601594/).
+[^2]: Gelles J.D., Weng A., Vought V., et al. *Management of Binocular Diplopia With Prism Incorporated Ocular Impression-Based Scleral Lenses With and Without Wavefront-Guided Optics.* **Eye & Contact Lens**, 2026;52(6):245–251. [PMID: 42063191](https://pubmed.ncbi.nlm.nih.gov/42063191/).
+[^3]: Viviano F., Iovino M., Macedo-de-Araújo R.J., et al. *In Vitro Repeatability and Inter-Device Agreement of Higher-Order Aberration Measurements in Scleral Lenses Using Two Hartmann-Shack Sensors.* **Sensors**, 2026;26(11). [PMID: 42280801](https://pubmed.ncbi.nlm.nih.gov/42280801/).
+[^4]: Lim D.H., Lyu I.J., Choi S.H., et al. *Risk factors associated with night vision disturbances after phakic intraocular lens implantation.* **American Journal of Ophthalmology**, 2014;157(1):135–141.e1. [PMID: 24182745](https://pubmed.ncbi.nlm.nih.gov/24182745/).

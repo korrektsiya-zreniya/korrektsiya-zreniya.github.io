@@ -128,7 +128,7 @@ FDA впоследствии обязала клиники выдавать [б�
 - [Кто недоволен коррекцией](/kto-nedovolen-lazernoj-korrekciej-zreniya/)
 - [Отзывы спустя много лет](/lazernaya-korrekciya-zreniya-otzyvy-spustya-mnogo-let/)
 - [Негативные отзывы](/negativnye-otzyvy-posle-lazernoy-korrektsii-zreniya/)
-- [Хроническая нейропатическая боль](/nevropaticheskaya-bol-posle-lazernoj-korrekczi-zreniya/)
+- [Хроническая нейропатическая боль](/nevropaticheskaya-bol-posle-lazernoj-korrekczii-zreniya/)
 </div>
 
 ## Источники

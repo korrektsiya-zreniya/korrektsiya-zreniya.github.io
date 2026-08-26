@@ -297,6 +297,22 @@ tags:
 
 ---
 
+## Свежие данные 2025–2026: что добавилось к картине
+
+- Исследование Gao (International Journal of Ophthalmology, 2026): **функциональный исход и удовлетворённость через 5 лет** после лазерной коррекции — пятилетний рубеж подтверждает: симптомы, появившиеся в первый год, у части пациентов не уходят;[^1]
+- Анализ Zhang (Photodiagnosis and Photodynamic Therapy, 2026): **частота синдрома сухого глаза и прогностические факторы у 778 пациентов** после рефракционной хирургии — сухость остаётся самым массовым долгосрочным последствием;[^2]
+- Десятилетний поперечный анализ Rush (Journal of Ophthalmology, 2021): **осложнения, приводящие к кератопластике**, у пользователей контактных линз против пациентов LASIK — тяжёлые исходы существуют в обеих группах, структура рисков различается;[^3]
+
+Эти работы дополняют классические когорты (Gab-Alla 10 лет, Tabbara & Kotb по эктазии) свежими данными о качестве жизни и структуре тяжёлых осложнений.[^1][^2][^3]
+
+## Источники
+
+[^1]: Gao R., Han Y., Qin J., et al. *Functional outcome and patient satisfaction 5 years after laser vision correction.* **International Journal of Ophthalmology**, 2026;19(1):123–131. [PMID: 41524011](https://pubmed.ncbi.nlm.nih.gov/41524011/).
+[^2]: Zhang M. *Analysis of dry eye syndrome incidence and prognostic factors in 778 patients following refractive corneal surgery.* **Photodiagnosis and Photodynamic Therapy**, 2026;58:105354. [PMID: 41547527](https://pubmed.ncbi.nlm.nih.gov/41547527/).
+[^3]: Rush S.W., Bulla B., Rush R.B. *Complications Leading to Keratoplasty among Contact Lens Users and LASIK Patients: A 10-Year Cross-Sectional Analysis.* **Journal of Ophthalmology**, 2021;2021:5563545. [PMID: 34426768](https://pubmed.ncbi.nlm.nih.gov/34426768/).
+
+---
+
 **Читайте также:**
 
 - [Почему офтальмологи не делают лазерную коррекцию себе](/pochemu-oftalmologi-ne-delayut-lkz/)

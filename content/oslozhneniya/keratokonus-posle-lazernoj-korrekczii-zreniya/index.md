@@ -87,6 +87,15 @@ keywords:
 
 Врачи пытаются исключить пациентов с "тонкой роговицей", но случаев эктазии полно даже у людей с изначально толстой роговицей. Биомеханическая прочность — параметр индивидуальный, и предсказать, как поведет себя ваш глаз через 10 лет после истончения, **невозможно**.
 
+Современная наука работает над предсказанием:
+
+- Молекулярное исследование Jaskiewicz-Rajewicz (Frontiers in Molecular Biosciences, 2025): **общие молекулярные профили ятрогенной эктазии и кератоконуса** с ключевыми различиями в генах CADPS, CP — эктазия после лазера и истинный кератоконус родственны на биохимическом уровне;[^1]
+- Разработка индекса Machado (Ophthalmology and Therapy, 2025): **RTA-индекс с применением ИИ** для оценки изменённой ткани роговицы — попытка формализовать то, что «на глаз» пропускают скрининги;[^2]
+- Модель Fantaci (Frontiers in Bioengineering and Biotechnology, 2025): **in silico моделирование влияния лазерной хирургии на эктазию** — биомеханическое подтверждение: истончение закономерно повышает риск выпячивания;[^3]
+- Валидация алгоритма Lopes (Scientific Reports, 2024): **BAD-D v4** — новый детектор восприимчивости к эктазии по данным томографии;[^4]
+
+Ирония прогресса: чем лучше алгоритмы выявляют «слабые» роговицы до операции, тем яснее, сколько их раньше прошло скрининг без замечаний.[^2][^4]
+
 > *"Мы называем эктазию редкой, но для пациента, который с ней столкнулся, статистика не имеет значения — для него это 100% катастрофа."*
 
 <div class="related-block">
@@ -94,3 +103,27 @@ keywords:
 
 - [Кросс-линкинг роговицы: лечение эктазии после ЛКЗ](/kross-linking-rogovicy-lechenie-ektazii/) — единственный патогенетический метод: протоколы, эффективность, границы
 </div>
+
+## FAQ
+
+### Через сколько лет после коррекции может появиться эктазия?
+
+От месяцев до десятилетий: описаны дебюты через 19–24 года после LASIK. Средний срок поздней эктазии — около 5 лет. Поэтому «прошёл год, всё отлично» — не гарантия.
+
+### Кросслинкинг вернёт зрение при эктазии?
+
+Нет: CXL останавливает/замедляет выпячивание, но не восстанавливает форму. Зрение после стабилизации правят склеральными линзы; в тяжёлых случаях — пересадка роговицы.
+
+### Как узнать свою уязвимость ДО операции?
+
+Томография задней поверхности + биомеханика (ORA/CORVIS) + современные индексы (BAD-D, RTA). Но ни один тест не даёт нулевого риска: часть случаев эктазии возникает у пациентов с нормальными показателями.[^2][^4]
+
+{{< faq-schema items="Когда может проявиться?%%От месяцев до 20+ лет после операции; средний дебют поздней формы ~5 лет.||CXL восстановит зрение?%%Нет, только остановит прогресс. Зрение — склеральные линзы или пересадка.||Как проверить себя заранее?%%Томография + биомеханика + BAD-D/RTA индексы. Нулевого риска нет даже при нормальных цифрах." >}}
+
+## Источники
+
+[^1]: Jaskiewicz-Rajewicz K., Wysocka A., Maleszka-Kurpiel M., et al. *Shared molecular profiles of post-laser vision correction ectasia and keratoconus with key differences in CADPS, CP.* **Frontiers in Molecular Biosciences**, 2025;12:1616675. [PMID: 40842820](https://pubmed.ncbi.nlm.nih.gov/40842820/).
+[^2]: Machado A.P., Esporcatte L.P.G., Salomão M.Q., et al. *Development and Validation of the Relational Tissue Altered (RTA) Index: Applied Artificial Intelligence for the Assessment of Refractive Surgery Candidates.* **Ophthalmology and Therapy**, 2025;14(9):2215–2229. [PMID: 40682746](https://pubmed.ncbi.nlm.nih.gov/40682746/).
+[^3]: Fantaci B., Rodriguez Matas J.F., Squartecchia V., et al. *Unraveling the impact of laser refractive surgery on corneal ectasia: an in silico study.* **Frontiers in Bioengineering and Biotechnology**, 2025;13:1548539. [PMID: 40078792](https://pubmed.ncbi.nlm.nih.gov/40078792/).
+[^4]: Lopes B.T., Belin M.W., Henriquez M.A., et al. *Enhancing corneal ectasia susceptibility detection: analysis of a new algorithm (BAD-D v4).* **Scientific Reports**, 2024;14(1):30226. [PMID: 39632949](https://pubmed.ncbi.nlm.nih.gov/39632949/).
+

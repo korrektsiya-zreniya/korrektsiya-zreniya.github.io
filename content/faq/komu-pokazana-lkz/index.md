@@ -115,7 +115,7 @@ aliases:
 - [Полный список противопоказаний](/protivopokazaniya-k-lazernoj-korrekcii-zreniya/)
 - [Кератоэктазия](/ektaziya-rogovicy-posle-lasik/)
 - [Почему не стоит делать при большом зрачке](/pochemu-ne-stoit-delat-lkz-razmer-zrachka/)
-- [Диагностика перед операцией](/diagnostika-pered-lazernoj-korrekciej-zreniya/)
+- [Бесплатная диагностика: в чём подвох](/besplatnaya-diagnostika-pered-lkz-podvoh/)
 </div>
 
 ## Источники

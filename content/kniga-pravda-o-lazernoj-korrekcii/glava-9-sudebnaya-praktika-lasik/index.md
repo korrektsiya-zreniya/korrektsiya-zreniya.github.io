@@ -9,7 +9,7 @@ keywords:
   - "иск за неудачную операцию на глаза"
   - "судебная практика lasik"
 aliases:
-  - /kniga-nepravda-o-lazernoj-korrekcii/glava-9-sudebnaya-praktika-lasik/
+  - /kniga-pravda-o-lazernoj-korrekcii/glava-9-sudebnaya-praktika-lasik/
 ---
 
 Признание Уэлле-Прудомм

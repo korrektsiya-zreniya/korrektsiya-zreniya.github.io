@@ -9,7 +9,7 @@ keywords:
   - "согласие на лазерную коррекцию"
   - "что подписывают перед ласик"
 aliases:
-  - /kniga-nepravda-o-lazernoj-korrekcii/glava-8-informirovannoe-soglasie-obman/
+  - /kniga-pravda-o-lazernoj-korrekcii/glava-8-informirovannoe-soglasie-obman/
 ---
 
 Как хирурги LASIK продают LASIK – реальный случай

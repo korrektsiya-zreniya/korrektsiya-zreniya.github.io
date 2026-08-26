@@ -9,7 +9,7 @@ keywords:
   - "хирурги скрывают риски"
   - "осложнения ласик статистика"
 aliases:
-  - /kniga-nepravda-o-lazernoj-korrekcii/glava-4-fda-o-riskah-dlya-hirurgov/
+  - /kniga-pravda-o-lazernoj-korrekcii/glava-4-fda-o-riskah-dlya-hirurgov/
 ---
 
 До того, как производители представили данные по ФРК, примерно в 1990 году, FDA фактически согласилось с тем, что превращение здоровых глаз в больные с помощью хирургии ФРК этично. Оно сделало это:

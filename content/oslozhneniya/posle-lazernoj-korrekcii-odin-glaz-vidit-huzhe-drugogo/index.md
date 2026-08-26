@@ -16,6 +16,7 @@ aliases:
   - /pochemu-odin-glaz-vidit-huzhe/
 type: post
 date: 2025-12-19
+lastmod: 2026-08-29
 description: "Почему после лазерной коррекции один глаз видит хуже другого? Главные причины: недокоррекция, асимметричный синдром сухого глаза, децентрация лазера, скрытый астигматизм. Что делать пациенту."
 keywords:
   - после лазерной коррекции зрения один глаз видит хуже другого почему
@@ -208,7 +209,15 @@ keywords:
 
 ---
 
-## FAQ: Один глаз видит хуже после лазерной коррекции
+## Что говорит наука о разнице глаз
+
+- Систематический обзор Skov (Acta Ophthalmologica, 2026): **толерантность к хирургически индуцированной анизометропии** — мозг мирится с разницей примерно до 1.0–1.5 D; выше начинается анизейкония: разные размеры изображения на сетчатке не сливаются в одну картинку;[^1]
+- Исследование Abdelzaher (International Ophthalmology, 2022): **анизейкония и зрительные функции при аксиальной анизометропии** — после рефракционной хирургии анизейкония ниже, чем в очках, но не нулевая;[^2]
+- Работа Mravicic (Journal of Optometry, 2020): **связь измеренной анизейконии со стереоостротой до и после LASIK** — бинокулярное зрение страдает даже когда каждый глаз по отдельности «видит хорошо».[^3]
+
+Практический смысл: разница между глазами <1.0 D обычно переносима; больше — головные боли, нарушение глубинного зрения, непереносимость бинокулярности.[^1][^3]
+
+## FAQ: Один глаз видит хуже после лазерной коррекции после лазерной коррекции
 
 ### Почему один глаз видит хуже после лазерной коррекции?
 
@@ -238,3 +247,8 @@ keywords:
 - [Зрение упало через месяц после ЛКЗ](/zrenie-upalo-cherez-mesyac-posle-lkz/)
 - [Сделал коррекцию — зрение снова упало: в чём ошиблись врачи](/zrenie-snova-upalo-posle-lkz/)
 
+## Источники
+
+[^1]: Skov A.G., la Cour M., Moldow B., et al. *Tolerance to surgically induced anisometropia—A systematic review.* **Acta Ophthalmologica**, 2026;104(1):10–21. [PMID: 40580148](https://pubmed.ncbi.nlm.nih.gov/40580148/).
+[^2]: Abdelzaher H.A., Sidky M.K., Awadein A., et al. *Aniseikonia and visual functions with optical correction and after refractive surgery in axial anisometropia.* **International Ophthalmology**, 2022;42(6):1669–1677. [PMID: 35094222](https://pubmed.ncbi.nlm.nih.gov/35094222/).
+[^3]: Mravicic I., Bohac M., Lukacevic S., et al. *The relationship between clinical measures of aniseikonia and stereoacuity before and after LASIK.* **Journal of Optometry**, 2020;13(1):59–68. [PMID: 31668775](https://pubmed.ncbi.nlm.nih.gov/31668775/).

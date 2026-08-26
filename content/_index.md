@@ -28,12 +28,6 @@ keywords:
 - **[Где делают лазерную коррекцию?](/kliniki/)** — обзор клиник по городам России, их оборудование и реальные отзывы пациентов.
 - **[Лазерная коррекция по городам](/geografiya/)** — выберите город и узнайте, какие клиники в нём работают и что говорят пациенты.
 
-<div style="background:#e8f4e8;border-left:4px solid #28a745;padding:18px;margin:24px 0;">
-<p style="margin:0 0 8px 0;font-size:20px;"><strong>📖 Бывший руководитель программы LASIK в FDA выпустил книгу — «Неприглядная правда о лазерной коррекции зрения»</strong></p>
-<p style="margin:0 0 12px 0;">Книга «The Unsightly Truth of Laser Vision Correction» (2024) разоблачает правду о LASIK и других видах лазерной коррекции. Её автор — доктор <strong>Моррис Уэкслер</strong>, бывший руководитель LASIK-программы в FDA, который признал свою ошибку: он голосовал за одобрение LASIK, а теперь требует запрета этой процедуры.</p>
-<p style="margin:0 0 12px 0;">Вместе с активисткой Полой Коффер и другими пострадавшими авторы описывают реальные последствия ЛКЗ: постоянная боль, двоение, разрушенные семьи, потеря работы и самоубийства. Это факты, собранные людьми, которые были внутри системы. Это свидетельства тех, кто потерял зрение, здоровье и доверие к медицине.</p>
-<p style="margin:0;font-size:18px;"><a href="/kniga-pravda-o-lazernoj-korrekcii/"><strong>→ Прочитать книгу на русском</strong></a> &nbsp;·&nbsp; <a href="https://www.amazon.com/Unsightly-Truth-Laser-Vision-Correction/dp/B0D9BVPDGV" rel="nofollow noopener" target="_blank" style="font-size:15px;">Оригинал на Amazon</a></p>
-</div>
 
 <center>
   <p style="color:#008000;font-size:20px;"><strong>ЖИЗНЬ ДО ЛАЗЕРНОЙ КОРРЕКЦИИ ЗРЕНИЯ</strong></p>
@@ -66,5 +60,10 @@ keywords:
 <a href="/geografiya/" style="flex: 1; min-width: 200px; padding: 20px; background: #f5f5f5; border-radius: 8px; text-decoration: none; color: inherit;">
   <strong style="font-size: 1.2em; color: #e22d30;">📍 Города</strong>
   <p style="margin: 10px 0 0 0;">Лазерная коррекция зрения по городам России: Москва, СПб, Казань, Новосибирск и ещё 60+ городов.</p>
+</a>
+<a href="/kniga-pravda-o-lazernoj-korrekcii/" style="flex: 1; min-width: 200px; padding: 20px; background: #f5f5f5; border-radius: 8px; text-decoration: none; color: inherit;">
+  <strong style="font-size: 1.2em; color: #e22d30;">📖 Книга</strong>
+  <p style="margin: 10px 0 0 0;"><strong><a href="/kniga-pravda-o-lazernoj-korrekcii/" style="color:#e22d30;">Прочитать книгу на русском</a></strong><br>
+  <span style="font-size:0.9em;color:#666;">Оригинал: <a href="https://www.amazon.com/Unsightly-Truth-Laser-Vision-Correction/dp/B0D9BVPDGV" rel="nofollow noopener" target="_blank">Amazon</a></span></p>
 </a>
 </div>

@@ -84,16 +84,11 @@ keywords:
 </center>
 <br>
 
-### Бывший руководитель программы LASIK в FDA выпустил книгу — «Неприглядная правда о лазерной коррекции зрения»
+### Книга «Неприглядная правда о лазерной коррекции зрения» — на русском
 
 <center>
   <img src="/images/unsightly_truth_lasik.webp" alt="Книга Неприглядная правда о лазерной коррекции зрения" loading="lazy">
-  <img src="/images/unsightly_truth_lasik_back.webp" alt="Книга The Unsightly Truth of Laser Vision Correction" loading="lazy">
 </center>
 <br>
 
-[Прочитать книгу](https://www.amazon.com/Unsightly-Truth-Laser-Vision-Correction/dp/B0DLY9TLSK)
-
-Книга «The Unsightly Truth of Laser Vision Correction» (2024) разоблачает правду о LASIK и других видах лазерной коррекции. Её автор — доктор Моррис Уэкслер, бывший руководитель LASIK-программы в FDA, который признал свою ошибку: он голосовал за одобрение LASIK, а теперь требует запрета этой процедуры.
-
-Вместе с активисткой Полой Коффер и другими пострадавшими авторы описывают реальные последствия ЛКЗ: постоянная боль, двоение, разрушенные семьи, потеря работы и самоубийства. Это факты, собранные людьми, которые были внутри системы. Это свидетельства тех, кто потерял зрение, здоровье и доверие к медицине.
+**[Прочитать книгу на русском](/kniga-pravda-o-lazernoj-korrekcii/)** · [Оригинал на Amazon](https://www.amazon.com/Unsightly-Truth-Laser-Vision-Correction/dp/B0D9BVPDGV)

@@ -49,21 +49,3 @@ keywords:
 {{< include-page "homepage-sections/side-effects.md" >}}
 
 {{< include-page "homepage-sections/stories.md" >}}
-
-<br>
-
-<div style="display: flex; gap: 20px; margin: 30px 0; flex-wrap: wrap;">
-<a href="/kliniki/" style="flex: 1; min-width: 200px; padding: 20px; background: #f5f5f5; border-radius: 8px; text-decoration: none; color: inherit;">
-  <strong style="font-size: 1.2em; color: #e22d30;">🏥 Клиники</strong>
-  <p style="margin: 10px 0 0 0;">Обзор офтальмологических клиник по всей России: оборудование, методики и независимые отзывы пациентов.</p>
-</a>
-<a href="/geografiya/" style="flex: 1; min-width: 200px; padding: 20px; background: #f5f5f5; border-radius: 8px; text-decoration: none; color: inherit;">
-  <strong style="font-size: 1.2em; color: #e22d30;">📍 Города</strong>
-  <p style="margin: 10px 0 0 0;">Лазерная коррекция зрения по городам России: Москва, СПб, Казань, Новосибирск и ещё 60+ городов.</p>
-</a>
-<a href="/kniga-pravda-o-lazernoj-korrekcii/" style="flex: 1; min-width: 200px; padding: 20px; background: #f5f5f5; border-radius: 8px; text-decoration: none; color: inherit;">
-  <strong style="font-size: 1.2em; color: #e22d30;">📖 Книга</strong>
-  <p style="margin: 10px 0 0 0;"><strong><a href="/kniga-pravda-o-lazernoj-korrekcii/" style="color:#e22d30;">Прочитать книгу на русском</a></strong><br>
-  <span style="font-size:0.9em;color:#666;">Оригинал: <a href="https://www.amazon.com/Unsightly-Truth-Laser-Vision-Correction/dp/B0D9BVPDGV" rel="nofollow noopener" target="_blank">Amazon</a></span></p>
-</a>
-</div>

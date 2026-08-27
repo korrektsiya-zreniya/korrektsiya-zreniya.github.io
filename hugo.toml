@@ -8,6 +8,9 @@ theme = "mainroad"
 enableRobotsTXT = true
 buildFuture = true
 
+[pagination]
+  pagerSize = 20
+
 [minify]
   minifyOutput = true
 

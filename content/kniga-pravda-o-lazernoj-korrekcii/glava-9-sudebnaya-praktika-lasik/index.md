@@ -10,6 +10,7 @@ keywords:
   - "судебная практика lasik"
 aliases:
   - /kniga-pravda-o-lazernoj-korrekcii/glava-9-sudebnaya-praktika-lasik/
+weight: 100
 ---
 
 Признание Уэлле-Прудомм

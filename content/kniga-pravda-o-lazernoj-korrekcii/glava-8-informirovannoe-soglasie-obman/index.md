@@ -10,6 +10,7 @@ keywords:
   - "что подписывают перед ласик"
 aliases:
   - /kniga-pravda-o-lazernoj-korrekcii/glava-8-informirovannoe-soglasie-obman/
+weight: 90
 ---
 
 Как хирурги LASIK продают LASIK – реальный случай

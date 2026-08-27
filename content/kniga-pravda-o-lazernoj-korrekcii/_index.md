@@ -50,10 +50,12 @@ aliases:
 8. **[Глава 7. Скрытые нарушения после LASIK](/kniga-pravda-o-lazernoj-korrekcii/glava-7-skrytye-narusheniya-posle-lasik/)** — самая большая глава: истории пациентов с сухостью, болью, потерей качества зрения;
 9. **[Глава 8. Непредоставление информированного согласия](/kniga-pravda-o-lazernoj-korrekcii/glava-8-informirovannoe-soglasie-obman/)** — что подписывает пациент на самом деле;
 10. **[Глава 9. Уроки судебных разбирательств](/kniga-pravda-o-lazernoj-korrekcii/glava-9-sudebnaya-praktika-lasik/)** — аргументы сторон в судах;
-11. **[Глава 10. Что делать с LASIK](/kniga-pravda-o-lazernoj-korrekcii/glava-10-chto-delat-s-lasik/)** — действия пациентов до и после операции.
+11. **[Глава 10. Что делать с LASIK](/kniga-pravda-o-lazernoj-korrekcii/glava-10-chto-delat-s-lasik/)** — действия пациентов до и после операции + [список литературы книги — 158 источников](/kniga-pravda-o-lazernoj-korrekcii/glava-10-chto-delat-s-lasik/#список-литературы).
 
 ## Как читать
 
 Главы независимы: можно начать с [предисловия](/kniga-pravda-o-lazernoj-korrekcii/predislovie-chto-skryvayut-osnovateli-lasik/) для контекста или сразу открыть главу 7 — там концентрат историй пациентов. Для научной базы по каждой теме используйте разделы сайта: [осложнения](/oslozhneniya/), [отзывы](/otzyvy/), [письма](/pisma/).
 
-*Перевод выполнен с оригинала «The Unsightly Truth of Laser Vision Correction». Материал носит информационный характер.*
+*Перевод выполнен с оригинала «The Unsightly Truth of Laser Vision Correction». Материал носит информационный характер.*![Обложка книги «The Unsightly Truth of Laser Vision Correction» — Моррис Вакслер, Паула Кофер](/images/book/image1.webp)
+
+

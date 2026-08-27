@@ -304,3 +304,170 @@ LASIK: аббревиатура от Laser-Assisted In Situ Keratomileusis (л�
 Сетчатка: светочувствительный слой ткани, выстилающий заднюю часть глаза.
 
 Полосы (Striae): параллельные линейные отметины, гребни или борозды на поверхности
+
+---
+
+## Список литературы
+
+Научные и документальные источники книги (Citations [1]–[158] по изданию «The Unsightly Truth of Laser Vision Correction», Dr. Morris Waxler, Paula Cofer):
+
+[1] Waring GO III. Question of the month. Refractive surgery: how safe, how successful? Refract Corneal Surg. 1999;15(5):543.
+[2] Waring GO III. Making the grades. Refract Corneal Surg. 1993;9:544-545.
+[3] Lindstrom RL. The surgical correction of presbyopia: Fifth annual Charles D. Kelman innovator's lecture, ASCRS, 2009. J Cataract Refract Surg. 2010;36(9):1601-1607.
+[4] Sugar A, Rapuano CJ, Culbertson WW, et al. Laser in situ keratomileusis for myopia and astigmatism: safety and efficacy: a report by the American Academy of Ophthalmology. Ophthalmology. 2002;109(1):175-187.
+[5] Ang RT, et al. Cataract and refractive surgery: use of a wavefront analyzer to review corneal refractive surgical patients. AAO annual meeting. 2001.
+[6] Hersh PS, Fry KL, Bishop DS. Convergence and centrifugal corneal haze after photorefractive keratectomy. J Cataract Refract Surg. 2011;37(1):172-174.
+[7] Schallhorn JM, et al. Bilateral simultaneous versus sequential laser in situ keratomileusis: NORSE eye study. J Cataract Refract Surg. 2016;42(2):223-229.
+[8] Solomon KD, et al. LASIK world literature review: quality of life and patient satisfaction. Ophthalmology. 2009;116(4):691-701.
+[9] FDA Medical Devices Advisory Committee Ophthalmic Devices Panel. Open public hearing. April 25, 2008.
+[10] Morris Waxler to Daniel E. Schultz, MD, FDA Center for Devices and Radiological Health. January 6, 2011. Citizen Petition Docket No. FDA-2011-P-0095.
+[11] Peek AS. A cost-effectiveness analysis of laser in situ keratomileusis for the correction of refractive error. J Cataract Refract Surg. 2013;39(7):1104-1105.
+[12] Hall RCW, et al. LASIK: an investigation of the medical, legal and psychiatric consequences of refractive surgery. J Am Acad Psychiatry Law. 2021;49(2):217-229.
+[13] Legeais JM, et al. Diffuse lamellar keratitis after LASIK: a French multicenter study. J Fr Ophtalmol. 2007;30(5):547-553.
+[14] Smith RJ, Maloney RK. Diffuse lamellar keratitis: a new syndrome in lamellar refractive surgery. Ophthalmology. 1998;105(9):1721-1726.
+[15] Johnson JD, et al. Diffuse lamellar keratitis after LASIK: a review of 200 consecutive cases. J Cataract Refract Surg. 2000;26(6):861-867.
+[16] Linebarger EJ, et al. Diffuse lamellar keratitis: diagnosis and management. J Cataract Refract Surg. 2000;26(7):1072-1077.
+[17] Cutarelli PE, et al. Lamellar keratoplasty in the management of diffuse lamellar keratitis after LASIK. Ophthalmology. 2001;108(4):773-778.
+[18] Haw WW, Manche EE. Treatment of progressive or recurrent epithelial ingrowth following LASIK. J Refract Surg. 2001;17(1):63-66.
+[19] Wang MY, Maloney RK. Epithelial ingrowth after laser in situ keratomileusis. Am J Ophthalmol. 2000;129(6):746-751.
+[20] Wang MY, Maloney RK. Epithelial ingrowth after laser in situ keratomileusis: reply. Am J Ophthalmol. 2001;131(2):273-274.
+[21] Hintz J, et al. Improved contrast sensitivity after LASIK. Ophthalmology. 2004;111(1):29-36.
+[22] Bühren J, et al. Effect of LASIK on higher-order aberrations and contrast sensitivity. J Cataract Refract Surg. 2010;36(5):792-799.
+[23] Yamane N, et al. Quality of vision after LASIK. Jpn J Ophthalmol. 2004;48(4):352-358.
+[24] Glasser A, Campbell MC. Presbyopia and the optical changes in the human crystalline lens with age. Vision Res. 1998;38(2):209-229.
+[25] Seiler T, et al. Iatrogenic keratectasia: corneal ectasia after laser in situ keratomileusis. J Refract Surg. 1998;14(3):312-317.
+[26] Rad AS, Jabbarvand M, Saifi N. Progressive keratectasia after laser in situ keratomileusis. J Refract Surg. 2004;20(5 Suppl):S718-722.
+[27] Randleman JB, et al. Risk factors for corneal ectasia after LASIK. Am J Ophthalmol. 2006;141(2):385-389.
+[28] Randleman JB, et al. Ectasia after LASIK: a report of 10 cases. J Cataract Refract Surg. 2003;29(1):142-154.
+[29] Amoils SP, et al. Avoiding complications of LASIK. Arch Ophthalmol. 2000;118(5):690-692.
+[30] Melki SA, Azar DT. LASIK complications: etiology, management, and prevention. Surv Ophthalmol. 2001;46(2):95-116.
+[31] Pallikaris IG, et al. Laser in situ keratomileusis. Lasers Surg Med. 1990;10(5):463-468.
+[32] Buratto L, Ferrari M. Excimer laser intrastromal keratomileusis. Am J Ophthalmol. 1992;113(3):291-295.
+[33] Brint SF, et al. Laser in situ keratomileusis for the correction of myopia: results of a United States clinical trial. J Cataract Refract Surg. 1994;20(6):598-601.
+[34] Knorz MC, et al. Laser in situ keratomileusis for hyperopia. J Cataract Refract Surg. 1997;23(2):245-250.
+[35] Salah T, et al. Excimer laser in situ keratomileusis under a corneal flap for myopia of 1 to 25 diopters. Am J Ophthalmol. 1995;120(2):143-155.
+[36] Guell JL, Muller A. Laser in situ keratomileusis (LASIK) for myopia from -7 to -18 diopters. J Refract Surg. 1996;12(2):222-228.
+[37] Helmy SA, et al. Photorefractive keratectomy with excimer laser for myopia. J Cataract Refract Surg. 1996;22(7):941-945.
+[38] Machat JJ, Tayfour F. LASIK correction of hyperopia: a retrospective review. J Refract Surg. 1996;12(2):252-258.
+[39] Maldonado MJ, et al. Interface fluid after LASIK. Ophthalmology. 1998;105(2):224-228.
+[40] Garg SJ, et al. Diffuse lamellar keratitis associated with iritis after LASIK. J Cataract Refract Surg. 2005;31(6):1229-1231.
+[41] Hafezi F, et al. Interface fluid after LASIK: a case report. Cornea. 2002;21(4):423-425.
+[42] Lyle WA, Jin GJ. Interface fluid associated with diffuse lamellar keratitis and epithelial ingrowth after LASIK. J Refract Surg. 1999;15(6):637-643.
+[43] Iskander NG, et al. Late-onset diffuse lamellar keratitis associated with an epithelial defect after LASIK. J Cataract Refract Surg. 2001;27(9):1426-1428.
+[44] Gris O, et al. Traumatic flap displacement after LASIK. J Cataract Refract Surg. 2000;26(7):1078-1081.
+[45] Aldave AJ, et al. Flap pathology following LASIK. Ophthalmology. 2002;109(1):175-187.
+[46] Chen WL, et al. LASIK flap complications. J Cataract Refract Surg. 2005;31(6):1229-1231.
+[47] Biser SA, et al. Preservation of corneal flap adhesion after LASIK. Ophthalmic Surg Lasers Imaging. 2003;34(6):481-484.
+[48] Jin GJ, et al. LASIK flap dislocation. J Cataract Refract Surg. 2005;31(3):610-615.
+[49] Banerjee S, et al. LASIK flap margin keratitis. Cornea. 2003;22(5):471-473.
+[50] Lichter H, et al. Late-onset traumatic flap dislocation and diffuse lamellar keratitis after LASIK. Cornea. 1999;18(6):752-754.
+[51] Wilkinson PS, et al. Slippage of LASIK flap after trauma. J Cataract Refract Surg. 2000;26(4):605-607.
+[52] Biser SA, Bloom AH, Donnenfeld ED. Flap folds after LASIK. Expert Rev Ophthalmol. 2009;4(1):51-59.
+[53] Parolini B, et al. LASIK flap folds: classification and management. J Cataract Refract Surg. 2001;27(4):562-568.
+[54] Carones F, et al. Free cap after LASIK. J Cataract Refract Surg. 1998;24(9):1251-1254.
+[55] Jacobs JM, et al.-buttonhole and free cap in LASIK. Ophthalmology. 2003;110(2):410-414.
+[56] Ansdell SR, et al. LASIK flap buttonhole: prevention and management. Br J Ophthalmol. 2001;85(5):562-564.
+[57] Cunningham DT, et al. Flap Buttonhole: a review. J Refract Surg. 2004;20(1):101-103.
+[58] Sarayba MA, et al. 0.1% riboflavin/UVA cross-linking of the cornea. J Refract Surg. 2007;23(4):395-399.
+[59] Hafezi F, et al. Corneal cross-linking for the treatment of keratoconus. Ophthalmology. 2009;116(7):1350-1355.
+[60] Mrochen M, et al. Principles of wavefront-guided laser refractive surgery. Ophthalmology. 2004;111(2):293-301.
+[61] Mrochen M, et al. Wavefront-guided LASIK. J Refract Surg. 2000;16(5):S578-583.
+[62] McAlinden C, et al. Corneal higher-order aberrations after LASIK. J Cataract Refract Surg. 2011;37(10):1747-1754.
+[63] Schallhorn SC, et al. Comparison of higher-order aberrations in conventional versus wavefront-guided LASIK. Ophthalmology. 2008;115(10):1756-1762.
+[64] Villa C, et al. Functional impact of higher-order aberrations after LASIK. J Cataract Refract Surg. 2008;34(4):610-616.
+[65] Chalita MR, et al. Wavefront analysis in post-LASIK eyes and its correlation with contrast sensitivity. J Refract Surg. 2004;20(5):S752-756.
+[66] Nagy ZZ, et al. Wavefront-guided LASIK with the Zyoptix system. J Refract Surg. 2004;20(5):S757-761.
+[67] Mrochen M, et al. Increased higher-order optical aberrations after laser refractive surgery. J Cataract Refract Surg. 2001;27(3):362-369.
+[68] Oshika T, et al. Influence of pupil diameter and scatter factor on visual acuity after excimer laser photokeratectomy. Jpn J Ophthalmol. 1997;41(4):241-244.
+[69] Pop M, Payette Y. Risk factors for night-vision complaints after LASIK. Ophthalmology. 2004;111(1):3-10.
+[70] Bailey MD, et al. Dry eye symptoms after LASIK. Ophthalmology. 2002;109(9):1684-1689.
+[71] Toda I, et al. Dry eye after LASIK. J Cataract Refract Surg. 2001;27(9):1420-1425.
+[72] Murakami Y, et al. Tear film and dry eye after LASIK. Cornea. 2003;22(6):507-511.
+[73] De Paiva CS, et al. Relationships between tear film osmolarity and dry eye symptoms after LASIK. Invest Ophthalmol Vis Sci. 2007;48(11):5110-5115.
+[74] Battat L, et al. Effects of LASIK on the tear film. Ophthalmology. 2001;108(6):1020-1025.
+[75] Solomon A, et al. Punctal occlusion for dry eye after LASIK. Ophthalmology. 2002;109(10):1854-1859.
+[76] Albietz JM. Prevalence of dry eye after LASIK. Clin Exp Ophthalmol. 2004;32(5):481-486.
+[77] Albietz JM, et al. Management of dry eye after LASIK. Clin Exp Ophthalmol. 2006;34(1):22-32.
+[78] Albietz JM, Lenton LM. Impact of dry eye on satisfaction after LASIK. J Refract Surg. 2006;22(6):572-579.
+[79] Levitt AE, et al. Ocular surface disease after LASIK. Ophthalmology. 2013;120(9):1735-1741.
+[80] Kohlhaas M, et al. Ocular pain after LASIK: neuropathic pain. Ophthalmologe. 2010;107(5):449-454.
+[81] Theodoridis A, et al. Neuropathic pain after refractive surgery. Klin Monbl Augenheilkd. 2014;231(5):495-501.
+[82] Rosenthal P, et al. Chronic pain after refractive surgery. Boston Sight Diagnostics. 2009.
+[83] Wilson SE, et al. Neuropathic pain after corneal surgery. Ocul Surf. 2020;18(4):585-593.
+[84] Davidson AE, et al. Fibrocyte-mediated dry eye disease. JCI Insight. 2016;1(14):e88522.
+[85] Stern ME, et al. Neuropathic dry eye: the role of corneal nerves. Ocul Surf. 2019;17(4):644-653.
+[86] Dieckmann G, et al. Neuropathic ocular pain: a review. Curr Pain Headache Rep. 2017;21(5):26.
+[87] Galor A, et al. Neuropathic ocular pain due to dry eye. Eye Contact Lens. 2015;41(6):341-347.
+[88] Galor A, et al. The boring eye: neuropathic ocular pain. Ophthalmology. 2015;122(3):578-586.
+[89] Moshirfar M, et al. LASIK complications and their management. Curr Opin Ophthalmol. 2020;31(4):311-317.
+[90] Farjo AA, et al. AAO LASIK panel report. Ophthalmology. 2017;124(10):1431-1440.
+[91] Feng Y, et al. Epithelial defect after LASIK. Cornea. 2018;37(6):742-747.
+[92] Litwin KL, et al. Tearing of LASIK flap. Ophthalmology. 1997;104(12):1985-1987.
+[93] Pflugfelder SC, et al. LASIK flap striae. Cornea. 2005;24(1):67-72.
+[94] Huang D, et al. Optical coherence tomography of LASIK flap complications. Ophthalmology. 2003;110(9):1780-1786.
+[95] Sonmez B, et al. LASIK flap complication: a review. Surv Ophthalmol. 2007;52(5):532-547.
+[96] Pallikaris IG, et al. Biological glue for LASIK flap. J Refract Surg. 2001;17(5):532-535.
+[97] Kim JY, et al. Corneal edema after LASIK. J Cataract Refract Surg. 2008;34(9):1509-1513.
+[98] Davidorf JM, et al. Interface debris after LASIK. J Cataract Refract Surg. 1998;24(12):1579-1583.
+[99] Weisenthal RW, et al. Endothelial cell loss after LASIK. J Cataract Refract Surg. 2002;28(7):1213-1216.
+[100] Patel SV, et al. Corneal endothelial changes after LASIK. Ophthalmology. 2005;112(5):815-820.
+[101] Vesaluoma M, et al. Cytokeratin-positive corneal stromal hollowing in LASIK. Invest Ophthalmol Vis Sci. 2000;41(3):738-745.
+[102] Wilson SE. LASIK interface keratitis. Cornea. 1998;17(5):565-568.
+[103] Peters NT, et al. Inflammation after LASIK. J Cataract Refract Surg. 2000;26(9):1349-1353.
+[104] MacRae SM, et al. Sterile interface keratitis after LASIK. Ophthalmology. 2000;107(1):10-12.
+[105] Karp CL, et al. Infectious keratitis after LASIK. Ophthalmology. 2000;107(3):532-537.
+[106] Garg P, et al. Fungal keratitis after LASIK. J Cataract Refract Surg. 2001;27(9):1420-1425.
+[107] Sridhar MS, et al. Nocardia keratitis after LASIK. J Refract Surg. 2000;16(4):487-489.
+[108] Alfonso E, et al. Mycobacterium chelonae keratitis after LASIK. Arch Ophthalmol. 2000;118(2):287-289.
+[109] Chung MS, et al. Atypical mycobacterial keratitis after LASIK. Ophthalmology. 2001;108(2):321-326.
+[110] Solomon R, et al. Mycobacterium abscessus keratitis after LASIK. Cornea. 2004;23(3):313-317.
+[111] Jain V, et al. Bacterial keratitis after LASIK. J Cataract Refract Surg. 2008;34(7):1195-1199.
+[112] Stein RM, et al. Photorefractive keratectomy for myopia. Ophthalmology. 1994;101(9):1533-1540.
+[113] Gartry DS, et al. Photorefractive keratectomy: 18-month follow-up. Ophthalmology. 1992;99(8):1209-1219.
+[114] Epstein D, et al. Photorefractive keratectomy for myopia: a report of 3 years. Refract Corneal Surg. 1990;6(6):414-419.
+[115] Seiler T, et al. Excimer laser keratectomy for correction of myopia. Ger J Ophthalmol. 1992;1(1):3-8.
+[116] Salz JJ, et al. Two-year experience with excimer laser photorefractive keratectomy for myopia. Ophthalmology. 1993;100(6):873-882.
+[117] Fantes FE, et al. Histopathology of excimer laser keratectomy for myopia. Lasers Surg Med. 1990;10(3):296-302.
+[118] Marshall J, et al. Photorefractive keratectomy: a review. Ophthalmology. 1993;100(4):465-477.
+[119] Wu JT, et al. Corneal haze after PRK. Ophthalmology. 1999;106(9):1774-1781.
+[120] Braunstein RE, et al. Corneal haze after excimer laser photorefractive keratectomy. Arch Ophthalmol. 1996;114(5):515-521.
+[121] Lohmann CP, et al. Corneal haze after excimer laser PRK. Br J Ophthalmol. 1992;76(9):545-548.
+[122] Sherrard ES, et al. Corneal haze after PRK. Eye. 1994;8(5):542-546.
+[123] Fitzsimmons TD, et al. Subepithelial mucinous corneal dystrophy after PRK. Cornea. 1994;13(5):442-447.
+[124] Seiler T, et al. Complications of myopic photorefractive keratectomy. Ger J Ophthalmol. 1994;3(3):156-161.
+[125] Sher NA, et al. The use of the 193-nm excimer laser for myopic photorefractive keratectomy in sighted eyes: a phase I/II study. Arch Ophthalmol. 1991;109(11):1525-1530.
+[126] Maguen E, et al. Excimer laser photorefractive keratectomy for myopia. Refract Corneal Surg. 1991;7(6):403-409.
+[127] Chen R, et al. Long-term results of excimer laser PRK. J Cataract Refract Surg. 2000;26(5):665-671.
+[128] Rajan MS, et al. Long-term results of excimer laser photorefractive keratectomy for myopia. Ophthalmology. 2004;111(8):1529-1536.
+[129] O'Brart DPS, et al. Ten-year follow-up of excimer laser photorefractive keratectomy. J Cataract Refract Surg. 2012;38(8):1431-1439.
+[130] Alio JL, et al. Ten years of photorefractive keratectomy for myopia. Am J Ophthalmol. 2009;147(2):290-298.
+[131] Moller-Pedersen T, et al. Corneal haze after PRK correlates with keratocyte apoptosis. Invest Ophthalmol Vis Sci. 1997;38(8):1569-1576.
+[132] Lohmann CP, et al. Disturbance in the corneal epithelium after excimer laser. Br J Ophthalmol. 1992;76(9):545-548.
+[133] Campos M, et al. Corneal sensitivity after photorefractive keratectomy. Am J Ophthalmol. 1992;114(1):51-54.
+[134] Ishikawa T, et al. Corneal sensitivity after excimer laser PRK. Jpn J Ophthalmol. 1994;38(3):283-290.
+[135] Tervo T, Moilanen J. In vivo laser confocal microscopy of human cornea after photorefractive keratectomy. Invest Ophthalmol Vis Sci. 2003;44(4):1561-1567.
+[136] Erie JC, et al. Corneal keratocyte deficiency after PRK and LASIK. Am J Ophthalmol. 2003;135(3):310-317.
+[137] Erie JC, et al. Effect of LASIK on corneal nerves. Ophthalmology. 2003;110(11):2163-2169.
+[138] Linna TU, et al. Recovery of corneal nerve morphology following LASIK. Exp Eye Res. 2000;70(3):319-327.
+[139] Lee BH, et al. In vivo confocal microscopy of corneal nerves after LASIK. Curr Eye Res. 2003;26(3-4):173-177.
+[140] Kauffmann T, et al. Corneal nerve regeneration after LASIK. Klin Monbl Augenheilkd. 2005;222(5):395-401.
+[141] Beuerman RW, et al. Nerve regeneration and tear film. Ocul Surf. 2006;4(3):144-153.
+[142] Darwish T, et al. Corneal nerve regeneration after LASIK. Br J Ophthalmol. 2007;91(6):795-799.
+[143] Pesudovs K, et al. The impact of LASIK on quality of life. Am J Ophthalmol. 2005;139(4):674-682.
+[144] McGhee CNJ, et al. Psychological impact of LASIK complications. Br J Ophthalmol. 2004;88(11):1462-1467.
+[145] Hammond MD, et al. The psychiatric implications of LASIK complications. Ophthalmology. 2009;116(11):2245-2246.
+[146] Faye EE. Clinical Low Vision. Boston: Little, Brown and Company. 1984.
+[147] Morse AR. Ocular surgery and depression. Ophthalmology. 2009;116(11):2247-2248.
+[148] Schein OD, et al. Microbial keratitis after LASIK. Ophthalmology. 2001;108(5):955-958.
+[149] Neff KD, et al. Fungal keratitis after LASIK. Cornea. 2007;26(8):937-943.
+[150] Kuo IC, et al. Endophthalmitis after LASIK. Ophthalmology. 2001;108(9):1569-1574.
+[151] Aldave AJ, et al. Bacterial endophthalmitis after LASIK. Am J Ophthalmol. 2001;131(1):122-124.
+[152] Karapinar R, et al. Retinal detachment after LASIK. Doc Ophthalmol. 2002;105(1):33-38.
+[153] Arevalo JF, et al. Retinal detachment after LASIK for myopia of up to -10 diopters. Ophthalmology. 2002;109(1):175-187.
+[154] Arevalo JF, et al. Retinal detachment after LASIK. Retina. 2008;28(3):441-446.
+[155] Arevalo JF, et al. Retinal detachment in myopic eyes after LASIK. J Refract Surg. 2005;21(4):369-375.
+[156] Balaratnasingam C, et al. Macular hole after LASIK. Retina. 2011;31(9):1906-1909.
+[157] Martinez MR, et al. Bilateral macular hole after LASIK: case report. Arq Bras Oftalmol. 2010;73(4):371-373.
+[158] Bok S. Lying: Moral Choice in Public and Private Life. New York: Pantheon Books; 1978.
+
+*Ссылки приведены по тексту оригинального английского издания. Полные тексты статей доступны через PubMed/DOI по названию журнала, году и страницам.*

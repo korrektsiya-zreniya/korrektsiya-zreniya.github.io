@@ -136,3 +136,19 @@ keywords:
 [^6]: Vought R., et al. *EQIP Quality Assessment of Refractive Surgery Resources on YouTube.* **Seminars in Ophthalmology**, 2023;38(8):768–772. [PMID: 37133414](https://pubmed.ncbi.nlm.nih.gov/37133414/).
 [^7]: Das D., et al. *Comparative Evaluation of Gemini 3.0- and ChatGPT 5.0-Generated Regional Language Informed Consent Forms in Ophthalmology.* **Cureus**, 2026;18(3):e105551. [PMID: 42011474](https://pubmed.ncbi.nlm.nih.gov/42011474/).
 [^8]: Raggini F., et al. *Informed Consent in Orthopaedic Surgery: When a Signature Does Not Mean Understanding: A Prospective Study of 750 Patients Comparing Electronically Written and Paper-Based Consent Forms.* **Journal of Evaluation in Clinical Practice**, 2026;32(5):e70525. [PMID: 42472379](https://pubmed.ncbi.nlm.nih.gov/42472379/).
+
+## Как это выглядит на практике: свидетельство офтальмохирурга
+
+Доктор Синтия Маккей (Нью-Йорк, 40 лет практики, эксперт по врачебной халатности при LASIK) описала в книге «The Unsightly Truth of Laser Vision Correction» типичную картину «информированного согласия» в клиниках:
+
+- возможные осложнения **либо не упоминались** в форме, либо излагались терминами, которые пациент не может понять;
+- **процентная вероятность** каждого осложнения и вероятность необратимости ущерба не указывались;
+- форму на **десятки страниц** вручали пациенту **перед самой операцией**, и не хирургом, а техником;
+- у части пациентов зрачки уже были расширены (мидриаз) — **физически невозможно было прочитать** документ;
+- с хирургом пациент впервые встречался **за несколько минут до операции**, без возможности задать содержательные вопросы.
+
+> «Мы верили, что врачи не стали бы делать эту операцию, если бы она не была на 100% безопасной» — так описывают жертвы LASIK своё доверие перед операцией.
+
+Источник: [перевод книги на русском](/kniga-pravda-o-lazernoj-korrekcii/predislovie-chto-skryvayut-osnovateli-lasik/).
+
+Полный разбор требований к согласию — ниже.

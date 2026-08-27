@@ -96,3 +96,17 @@ aliases:
 [^2]: Ryan D.S., Sia R.K., Beydoun H., et al. *Quality of Vision and Patient Satisfaction After Refractive Surgery: A Comparative Analysis of LASIK, SMILE, and PRK.* **Journal of Special Operations Medicine**, 2025;24(4):86–92. [PMID: 39641610](https://pubmed.ncbi.nlm.nih.gov/39641610/).
 [^3]: Evangelista C.B., Harris J.P., Trinh T.M., et al. *Comparing visual outcomes of keratorefractive lenticule extraction, PRK, and LASIK procedures in the military population.* **Journal of Cataract & Refractive Surgery**, 2025;51(2):98–105. [PMID: 39380189](https://pubmed.ncbi.nlm.nih.gov/39380189/).
 [^4]: Tanzer D.J., Brown M.C., Schallhorn S.C., et al. *Photorefractive Keratectomy in Experienced U.S. Naval Aviators: A Prospective Evaluation.* **Journal of Refractive Surgery**, 2024;40(6):e371–e380. [PMID: 38848054](https://pubmed.ncbi.nlm.nih.gov/38848054/).
+
+## Как LASIK попал в армию США — по данным книги Уэкслера
+
+Книга «The Unsightly Truth of Laser Vision Correction» документирует, как лазерная коррекция стала массовой в вооружённых силах США:
+
+- **26 клиник ФРК/LASIK** управляются Министерством обороны США; около **663 000** военнослужащих получили рефракционные процедуры с 2000 финансового года.
+- Первую военную программу рефракционной хирургии запустил Морской медицинский центр в Сан-Диего (1993) — в первую очередь для морских котиков, терявших очки и линзы при прыжках с парашютом.
+- До 2000 года люди после лазерной коррекции не допускались к службе. Потом допуск открыли: Форт-Брэгг (армия, 2000), ВВС (конец 2001), и в 2006 году ВМС впервые разрешили LASIK четырём лётчикам.
+- Около 80% военных пациентов выбирали **ФРК**, а не LASIK — дольше заживает, но лоскута нет, а значит нет риска его смещения при прыжке или ударе.
+- Автор книги Моррис Вакслер (экс-руководитель LASIK-программы FDA) указывает на конфликт интересов: FDA продвигала исследования на новых призывниках вместо анализа осложнений у тех, кого уже прооперировали, и «частые сотрудники FDA» убеждали военных расширять клиники.
+
+Источник: [«Неприглядная правда о лазерной коррекции зрения» на русском](/kniga-pravda-o-lazernoj-korrekcii/).
+
+**Вывод для призывника:** сама по себе операция не освобождает от службы и не гарантирует годность — решение военкомата зависит от категории по Расписанию болезней. А предпочтение военных медиков ФРК вместо LASIK — косвенное признание: лоскут на роговице остаётся пожизненной уязвимостью.

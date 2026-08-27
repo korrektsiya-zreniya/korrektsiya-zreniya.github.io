@@ -110,3 +110,15 @@ keywords:
 [^1]: Wang W., Lin M., Li Y., et al. *Incidence of posterior vitreous detachment after three different types of laser refractive surgery.* **BMC Ophthalmology**, 2026. [PMID: 42477586](https://pubmed.ncbi.nlm.nih.gov/42477586/).
 [^2]: Osman M.H., Khalil N.M., El-Agha M.S., et al. *Incidence of Posterior Vitreous Detachment After Femtosecond LASIK Compared With Microkeratome LASIK.* **Cornea**, 2017;36(9):1036–1039. [PMID: 28708815](https://pubmed.ncbi.nlm.nih.gov/28708815/).
 [^3]: Wang T.T., Wang Y., Zhao S.Z., et al. *Comparison of posterior vitreous detachment after femtosecond laser and microkeratome-assisted laser in situ keratomileusis.* **Chinese Journal of Ophthalmology**, 2013;49(4):309–314. [PMID: 23900089](https://pubmed.ncbi.nlm.nih.gov/23900089/).
+
+## Кейс из книги Уэкслера: от мушек до отслойки стекловидного тела
+
+Паула Кофер (совместитель книги, пострадавшая 2000 года) описала прогрессию на своих глазах:
+
+1. Симптоматические плавающие помутнения (мушки) сразу после LASIK;
+2. Со временем — **двусторонняя отслойка стекловидного тела**;
+3. Затем — **двусторонняя эпиретинальная мембрана** (рубцовая ткань на сетчатке, сморщивающая её и искажающая зрение).
+
+Мушки после LASIK — не всегда «безобидный побочный эффект»: в отдельных случаях это первый симптом тракции стекловидного тела, которая может закончиться отслойкой сетчатки. Красный флаг: внезапный ливень новых мушек + вспышки — повод для срочного осмотра глазного дна.
+
+Источник: [«Неприглядная правда о лазерной коррекции зрения»](/kniga-pravda-o-lazernoj-korrekcii/).

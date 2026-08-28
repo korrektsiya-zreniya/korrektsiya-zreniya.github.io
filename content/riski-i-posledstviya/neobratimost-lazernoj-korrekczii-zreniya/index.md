@@ -68,3 +68,5 @@ aliases:
 - [Вредна ли лазерная коррекция: полный разбор рисков](/vredna-li-lazernaya-korrekciya-razbor-riskov/)
 - [Полный список осложнений лазерной коррекции](/riski-lazernoj-korrekcii-zreniya-polnyj-spisok-oslozhnenij/)
 - [Эктазия роговицы после LASIK](/ektaziya-rogovicy-posle-lasik/)
+
+> 👓 **Главные свидетели необратимости — сами хирурги:** [почему офтальмологи не делают ЛКЗ себе](/pochemu-oftalmologi-ne-delayut-lkz/).

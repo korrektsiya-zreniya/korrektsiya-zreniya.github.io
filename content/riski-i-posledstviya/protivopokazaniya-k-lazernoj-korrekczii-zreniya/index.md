@@ -129,3 +129,5 @@ keywords:
 [^3]: Shao H., Lei W., Zhang L., et al. *Impact of myopic laser surgery and pregnancy-related hormonal fluctuations on corneal biomechanics.* **American Journal of Translational Research**, 2025;17(10):8001–8010. [PMID: 41268241](https://pubmed.ncbi.nlm.nih.gov/41268241/).
 [^4]: De Bernardo M., Pagliarulo S., Rosa N., et al. *Unexpected ocular morphological changes after corneal refractive surgery: A review.* **Frontiers in Medicine**, 2022;9:1014277. [PMID: 36523778](https://pubmed.ncbi.nlm.nih.gov/36523778/).
 [^5]: El-Naggar M.T., Elkitkat R.S., Ziada H.E., et al. *Assessment of Preoperative Risk Factors for Post-LASIK Ectasia Development.* **Clinical Ophthalmology**, 2023;17:3705–3715. [PMID: 38073674](https://pubmed.ncbi.nlm.nih.gov/38073674/).
+
+> 👓 **Почему хирурги сами в очках?** [Полный разбор: опросы хирургов, аргументы клиник и экономика](/pochemu-oftalmologi-ne-delayut-lkz/).

@@ -98,6 +98,15 @@ keywords:
 - [Повторная коррекция](/povtornaya-lazernaya-korrekcziya-dokorrekcziya/)
 </div>
 
+## Кейс из книги Уэкслера
+
+Пациентка, перенёсшая **две радиальные кератотомии + LASIK**, описала прогрессию врастания эпителия под лоскут: сначала «зрение было как через испорченное стекло», затем хирург обнаружил эпителиальные тяжи, растущие от края лоскута к центру. Потребовалось повторное вмешательство с поднятием лоскута и соскабливанием эпителия — каждая такая процедура повышает риск нового врастания.
+
+![Врастание эпителия после двух операций РК и LASIK](/images/book/image8.webp)
+*Врастание эпителиальных клеток после LASIK (две операции РК + LASIK). Фото из книги «The Unsightly Truth of Laser Vision Correction».*
+
+Источник: [книга «Неприглядная правда о лазерной коррекции зрения»](/kniga-pravda-o-lazernoj-korrekcii/glava-7-skrytye-narusheniya-posle-lasik/).
+
 ## Источники
 
 [^1]: Kuo Y., Ono T., Taketani Y., et al. *Rapid Epithelial Ingrowth Following Laser In Situ Keratomileusis due to Screwdriver Trauma.* **Case Reports in Ophthalmological Medicine**, 2026;2026:5271498. [PMID: 42169869](https://pubmed.ncbi.nlm.nih.gov/42169869/).

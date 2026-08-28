@@ -236,6 +236,10 @@ AS-OCT (анterior segment OCT): детальный срез стромы, из�
 - [Диффузный ламеллярный кератит (DLK)](/diffuznyj-lamellyarnyj-keratit-dlk/) — воспаление в кармане лоскута
 - [Толщина роговицы после ЛКЗ](/tolshina-rogovicy-posle-lkz/) — ресидуальное стромальное ложе
 
+## Из книги Уэкслера
+
+> Документированные случаи тяжёлой потери зрения — в [переводе книги «Неприглядная правда»](/kniga-pravda-o-lazernoj-korrekcii/glava-7-skrytye-narusheniya-posle-lasik/).
+
 ## Источники
 
 [^1]: Llovet F, Garcia-Gonzalez M, Guerrero JM, et al. *Infectious keratitis in 204 586 LASIK procedures.* **Ophthalmology**, 2010;117(2):232-238.e1-4. [PMID: 20006909](https://pubmed.ncbi.nlm.nih.gov/20006909/).

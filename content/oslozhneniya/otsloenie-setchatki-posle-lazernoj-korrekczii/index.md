@@ -127,6 +127,10 @@ tags:
 - [Глаукома и зрительный нерв](/glaukoma-i-povrezhdenie-zritelnogo-nerva/) — второй «тихий» риск
 </div>
 
+## Из книги Уэкслера
+
+> Кейс Паулы Кофер: мушки → отслойка стекловидного тела → эпиретинальная мембрана — в [книге на русском](/kniga-pravda-o-lazernoj-korrekcii/glava-7-skrytye-narusheniya-posle-lasik/).
+
 ## Источники
 
 [^1]: Bechrakis N.E., et al. *Rhegmatogenous retinal detachment: Epidemiology and risk factors.* **Ophthalmologe**, 2018;115(2):163–178. [PMID: 29352407](https://pubmed.ncbi.nlm.nih.gov/29352407/).

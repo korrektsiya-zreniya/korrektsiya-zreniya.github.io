@@ -530,6 +530,10 @@ Intense Pulsed Light — метод, изначально разработанн
 
 ---
 
+## Из книги Уэкслера
+
+> Истории пострадавших и 35 задокументированных суицидов — в [книге Уэкслера и Кофер](/kniga-pravda-o-lazernoj-korrekcii/glava-7-skrytye-narusheniya-posle-lasik/).
+
 ## Источники
 
 [^1]: Lam B.L., Schuman G.L., et al. *Reported visual impairment and risk of suicide: the 1986-1996 national health interview surveys.* **Archives of Ophthalmology**, 2008;126(7):975–980. [PMID: 18625946](https://pubmed.ncbi.nlm.nih.gov/18625946/).

@@ -106,6 +106,10 @@ LASIK в 25 лет обещает зрение «на всю жизнь». Ре�
 - [За и против](/lazernaya-korrekcziya-zreniya-za-i-protiv/)
 </div>
 
+## Из книги Уэкслера
+
+> Ранняя катаракта после LASIK (кейс Паулы Кофер — через 2 года после операции) — в [книге Уэкслера](/kniga-pravda-o-lazernoj-korrekcii/glava-7-skrytye-narusheniya-posle-lasik/).
+
 ## Источники
 
 [^1]: Stopyra W., Zhu X., Grzybowski A., et al. *Review of intraocular lens power calculation formulas in eyes after corneal refractive surgery.* **Graefe's Archive for Clinical and Experimental Ophthalmology**, 2026;264(2):473–487. [PMID: 41273408](https://pubmed.ncbi.nlm.nih.gov/41273408/).

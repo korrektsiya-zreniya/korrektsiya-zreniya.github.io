@@ -97,3 +97,5 @@ aliases:
 ## Источники
 
 [^1]: Dr. Cynthia J. MacKay MD. *The Unsightly Truth of Laser Vision Correction: LASIK Surgery Makes Healthy Eyes Sick* (лекция). [Видео: YouTube](https://youtu.be/HsBEUIEi5B4) — перевод и разбор по полной транскрипции.
+
+Про психологию отрицания — «мне просто не повезло» — и склеральные линзы как единственное лечение эктазии: [подкаст Doc Malik × Маккей](/podkast-doc-malik-mkkej-lasik/).

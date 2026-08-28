@@ -139,3 +139,11 @@ FDA впоследствии обязала клиники выдавать [б�
 [^4]: Betz J., Behrens H., Harkness B.M., et al. *Ocular Pain after Refractive Surgery: Interim Analysis of Frequency and Risk Factors.* **Ophthalmology**, 2023;130(7):692–701. [PMID: 36809816](https://pubmed.ncbi.nlm.nih.gov/36809816/).
 [^5]: Valencia-Sandonís C., Vázquez A., Valencia-Nieto L., et al. *Long-Term Evolution of Chronic Neuropathic Ocular Pain and Dry Eye Following Corneal Refractive Surgery.* **Journal of Clinical Medicine**, 2025;14(13). [PMID: 40648779](https://pubmed.ncbi.nlm.nih.gov/40648779/).
 [^6]: Ghovanloo M.R., Effraim P.R., Tyagi S., et al. *Nav1.8 Variant I206M as a Latent Susceptibility Factor in Postaxotomy Ocular Pain.* **Neurology Genetics**, 2026;12(2):e200367. [PMID: 41868096](https://pubmed.ncbi.nlm.nih.gov/41868096/).
+
+---
+
+## Спецпроект: неудачная коррекция — 5 частей дословных отзывов
+
+Отдельно мы собрали 38 историй пациентов с неудачной ЛКЗ — дословно, из Pikabu, форумов и соцсетей:
+
+[Отзывы о неудачной лазерной коррекции — часть 1](/neudachnaya-lazernaya-korrekciya-otzyvy-chast-1/) · [часть 2](/neudachnaya-lazernaya-korrekciya-otzyvy-chast-2/) · [часть 3](/neudachnaya-lazernaya-korrekciya-otzyvy-chast-3/) · [часть 4](/neudachnaya-lazernaya-korrekciya-otzyvy-chast-4/) · [часть 5](/neudachnaya-lazernaya-korrekciya-otzyvy-chast-5/)

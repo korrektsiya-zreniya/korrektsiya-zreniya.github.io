@@ -78,3 +78,13 @@ date: 2025-01-01
 [^1]: Lobanoff M.C., Mann P.M., Parikh M., et al. *Multi-Site Study of Patient Reported Vision Quality and Dry Eye Following LASIK.* **Clinical Ophthalmology**, 2026;20:566803. [PMID: 41891098](https://pubmed.ncbi.nlm.nih.gov/41891098/).
 [^2]: Kang S., Betz J.D., Locatelli E.V.T., et al. *Ocular Symptoms After Refractive Surgery.* **JAMA Ophthalmology**, 2026;144(8):733–743. [PMID: 42424051](https://pubmed.ncbi.nlm.nih.gov/42424051/).
 [^3]: Betz J., Behrens H., Harkness B.M., et al. *Ocular Pain after Refractive Surgery: Interim Analysis of Frequency and Risk Factors.* **Ophthalmology**, 2023;130(7):692–701. [PMID: 36809816](https://pubmed.ncbi.nlm.nih.gov/36809816/).
+
+## Подборка отзывов о неудачной коррекции (5 частей)
+
+Собрание дословных историй пациентов после неудачной ЛКЗ — без сокращений и цензуры:
+
+- [Часть 1: ослепление, двоение, мысли о суициде](/neudachnaya-lazernaya-korrekciya-otzyvy-chast-1/)
+- [Часть 2: SMILE и CLEAR, суды, кератоконус](/neudachnaya-lazernaya-korrekciya-otzyvy-chast-2/)
+- [Часть 3: кривой лоскут, побочки, иск на миллион](/neudachnaya-lazernaya-korrekciya-otzyvy-chast-3/)
+- [Часть 4: беда на операционном столе, перепутанные глаза](/neudachnaya-lazernaya-korrekciya-otzyvy-chast-4/)
+- [Часть 5: «не могу прийти в себя», Пожарицкий, светофоры](/neudachnaya-lazernaya-korrekciya-otzyvy-chast-5/)

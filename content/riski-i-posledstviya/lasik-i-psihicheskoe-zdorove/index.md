@@ -63,6 +63,8 @@ aliases:
 
 ## Подробнее по темам
 
+- [Расследование доктора Оза: суициды после LASIK](/suizidy-posle-lasik-rassledovanie-oz/)
+
 - [Депрессия и суициды после лазерной коррекции](/depressiya-posle-lazernoj-korrekczii-zreniya/) — полная статья (3 300 слов)
 - [ПТСР после ЛКЗ](/ptsr-posle-lazernoj-korrekcii-zreniya/)
 - [Почему пациенты боятся говорить об осложнениях](/pochemu-pacienty-boyatsya-govorit-ob-oslozhneniyah/)

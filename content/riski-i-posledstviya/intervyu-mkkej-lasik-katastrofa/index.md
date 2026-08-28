@@ -116,3 +116,5 @@ aliases:
 
 [^1]: Интервью д-ра Cynthia Mackay (Juan's channel, YouTube, 2026). [Видео](https://youtu.be/Zptp5CyWEiM) — перевод и разбор по полной транскрипции.
 [^2]: Eydelman M., Hilmantel G., Tarver M.E., et al. *Symptoms and Satisfaction of Patients in the PROWL Studies.* **JAMA Ophthalmology**, 2017;135(1):13–22. [PMID: 27893066](https://pubmed.ncbi.nlm.nih.gov/27893066/)
+
+Также читайте медицинскую лекцию Маккей: [механика LASIK, данные FDA за год (60/50/40%) и лоскут с 2% адгезии](/lekcziya-mkkej-rogovica-lasik/).

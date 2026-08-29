@@ -68,6 +68,7 @@ aliases:
 <div style="background: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin: 20px 0;">
 <strong>⚠️ Планируете операцию SMILE PRO в Москве?</strong><br>
 Особое внимание обратите на агрессивный купонный маркетинг и клиники сомнительной структуры (например, сайты-агрегаторы и купонные площадки). Читайте наше отдельное расследование: <strong><a href="/riski-i-posledstviya/smile-pro-kliniki-moskve-gde-delayut/">где делают SMILE PRO в Москве и как проверять клинику</a></strong>.
+- [Клиника SmilePro (smilepro.moscow) на Зоологической 22: отзывы и ЕГРЮЛ](/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
 </div>
 
 ---

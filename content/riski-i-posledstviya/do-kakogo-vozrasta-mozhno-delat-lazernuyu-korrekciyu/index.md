@@ -16,6 +16,7 @@ aliases:
   - /voprosy-i-otvety/do-kakogo-vozrasta-mozhno-delat-lazernuyu-korrekciyu/
   - /do-kakogo-vozrasta-delayut-lazernuyu-korrekciyu/
   - /faq/do-kakogo-vozrasta-delayut-lkz/
+  - /do-kakogo-vozrasta-delayut-lkz/
 slug: do-kakogo-vozrasta-mozhno-delat-lazernuyu-korrekciyu
 type: post
 ---

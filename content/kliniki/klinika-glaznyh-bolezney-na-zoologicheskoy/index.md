@@ -20,6 +20,9 @@ keywords:
   - smilepro moscow отзывы пациентов
   - программист сбербанка лазерная коррекция зоологическая
   - ооо клиника глазные болезни инн 9703024259
+  - смайл про зоологическая 22
+  - smayl pro moskva
+  - смайл про моуква отзывы
 tags:
   - smile
   - smile-pro
@@ -41,6 +44,10 @@ aliases:
   - /klinika-glaznye-bolezni/
   - /kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/
   - /klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/
+  - /smile-pro-moskva/
+  - /smilepro-moskva/
+  - /klinika-smilepro-moscow/
+  - /smilepro-moscow-otzyvy/
 ---
 
 «Клиника глазных болезней» на **Зоологической улице, дом 22, Москва** — одно из самых раскрученных мест лазерной коррекции в столице, работающее через сайт **smilepro.moscow** под брендом **Клиника SmilePro** (ранее EyeWorld).

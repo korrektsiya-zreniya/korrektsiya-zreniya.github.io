@@ -120,6 +120,7 @@ type: post
 - [Виды ИОЛ: моно/мультифокальные/EDOF](/zamena-hrustalika/vidy-iol-monofokalnye-multifokalnye-edof/)
 - [Глаукома после коррекции](/glaukoma-posle-lazernoj-korrekczii/)
 - [Регресс после коррекции](/regress-posle-lazernoj-korrekczii-zreniya/)
+- [ЛКЗ детям и подросткам](/lkz-detyam-i-podrostkam-s-kakogo-vozrasta/)
 </div>
 
 ## Источники

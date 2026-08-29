@@ -157,3 +157,9 @@ aliases:
 - [Маркетинговые ловушки и НДА: почему вы не найдете правды в отзывах о ЛКЗ](/akcii-skidki-na-lazernuyu-korrekciyu/)
 - [Стоит ли делать лазерную коррекцию после 40 лет](/vozrastnye-ogranicheniya-lasik-45-plus/)
 - [Рассрочка и кредит на ЛКЗ](/rassrochka-kredit-na-lkz/)
+
+<div class="related-block">
+**По теме:**
+
+- [Сколько стоит лазерная коррекция: цены по городам](/skolko-stoit-lazernaya-korrekciya-zreniya-po-gorodam/)
+</div>

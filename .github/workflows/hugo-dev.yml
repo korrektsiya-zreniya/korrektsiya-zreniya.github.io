@@ -1,0 +1,58 @@
+# Deploy develop branch to Firebase Hosting preview channel "dev"
+name: Deploy DEV (develop) to preview channel
+
+on:
+  push:
+    branches: ["develop"]
+  workflow_dispatch:
+
+# Отдельная группа конкурентности: дев-деплой не блокирует прод-деплой
+concurrency:
+  group: "pages-dev"
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build-deploy-dev:
+    runs-on: ubuntu-latest
+    env:
+      HUGO_VERSION: 0.161.1
+    steps:
+      - name: Set HUGO_ENV
+        run: echo "HUGO_ENV=production" >> $GITHUB_ENV
+      - name: Install Hugo CLI
+        run: |
+          wget -O ${{ runner.temp }}/hugo.deb https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb \
+          && sudo dpkg -i ${{ runner.temp }}/hugo.deb
+      - name: Install Dart Sass
+        run: sudo snap install dart-sass
+      - name: Checkout (develop)
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - name: Copy lasikcomplications to static/lasik
+        run: cp -r lasikcomplications static/lasik
+      - name: Install Node.js dependencies
+        run: "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
+      - name: Build with Hugo
+        env:
+          HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
+          HUGO_ENVIRONMENT: production
+        run: |
+          hugo \
+            --gc \
+            --minify \
+            --buildFuture \
+            --baseURL "https://korrektsiya-zreniya.net/"
+      - name: Deploy to Firebase Hosting preview channel "dev"
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          projectId: korrektsiya-zreniya
+          channelId: dev
+          expires: 7d
+          firebaseToolsVersion: 13.22.0

@@ -14,6 +14,8 @@ aliases:
   - /riski-i-posledstviya/do-kakogo-vozrasta-mozhno-delat-lazernuyu-korrekciyu/
   - /до-какого-возраста-можно-делать-лазерную-коррекцию-горькая-правда/
   - /voprosy-i-otvety/do-kakogo-vozrasta-mozhno-delat-lazernuyu-korrekciyu/
+  - /do-kakogo-vozrasta-delayut-lazernuyu-korrekciyu/
+  - /faq/do-kakogo-vozrasta-delayut-lkz/
 slug: do-kakogo-vozrasta-mozhno-delat-lazernuyu-korrekciyu
 type: post
 ---
@@ -114,7 +116,7 @@ type: post
 <div class="related-block">
 **Важно по теме:**
 
-- [Возрастной предел: почему после 35 думать дважды](/do-kakogo-vozrasta-delayut-lazernuyu-korrekciyu/)
+- **Возрастной предел: почему после 35 думать дважды**
 - [Моновижн на практике](/monovizhn-kak-eto-oshchushchaetsya/)
 - [Замена хрусталика (RLE): осложнения](/zamena-hrustalika-otzyvy-posledstviya-oslozhneniya/)
 - [Виды ИОЛ: моно/мультифокальные/EDOF](/zamena-hrustalika/vidy-iol-monofokalnye-multifokalnye-edof/)

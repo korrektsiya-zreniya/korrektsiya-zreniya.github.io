@@ -356,3 +356,17 @@ article table td {
     font-size: 0.84rem;
   }
 }
+
+/* Блок видео+цитата врача */
+.video-quote {
+  margin: 2.5rem 0;
+  padding: 1.2rem 1.4rem;
+  border: 1px solid var(--main-road-border, #e0e0e0);
+  border-radius: 12px;
+  background: var(--main-road-bg-soft, #fafafa);
+}
+.video-quote .video-container { margin-bottom: 1rem; }
+.video-quote blockquote {
+  margin: 0.8rem 0 0;
+  font-size: 0.95em;
+}

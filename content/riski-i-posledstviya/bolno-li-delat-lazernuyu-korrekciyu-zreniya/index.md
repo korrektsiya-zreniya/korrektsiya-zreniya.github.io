@@ -93,3 +93,9 @@ slug: bolno-li-delat-lazernuyu-korrekciyu-zreniya
 ## Связанные расследования и материалы
 
 - [Что вы чувствуете во время ЛКЗ](/oshhushheniya-vo-vremya-lazernoj-korrekcii/)
+
+<div class="related-block">
+**По теме:**
+
+- [Страшно ли делать лазерную коррекцию зрения](/strashno-li-delat-lazernuyu-korrekciyu-zreniya/)
+</div>

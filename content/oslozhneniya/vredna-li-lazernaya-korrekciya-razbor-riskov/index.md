@@ -164,3 +164,9 @@ aliases:
 - [Эктазия роговицы после LASIK](/ektaziya-rogovicy-posle-lasik/)
 - [Сухой глаз после лазерной коррекции](/suhoj-glaz-posle-lkz/)
 - [Необратимость лазерной коррекции](/neobratimost-lazernoj-korrekczii-zreniya/)
+
+<div class="related-block">
+**По теме:**
+
+- [Стоит ли делать лазерную коррекцию зрения](/stoit-li-delat-lazernuyu-korrekcii-zreniya/)
+</div>

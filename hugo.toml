@@ -32,6 +32,10 @@ buildFuture = true
     notAlternative = true
 
 
+[services]
+  [services.googleAnalytics]
+    id = 'G-N1FNTQ7NCM'
+
 [taxonomies]
 	category = "categories"
 	tag = "tags"

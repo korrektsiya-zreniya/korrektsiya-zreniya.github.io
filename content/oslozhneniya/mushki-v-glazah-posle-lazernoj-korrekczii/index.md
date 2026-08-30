@@ -1,6 +1,7 @@
 ---
 title: "Мушки в глазах после лазерной коррекции: вакуум, ЗОСТ и что с этим делать"
 slug: mushki-v-glazah-posle-lazernoj-korrekczii
+canonical: "https://korrektsiya-zreniya.net/oslozhneniya/mushki-v-glazah-i-povrezhdenie-steklovidnogo-tela/"
 aliases:
   - /oslozhneniya/mushki-v-glazah-posle-lazernoj-korrekczii/
 type: post

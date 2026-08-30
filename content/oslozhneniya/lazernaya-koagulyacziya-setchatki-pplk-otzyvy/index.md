@@ -19,13 +19,14 @@ keywords:
   - "какие последствия после операции лазером по укреплению сетчатки"
   - "нужно ли укреплять сетчатку перед лазерной коррекцией"
 aliases:
+  - /lazernaya-koagulyacziya-setchatki-pplk-otzyvy/
   - /oslozhneniya/lazernaya-koagulyacziya-setchatki-pplk-otzyvy/
   - /faq/lazernaya-koagulyaciya-i-korrekciya-otlichiya/
   - /lazernaya-koagulyaciya-i-korrekciya-otlichiya/
   - /riski-i-posledstviya/lazernaya-koagulyaciya-setchatki-pered-korrekciej-zreniya-pplk/
   - /lazernaya-koagulyaciya-setchatki-pered-korrekciej-zreniya-pplk/
   - "/коагуляция-сетчатки-пплк-перед-лазерной-коррекцией-навязанная-услуга-и-реальные-риски/"
-slug: lazernaya-koagulyacziya-setchatki-pplk-otzyvy
+slug: pplk-pered-korrekciej-navyazannaya-usluga
 ---
 
 Вы пришли на диагностику перед лазерной коррекцией зрения (ЛКЗ). С вероятностью 90% врач заглянет в ваш широкий зрачок и трагично заявит: _"У вас дистрофия сетчатки! Если не укрепить её прямо сейчас, во время операции или родов она порвется и вы ослепнете. Срочно на кассу оплачивать ППЛК (Профилактическую Периферическую Лазерную Коагуляцию)."_

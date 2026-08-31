@@ -18,6 +18,7 @@ aliases:
   - /oslozhneniya/ektaziya-rogovicy-posle-lasik/
   - "/эктазия-роговицы-keratoconus-после-lasik-как-лазер-разрушает-биомеханику-глаза/"
 slug: ektaziya-rogovicy-posle-lasik
+canonical: "https://korrektsiya-zreniya.net/ektaziya-rogovicy-posle-lazernoj-korrekczii-zreniya/"
 ---
 
 Пациенты, изучающие глубокие осложнения лазерной коррекции зрения (ЛКЗ), часто натыкаются на пугающие медицинские термины: _"эктазия роговицы после ласик"_ или _"эктатия"_.

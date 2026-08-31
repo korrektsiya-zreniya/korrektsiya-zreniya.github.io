@@ -1,7 +1,7 @@
 ---
-title: "ZEISS VisuMax 500 / 800: характеристики лазеров, потеря вакуума и SMILE Pro"
+title: "ZEISS VisuMax 500 и 800: что это за лазер, чем отличаются и где используется"
 slug: zeiss-visumax
-description: "Обзор фемтосекундных лазеров Carl Zeiss VisuMax 500 и VisuMax 800 (SMILE Pro). Технические характеристики, потеря вакуума (suction loss), отзывы и центровка Oculign."
+description: "VisuMax 500 и 800 — на чём делают SMILE и SMILE Pro: отличия лазеров, скорость операции, потеря вакуума (suction loss), центровка Oculign и что спросить в клинике."
 date: 2026-01-28
 type: post
 keywords:

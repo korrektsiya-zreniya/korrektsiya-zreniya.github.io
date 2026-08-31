@@ -5,7 +5,7 @@ aliases:
   - /riski-i-posledstviya/bolnichnyj-posle-lazernoj-korrekcii-zreniya/
   - /dayut-li-bolnichnyy-posle-lkz/
   - /faq/dayut-li-bolnichnyy-posle-lkz/
-description: "Больничный после коррекции зрения: на сколько дней дают лист нетрудоспособности после LASIK, SMILE и ФРК по закону РФ. Официальные сроки, оплата, продление и порядок оформления через поликлинику."
+description: "Сколько дней дают больничный после лазерной коррекции зрения (LASIK, SMILE, ФРК): официальные сроки, кому откажут, оплата и как оформить через поликлинику."
 date: 2026-05-14T10:00:00+03:00
 draft: false
 tags:

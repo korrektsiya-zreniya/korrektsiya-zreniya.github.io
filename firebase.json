@@ -2,7 +2,11 @@
   "hosting": {
     "public": "public",
     "trailingSlash": true,
-    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
     "headers": [
       {
         "source": "**/*.@(jpg|jpeg|gif|png|svg|webp|ico)",
@@ -21,6 +25,58 @@
             "value": "max-age=86400"
           }
         ]
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/smile-pro-moskva-smilepro-moscow-razoblachenie/",
+        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/smile-pro-moskva-razoblachenie/",
+        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/smilepro-moscow-otzyvy/",
+        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/smilepro-moscow/",
+        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/klinika-smilepro-moscow/",
+        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/smile-pro-moskva/",
+        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/smilepro-moskva/",
+        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/smilepro-moscow-otzyvy-korrekciya/",
+        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/kliniki/smilepro-moscow-otzyvy-korrekciya/",
+        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/kliniki/smilepro-moscow/",
+        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "type": 301
       }
     ]
   }

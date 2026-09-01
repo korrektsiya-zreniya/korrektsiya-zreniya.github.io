@@ -29,53 +29,93 @@
     ],
     "redirects": [
       {
+        "source": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
         "source": "/smile-pro-moskva-smilepro-moscow-razoblachenie/",
-        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "destination": "/smilepro-moscow-otzyvy/",
         "type": 301
       },
       {
         "source": "/smile-pro-moskva-razoblachenie/",
-        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
-        "type": 301
-      },
-      {
-        "source": "/smilepro-moscow-otzyvy/",
-        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "destination": "/smilepro-moscow-otzyvy/",
         "type": 301
       },
       {
         "source": "/smilepro-moscow/",
-        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
-        "type": 301
-      },
-      {
-        "source": "/klinika-smilepro-moscow/",
-        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
-        "type": 301
-      },
-      {
-        "source": "/smile-pro-moskva/",
-        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
-        "type": 301
-      },
-      {
-        "source": "/smilepro-moskva/",
-        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
-        "type": 301
-      },
-      {
-        "source": "/smilepro-moscow-otzyvy-korrekciya/",
-        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
-        "type": 301
-      },
-      {
-        "source": "/kliniki/smilepro-moscow-otzyvy-korrekciya/",
-        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "destination": "/smilepro-moscow-otzyvy/",
         "type": 301
       },
       {
         "source": "/kliniki/smilepro-moscow/",
-        "destination": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/klinika-smilepro-moscow/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/smile-pro-moskva/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/smilepro-moskva/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/smilepro-moscow-otzyvy-korrekciya/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/kliniki/smilepro-moscow-otzyvy-korrekciya/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/smile-pro-zoologicheskaya-adres-licenziya/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/kliniki/smile-pro-zoologicheskaya-adres-licenziya/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/kliniki/klinika-glaznyh-bolezney-moskva-proverka/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/klinika-glaznyh-bolezney-moskva-proverka/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/kliniki/klinika-glaznye-bolezni/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/klinika-glaznye-bolezni/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/kliniki/smilepro-moscow-otzyvy-korrekciya/",
+        "destination": "/smilepro-moscow-otzyvy/",
         "type": 301
       }
     ]

@@ -128,5 +128,5 @@ SMILE PRO — одна и та же операция на том же лазер
 Часто более безопасный и предсказуемый выбор — Femto-LASIK с проверенным хирургом в вашем городе, а не SMILE PRO с агрессивным маркетингом.
 
 🔗 Подробнее: [SMILE PRO — все риски](/smile-pro-korrekciya-zreniya-otzyvy-cena-riski/)
-- 🔗 [SmilePro.Moscow — разоблачение московской клиники](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
+- 🔗 [SmilePro.Moscow — разоблачение московской клиники](/kliniki/smilepro-moscow-otzyvy/)
 - 🔗 [10 причин НЕ делать лазерную коррекцию](/10-prichin-ne-delat-lasik/)

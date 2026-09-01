@@ -1,7 +1,7 @@
 ---
 draft: false
 title: "Клиника SmilePro (smilepro.moscow) на Зоологической 22 (Москва): отзывы, врачи, цены и ЕГРЮЛ"
-slug: "klinika-glaznyh-bolezney-zoologicheskaya-otzyvy"
+slug: "smilepro-moscow-otzyvy"
 description: "Клиника SmilePro (smilepro.moscow) в Москве на Зоологической 22 (ООО «Клиника Глазные Болезни»). Отзывы пациентов о SMILE Pro, врачи Кокин и Пожарицкий, цены 2026, лицензия и риски."
 city: "Москва"
 keywords:
@@ -31,9 +31,9 @@ tags:
   - negativnyj-opyt
 aliases:
   - /kliniki/smilepro-moscow-otzyvy-korrekciya/
+  - /smilepro-moscow-otzyvy/
+  - /kliniki/smilepro-moscow-otzyvy/
   - /smilepro-moscow-otzyvy-korrekciya/
-  - /smile-pro-moskva-smilepro-moscow-razoblachenie/
-  - /smile-pro-moskva-razoblachenie/
   - /smilepro-moscow/
   - /kliniki/smilepro-moscow/
   - /kliniki/smile-pro-zoologicheskaya-adres-licenziya/
@@ -42,12 +42,11 @@ aliases:
   - /klinika-glaznyh-bolezney-moskva-proverka/
   - /kliniki/klinika-glaznye-bolezni/
   - /klinika-glaznye-bolezni/
-  - /kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/
-  - /klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/
+  - /kliniki/smilepro-moscow-otzyvy/
+  - /smilepro-moscow-otzyvy/
   - /smile-pro-moskva/
   - /smilepro-moskva/
   - /klinika-smilepro-moscow/
-  - /smilepro-moscow-otzyvy/
 ---
 
 Эта страница — документальный разбор одной московской клиники, собранный исключительно из открытых и проверяемых источников: государственных реестров (ЕГРЮЛ, реестр лицензий Росздравнадзора), судебных баз, публичных записей в интернете и опубликованных свидетельств пациентов с указанием первоисточников. Каждый факт в тексте можно проверить по ссылке или через госреестр за пару минут. Задача материала — помочь пациенту принять взвешенное решение: показать, как публичные данные складываются в картину, и дать инструменты для собственной проверки.
@@ -215,7 +214,7 @@ aliases:
 - 🔗 **[Программист Сбербанка: полная история](/programmist-sberbank-lazernaya-korrekciya/)**
 - 🔗 **[Врач Кокин — вся правда](/vrach-kokin-otzyvy/)**
 - 🔗 **[Пожарицкий М.Д. — отзывы и ответы клиники](/pozharitsky-md-otzyvy/)**
-- 🔗 **[SmilePro.Moscow — разбор клиники](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)**
+- 🔗 **[SmilePro.Moscow — разбор клиники](/kliniki/smilepro-moscow-otzyvy/)**
 - 🔗 **[SMILE PRO — почему не стоит переплачивать](/smile-vs-smile-pro-sravnenie/)**
 - 🔗 **[Независимый чат пациентов](https://t.me/lasik_chat)**
 
@@ -231,10 +230,10 @@ aliases:
 Важно понимать: все эти страницы описывают **одну и ту же клинику** — ООО «Клиника глазных болезней» на **Зоологической улице, 22 (Москва)**, работающую под брендом **SmilePro.Moscow**. Это одна организация с одними врачами, директором и адресом — просто разные запросы поиска приводят к ней разными путями.
 
 **Все материалы о клинике:**
-[Как проверить клинику перед операцией — руководство](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
-[Адрес, лицензия и юрлицо клиники — справочник](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
+[Как проверить клинику перед операцией — руководство](/kliniki/smilepro-moscow-otzyvy/)
+[Адрес, лицензия и юрлицо клиники — справочник](/kliniki/smilepro-moscow-otzyvy/)
 
-- [SmilePro.Moscow — отзывы](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
+- [SmilePro.Moscow — отзывы](/kliniki/smilepro-moscow-otzyvy/)
 - [Директор клиники Пожарицкий М.Д.](/pozharitsky-md-otzyvy/)
 - [Врач Кокин — отзывы](/vrach-kokin-otzyvy/)
-- [Smile Pro Москва — наш обзор](/kliniki/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/)
+- [Smile Pro Москва — наш обзор](/kliniki/smilepro-moscow-otzyvy/)

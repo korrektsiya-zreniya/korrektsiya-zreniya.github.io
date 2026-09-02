@@ -135,7 +135,7 @@ keywords:
 - [Статистика сдвига лоскута при травмах](/statistika-sdviga-loskuta-pri-travmah/)
 - [Удар в глаз после LASIK](/udar-v-glaz-posle-lasik-poterya-zreniya/) — что делать
 - [Flap Lift при докоррекции: риски](/flap-lift-dokorrekciya-lasik-riski/) — ДЛК как риск повторного вмешательства
-- [Можно ли делать ЛКЗ второй раз](/mozhno-li-delat-lkz-vtoroj-raz/) — цена докоррекции
+- [Можно ли делать ЛКЗ второй раз](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/) — цена докоррекции
 - [Глаукома и ЛКЗ](/glaukoma-unichtozhaet-zrenie-posle-lkz/) — PISK и давление
 </div>
 

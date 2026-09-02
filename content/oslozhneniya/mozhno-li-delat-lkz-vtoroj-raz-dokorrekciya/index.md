@@ -1,6 +1,6 @@
 ---
 title: "Можно ли делать лазерную коррекцию зрения второй раз (повторно): докоррекция — отзывы, риски, последствия"
-slug: mozhno-li-delat-lkz-vtoroj-raz
+slug: mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya
 description: "Разбор рисков повторной лазерной коррекции зрения. Почему докоррекция опаснее первой операции, чем грозит истончение роговицы и что скрывают клиники."
 date: 2025-03-27T10:00:00+03:00
 image: "/images/second-lasik-surgery-risks.webp"
@@ -39,6 +39,8 @@ aliases:
   - /riski-i-posledstviya/povtornaya-korrekciya-resursy-rogovicy/
   - /mozhno-li-delat-lazernuyu-korrekciyu-2-raza/
   - /riski-i-posledstviya/mozhno-li-delat-lazernuyu-korrekciyu-2-raza/
+  - /mozhno-li-delat-lkz-vtoroj-raz/
+  - /oslozhneniya/mozhno-li-delat-lkz-vtoroj-raz/
 ---
 
 Когда результат первой лазерной коррекции зрения (ЛКЗ) не оправдывает ожиданий или зрение начинает «откатываться» спустя месяцы и годы, клиники предлагают заманчивое решение — **докоррекцию**. Врач говорит «небольшая доводка результата», администратор называет процедуру бесплатной или почти бесплатной, и у пациента возникает ощущение косметической правки. На деле докоррекция (в англоязычной литературе — *enhancement*, *retreatment*) — это полноценная повторная хирургическая операция на роговице, которая уже однажды была ослаблена первым вмешательством. И практически все её ключевые риски — от вторичной эктазии до врастания эпителия — напрямую связаны именно с тем, что это **второй раз**.
@@ -252,10 +254,10 @@ aliases:
 **Важно по теме:**
 
 - [Сколько раз можно делать лазерную коррекцию зрения](/skolko-raz-mozhno-delat-lazernuyu-korrekciyu/) — ресурс роговицы в цифрах
-- [Повторная лазерная коррекция (докоррекция): риски и опасности](/mozhno-li-delat-lkz-vtoroj-raz/) — краткая версия для быстрого чтения
+- [Повторная лазерная коррекция (докоррекция): риски и опасности](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/) — краткая версия для быстрого чтения
 - [Flap Lift при докоррекции после LASIK: скрытые риски](/flap-lift-dokorrekciya-lasik-riski/) — детальный разбор поднятия лоскута
 - [Врастание эпителия под лоскут после LASIK](/vrastanie-epiteliya-pod-loskut-posle-lasik/) и [симптомы врастания](/vrastanie-epiteliya-pod-loskut-simptomy/)
-- [Повторная коррекция: ресурсы роговицы](/mozhno-li-delat-lkz-vtoroj-raz/), [докоррекция через 10 лет](/povtornaya-korrekciya-cherez-10-let/), [зачем назначают повторную коррекцию](/mozhno-li-delat-lkz-vtoroj-raz/)
+- [Повторная коррекция: ресурсы роговицы](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/), [докоррекция через 10 лет](/povtornaya-korrekciya-cherez-10-let/), [зачем назначают повторную коррекцию](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/)
 - [Откат зрения после лазерной коррекции](/otkat-zreniya-posle-lazernoj-korrekcii/) и [почему после ЛКЗ падает зрение: регресс](/pochemu-posle-lkz-padaet-zrenie-regress/)
 - [Кератоконус после лазерной коррекции зрения](/keratokonus-posle-lazernoj-korrekczii-zreniya/) — главная угроза истончённой роговицы
 - [Тонкая роговица после лазерной коррекции](/tonkaya-rogovica-posle-lazernoj-korrekczii-zreniya/)

@@ -133,7 +133,7 @@ CXL безопасен статистически, но небезопасен �
 - [Склеральные линзы — выход при нерегулярной роговице](/skleralnye-linzy-edinstvennyj-vyhod/)
 - [Двоение даже в склеральных линзах](/dvoenie-v-skleralnyh-linzah-posle-lkz/)
 - [Последствия ЛКЗ через 10 лет](/lazernaya-korrekcziya-zreniya-posledstviya-cherez-10-let/) — почему эктазия дебютирует поздно
-- [Можно ли делать ЛКЗ второй раз](/mozhno-li-delat-lkz-vtoroj-raz/) — докоррекция как фактор риска эктазии
+- [Можно ли делать ЛКЗ второй раз](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/) — докоррекция как фактор риска эктазии
 - [Нервы роговицы не восстанавливаются](/nervy-rogovicy-ne-vosstanavlivayutsya/) — смежная биомеханическая цена операции
 </div>
 

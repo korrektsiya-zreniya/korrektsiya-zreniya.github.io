@@ -95,7 +95,7 @@ keywords:
 - [Прочность лоскута: 2–4%](/prochnost-loskuta-issledovanie-2-4-proczenta/)
 - [Смещение лоскута](/smeshchenie-loskuta-cherez-polgoda/)
 - [Волосинка под флэпом](/volosinka-pod-flep-lasik/)
-- [Повторная коррекция](/mozhno-li-delat-lkz-vtoroj-raz/)
+- [Повторная коррекция](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/)
 </div>
 
 ## Кейс из книги Уэкслера

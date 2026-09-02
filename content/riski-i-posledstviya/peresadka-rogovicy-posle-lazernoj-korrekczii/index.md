@@ -124,7 +124,7 @@ aliases:
 - [ДЛК после LASIK](/diffuznyj-lamellyarnyj-keratit-dlk/) — источник необратимых рубцов
 - [Замена хрусталика после лазерной коррекции](/zamena-hrustalika-posle-lazernoj-korrekcii/) — следующая ловушка расчётов
 - [Последствия ЛКЗ через 10 лет](/lazernaya-korrekcziya-zreniya-posledstviya-cherez-10-let/)
-- [Можно ли делать ЛКЗ второй раз](/mozhno-li-delat-lkz-vtoroj-raz/)
+- [Можно ли делать ЛКЗ второй раз](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/)
 </div>
 
 ## Источники

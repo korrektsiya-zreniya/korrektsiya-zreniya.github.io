@@ -131,7 +131,7 @@ aliases:
 - [Повреждение нервов после лазерной коррекции](/povrezhdenie-nervov-posle-lazernoj-korrekczii-zreniya/) — верифицированные источники
 - [Нейроадаптация: почему мозг «не видит» новое зрение](/nejroadaptaciya-kak-mozg-privykaet-k-zreniyu/)
 - [Капли после лазерной коррекции: без консервантов](/kapli-posle-lazernoj-korrekcii-zreniya-bez-konservantov/)
-- [Можно ли делать ЛКЗ второй раз](/mozhno-li-delat-lkz-vtoroj-raz/) — вторая денервация поверх незавершённой реиннервации
+- [Можно ли делать ЛКЗ второй раз](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/) — вторая денервация поверх незавершённой реиннервации
 - [Глаукома и ЛКЗ: скрытая маскировка давления](/glaukoma-unichtozhaet-zrenie-posle-lkz/)
 </div>
 

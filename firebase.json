@@ -120,42 +120,52 @@
       },
       {
         "source": "/povtornaya-lazernaya-korrekcziya-dokorrekcziya/",
-        "destination": "/mozhno-li-delat-lkz-vtoroj-raz/",
+        "destination": "/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/",
         "type": 301
       },
       {
         "source": "/oslozhneniya/povtornaya-lazernaya-korrekcziya-dokorrekcziya/",
-        "destination": "/mozhno-li-delat-lkz-vtoroj-raz/",
+        "destination": "/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/",
         "type": 301
       },
       {
         "source": "/povtornaya-lazernaya-korrekciya-zreniya-zachem/",
-        "destination": "/mozhno-li-delat-lkz-vtoroj-raz/",
+        "destination": "/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/",
         "type": 301
       },
       {
         "source": "/oslozhneniya/povtornaya-lazernaya-korrekciya-zreniya-zachem/",
-        "destination": "/mozhno-li-delat-lkz-vtoroj-raz/",
+        "destination": "/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/",
         "type": 301
       },
       {
         "source": "/povtornaya-korrekciya-resursy-rogovicy/",
-        "destination": "/mozhno-li-delat-lkz-vtoroj-raz/",
+        "destination": "/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/",
         "type": 301
       },
       {
         "source": "/riski-i-posledstviya/povtornaya-korrekciya-resursy-rogovicy/",
-        "destination": "/mozhno-li-delat-lkz-vtoroj-raz/",
+        "destination": "/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/",
         "type": 301
       },
       {
         "source": "/mozhno-li-delat-lazernuyu-korrekciyu-2-raza/",
-        "destination": "/mozhno-li-delat-lkz-vtoroj-raz/",
+        "destination": "/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/",
         "type": 301
       },
       {
         "source": "/riski-i-posledstviya/mozhno-li-delat-lazernuyu-korrekciyu-2-raza/",
-        "destination": "/mozhno-li-delat-lkz-vtoroj-raz/",
+        "destination": "/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/",
+        "type": 301
+      },
+      {
+        "source": "/mozhno-li-delat-lkz-vtoroj-raz/",
+        "destination": "/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/",
+        "type": 301
+      },
+      {
+        "source": "/oslozhneniya/mozhno-li-delat-lkz-vtoroj-raz/",
+        "destination": "/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/",
         "type": 301
       }
     ]

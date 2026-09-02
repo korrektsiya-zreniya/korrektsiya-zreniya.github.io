@@ -16,7 +16,7 @@ aliases:
   - /oslozhneniya/povtornaya-lazernaya-korrekciya-zreniya-zachem/
   - "/повторная-коррекция-зрения-ловушка-докоррекции-и-почему-это-опасно/"
 slug: povtornaya-lazernaya-korrekciya-zreniya-zachem
-canonical: "https://korrektsiya-zreniya.net/mozhno-li-delat-lkz-vtoroj-raz/"
+canonical: "https://korrektsiya-zreniya.net/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/"
 ---
 
 Один из главных мифов рефракционной хирургии заключается в фразе "один раз сделал — и забыл".

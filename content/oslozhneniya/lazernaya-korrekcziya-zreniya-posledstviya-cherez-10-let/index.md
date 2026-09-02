@@ -143,7 +143,7 @@ keywords:
 - [Кератоконус/эктазия после ЛКЗ](/keratokonus-posle-lazernoj-korrekczii-zreniya/)
 - [Катаракта после лазерной коррекции](/katarakta-posle-lazernoj-korrekczii-zreniya/) и [замена хрусталика после ЛКЗ](/zamena-hrustalika-posle-lazernoj-korrekcii/)
 - [Нервы роговицы не восстанавливаются](/nervy-rogovicy-ne-vosstanavlivayutsya/) — корень хронической сухости
-- [Можно ли делать ЛКЗ второй раз](/mozhno-li-delat-lkz-vtoroj-raz/) — цена докоррекции
+- [Можно ли делать ЛКЗ второй раз](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/) — цена докоррекции
 </div>
 
 ## Источники

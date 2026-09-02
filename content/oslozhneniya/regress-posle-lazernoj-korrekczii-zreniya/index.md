@@ -117,7 +117,7 @@ tags:
 - [Последствия через 10 лет](/lazernaya-korrekcziya-zreniya-posledstviya-cherez-10-let/) — сводка долгосрочных данных
 - [Кератоконус после ЛКЗ](/keratokonus-posle-lazernoj-korrekczii-zreniya/) — эктазия, главный имитатор регресса
 - [Кросслинкинг при эктазии](/kross-linking-rogovicy-lechenie-ektazii/)
-- [Повторная коррекция (докоррекция)](/povtornaya-lazernaya-korrekcziya-dokorrekcziya/) — когда можно и когда нельзя
+- [Повторная коррекция (докоррекция)](/mozhno-li-delat-lkz-vtoroj-raz/) — когда можно и когда нельзя
 - [Чтение после LASIK](/chtenie-posle-lasik-pochemu-bukvy-plyvut/)
 - [Склеральные линзы при испорченной роговице](/skleralnye-linzy-edinstvennyj-vyhod/)
 </div>

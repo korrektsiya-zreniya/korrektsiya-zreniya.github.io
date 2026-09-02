@@ -138,7 +138,7 @@ type: post
 - [Врачебные ошибки при ЛКЗ: разбор случаев](/vrachebnye-oshibki-pri-lazernoy-korrekcii/)
 - [Суд с клиникой: инструкция](/sud-s-klinikoj-instrukciya/)
 - [Бесплатная диагностика: в чём подвох](/besplatnaya-diagnostika-pered-lkz-podvoh/)
-- [Повторная коррекция: ресурсы роговицы](/povtornaya-korrekciya-resursy-rogovicy/)
+- [Повторная коррекция: ресурсы роговицы](/mozhno-li-delat-lkz-vtoroj-raz/)
 - [Регресс после коррекции](/regress-posle-lazernoj-korrekczii-zreniya/)
 </div>
 

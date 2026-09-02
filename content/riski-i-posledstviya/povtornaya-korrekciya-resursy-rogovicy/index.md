@@ -12,6 +12,7 @@ image: "thin_cornea.webp"
 
 aliases:
   - /riski-i-posledstviya/povtornaya-korrekciya-resursy-rogovicy/
+canonical: "https://korrektsiya-zreniya.net/mozhno-li-delat-lkz-vtoroj-raz/"
 ---
 
 «Если через 10 лет зрение ухудшится — мы просто сделаем докоррекцию», — эта фраза из уст менеджера клиники звучит успокаивающе. Пациент думает, что глаз — это как стекло, которое можно шлифовать до бесконечности.

@@ -83,7 +83,7 @@ aliases:
 **Важно по теме:**
 
 - [Регресс: почему падает зрение](/pochemu-posle-lkz-padaet-zrenie-regress/)
-- [Повторная коррекция: ресурсы роговицы](/povtornaya-korrekciya-resursy-rogovicy/)
+- [Повторная коррекция: ресурсы роговицы](/mozhno-li-delat-lkz-vtoroj-raz/)
 - [Гало-эффект после коррекции](/galo-effekt-posle-lazernoy-korrekcii-zreniya/)
 </div>
 

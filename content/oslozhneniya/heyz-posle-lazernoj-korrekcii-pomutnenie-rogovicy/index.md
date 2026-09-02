@@ -1,5 +1,5 @@
 ---
-title: "Хейз (haze) после лазерной коррекции — помутнение роговицы: причины, степени, лечение"
+title: "Хейз (мутность) после лазерной коррекции: пройдёт ли через 3 месяца и как лечат 2 степень"
 slug: heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy
 aliases:
   - /oslozhneniya/haze-posle-lazernoj-korrekczii/

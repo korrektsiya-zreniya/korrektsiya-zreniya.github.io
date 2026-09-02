@@ -1,5 +1,5 @@
 ---
-title: "Можно ли плакать после лазерной коррекции зрения?"
+title: "Можно ли плакать после лазерной коррекции: вредны ли слёзы и на сколько дней запрет"
 slug: mozhno-li-plakat-posle-lazernoj-korrekcii-zreniya
 aliases:
   - /riski-i-posledstviya/mozhno-li-plakat-posle-lazernoj-korrekcii/

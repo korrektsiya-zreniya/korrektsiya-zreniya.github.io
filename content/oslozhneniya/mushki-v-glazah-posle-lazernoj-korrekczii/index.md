@@ -1,5 +1,5 @@
 ---
-title: "Мушки в глазах после лазерной коррекции: вакуум, ЗОСТ и что с этим делать"
+title: "Мушки в глазах после лазерной коррекции: пройдут ли, когда бить тревогу (2 признака ЗОСТ)"
 slug: mushki-v-glazah-posle-lazernoj-korrekczii
 canonical: "https://korrektsiya-zreniya.net/oslozhneniya/mushki-v-glazah-i-povrezhdenie-steklovidnogo-tela/"
 aliases:
@@ -7,7 +7,7 @@ aliases:
 type: post
 date: 2025-12-19
 lastmod: 2026-08-29
-description: "Мушки и плавающие помутнения после LASIK/SMILE по PubMed: частота ЗОСТ после трёх типов коррекции (Wang BMC 2026), фемто vs микрокератом (Osman Cornea 2017), механика вакуумного кольца, красные флаги разрыва сетчатки."
+description: "Мушки и плавающие помутнения после LASIK и SMILE: почему появляются, пройдут ли сами, статистика ЗОСТ по PubMed и 2 симптома, при которых срочно к врачу (вспышки, занавеска)."
 keywords:
   - мушки в глазах после лазерной коррекции
   - деструкция стекловидного тела причины

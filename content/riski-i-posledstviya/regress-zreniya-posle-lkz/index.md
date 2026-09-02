@@ -1,6 +1,7 @@
 ---
 title: "Регресс зрения после лазерной коррекции: почему зрение снова падает"
 slug: regress-zreniya-posle-lkz
+canonical: "https://korrektsiya-zreniya.net/padenie-zreniya-posle-lazernoj-korrekcii-regress/"
 description: "Регресс зрения после лазерной коррекции: причины ухудшения зрения через 1-5-10 лет, факторы риска, можно ли предотвратить и что делать, если зрение снова падает."
 date: 2026-05-14T23:20:00+03:00
 draft: false

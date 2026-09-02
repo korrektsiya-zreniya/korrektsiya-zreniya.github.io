@@ -1,6 +1,7 @@
 ---
 title: "Двоение и «призраки» (Ghosting) после LASIK"
 slug: ghosting-dvoenie-posle-lasik
+canonical: "https://korrektsiya-zreniya.net/belye-bukvy-dvoyatsya-ghosting-posle-lasik/"
 aliases:
   - /pobochnye-effekty/ghosting-dvoenie-posle-lasik/
 description: "Почему после лазерной коррекции предметы двоятся? Монокулярная диплопия (полиопия), четыре механизма гостинга, диагностика и что реально помогает."

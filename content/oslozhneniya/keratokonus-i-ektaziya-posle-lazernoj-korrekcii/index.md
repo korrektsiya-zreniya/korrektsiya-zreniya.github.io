@@ -18,6 +18,7 @@ aliases:
   - /oslozhneniya/keratokonus-i-ektaziya-posle-lazernoj-korrekcii/
   - "/кератоконус-и-эктазия-после-лазерной-коррекции-когда-роговица-плывёт/"
 slug: keratokonus-i-ektaziya-posle-lazernoj-korrekcii
+canonical: "https://korrektsiya-zreniya.net/keratokonus-posle-lazernoj-korrekczii-zreniya/"
 ---
 
 Среди всех осложнений лазерной коррекции зрения есть одно, которое офтальмохирурги боятся больше всего. Это **ятрогенная кератэктазия** (или вторичный кератоконус).

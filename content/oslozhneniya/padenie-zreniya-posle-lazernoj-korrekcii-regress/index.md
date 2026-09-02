@@ -1,6 +1,7 @@
 ---
 title: "Регресс (откат): почему после лазерной коррекции зрение снова падает?"
 slug: padenie-zreniya-posle-lazernoj-korrekcii-regress
+canonical: "https://korrektsiya-zreniya.net/regress-posle-lazernoj-korrekczii-zreniya/"
 description: "После лазерной операции зрение упало до минус 1 или 2? Разбираемся в механизме регресса: как роговица затягивает «рану» и почему 100% результат не вечен."
 date: 2026-02-21T00:00:20
 tags:

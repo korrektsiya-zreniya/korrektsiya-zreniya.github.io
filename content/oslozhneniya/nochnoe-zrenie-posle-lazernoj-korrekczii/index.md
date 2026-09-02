@@ -2,6 +2,8 @@
 title: "Гало ночью после ЛКЗ: до 46% пациентов по FDA"
 slug: nochnoe-zrenie-posle-lazernoj-korrekczii
 aliases:
+  - /halo-effect/
+  - /galo-effekt-posle-lazernoy-korrekcii-zreniya/
   - /oreoly-i-galo/
   - /oslozhneniya/nochnoe-zrenie-posle-lazernoj-korrekczii/
 type: post

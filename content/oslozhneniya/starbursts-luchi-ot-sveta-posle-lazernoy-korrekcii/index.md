@@ -17,6 +17,8 @@ keywords:
   - "почему фонари как звезды после ласик"
   - "зрения в темноте лучи"
 aliases:
+  - /starburst/
+  - /starbursts/
   - /oslozhneniya/starbursts-luchi-ot-sveta-posle-lazernoy-korrekcii/
   - /effekt-zvyozdochek-svetovye-bliki-starbursts/
   - /starbursts-luchi-ot-sveta-posle-lazernoy-korrekcii/

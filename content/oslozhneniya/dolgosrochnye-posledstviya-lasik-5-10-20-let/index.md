@@ -1,6 +1,7 @@
 ---
 title: "Долгосрочные последствия LASIK: что происходит через 5, 10 и 20 лет"
 slug: dolgosrochnye-posledstviya-lasik-5-10-20-let
+canonical: "https://korrektsiya-zreniya.net/lazernaya-korrekcziya-zreniya-posledstviya-cherez-10-let/"
 aliases:
   - /oslozhneniya/dolgosrochnye-posledstviya-lasik-5-10-20-let/
   - /lasik-dolgosrochnye-posledstviya-otzyvy-spustya-gody/

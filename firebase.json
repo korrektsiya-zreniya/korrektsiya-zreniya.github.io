@@ -167,6 +167,21 @@
         "source": "/oslozhneniya/mozhno-li-delat-lkz-vtoroj-raz/",
         "destination": "/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/",
         "type": 301
+      },
+      {
+        "source": "/domashnij-lazer-glaznik-razvod-ili-net/",
+        "destination": "/mify-o-lkz/apparat-glaznik-razvod-ili-net-lohotron/",
+        "type": 301
+      },
+      {
+        "source": "/domashniy-lazer-glaznik-razvod/",
+        "destination": "/mify-o-lkz/apparat-glaznik-razvod-ili-net-lohotron/",
+        "type": 301
+      },
+      {
+        "source": "/alternativy-lkz/domashniy-lazer-glaznik-razvod/",
+        "destination": "/mify-o-lkz/apparat-glaznik-razvod-ili-net-lohotron/",
+        "type": 301
       }
     ]
   }

@@ -2,7 +2,7 @@
 draft: false
 title: "Smile Pro Москва — вся правда о клинике smilepro.moscow: отзывы, цены"
 slug: "smilepro-moscow-otzyvy"
-description: "Клиника SmilePro (smilepro.moscow) в Москве на Зоологической 22 (ООО «Клиника Глазные Болезни»). Отзывы пациентов о SMILE Pro, врачи Кокин и Пожарицкий, цены 2026, лицензия и риски."
+description: "Отзывы пациентов о клинике SmilePro.moscow (SMILE PRO, VisuMax 800): цены от 170 000 ₽, врачи, юридические реквизиты и история юрлиц. Как проверить клинику перед операцией."
 city: "Москва"
 keywords:
   - smilepro.moscow

@@ -78,7 +78,7 @@ keywords:
 
 ## Перейти в архив
 
-**👉 [Открыть LASIK Complications (на английском)](/lasikcomplications-archive-ru/)**
+**👉 [Открыть архив LASIK Complications на русском](/lasikcomplications/)**
 
 ---
 
@@ -89,4 +89,4 @@ keywords:
 - [Синдром сухого глаза](/tags/suhoj-glaz/)
 - [Офтальмолог рассказывает правду о рисках](/oftalmolog-rasskazyvaet-pravdu-o-riskah-i-posledstviyah-lazernoj-korrekczii-zreniya/)
 
-_Примечание: Архив содержит материалы на английском языке. Основные статьи переведены и адаптированы в разделах нашего сайта._
+_Примечание: Архив доступен полностью на русском языке по адресу [korrektsiya-zreniya.net/lasikcomplications/](/lasikcomplications/)._

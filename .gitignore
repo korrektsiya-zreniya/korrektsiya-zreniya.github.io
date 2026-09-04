@@ -18,3 +18,4 @@ analyze_queries.js
 generate_lf_plan.js
 /.kilo
 static/lasik/
+static/lasikcomplications/

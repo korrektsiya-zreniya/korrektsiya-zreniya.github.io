@@ -29,6 +29,16 @@
     ],
     "redirects": [
       {
+        "source": "/lasik/",
+        "destination": "/lasikcomplications/",
+        "type": 301
+      },
+      {
+        "source": "/lasik/**",
+        "destination": "/lasikcomplications/",
+        "type": 301
+      },
+      {
         "source": "/klinika-glaznyh-bolezney-zoologicheskaya-otzyvy/",
         "destination": "/smilepro-moscow-otzyvy/",
         "type": 301

@@ -40,7 +40,10 @@ jobs:
         with:
           submodules: recursive
       - name: Update lasikcomplications submodule to latest (branch ru)
-        run: git submodule update --init --recursive --remote
+        run: |
+          cd lasikcomplications
+          git fetch origin ru
+          git reset --hard FETCH_HEAD
       - name: Copy lasikcomplications to static/lasikcomplications
         run: cp -r lasikcomplications static/lasikcomplications
       - name: Install Node.js dependencies

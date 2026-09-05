@@ -71,7 +71,9 @@ keywords:
 
 Офтальмологи понимают опасность лазерной коррекции зрения. FDA также осознаёт риски, но не отзывает одобрение, поскольку это повлечёт необходимость выплачивать компенсации всем пациентам, которые сделали ЛКЗ.
 
-[Прочитать новые предупреждения FDA (PDF)](https://downloads.regulations.gov/FDA-2022-D-1253-0002/attachment_1.pdf)
+[Скачать предупреждения FDA (PDF, на русском сервере)](/files/fda-lasik-patient-labeling-draft-guidance-2022.pdf)
+
+*Если ссылка выше не открывается, первоисточник — [публикация на regulations.gov](https://downloads.regulations.gov/FDA-2022-D-1253-0002/attachment_1.pdf) (может быть недоступен из России).*
 
 [Прочитать пресс-релиз FDA](https://web.archive.org/web/20230604163026/https://www.fda.gov/news-events/press-announcements/fda-seeks-improve-patient-communication-lasik-benefits-and-risks-through-issuance-draft-guidance)
 

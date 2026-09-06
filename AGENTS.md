@@ -19,7 +19,7 @@
 - Всё подаётся как **помощь пациентам**: чек-листы вопросов на приём, разборы, защита прав потребителей (ст. 29 Конституции, ст. 8/10 ЗоЗПП).
 
 ### Контент
-- Статьи — только в существующих разделах: `riski-i-posledstviya`, `oslozhneniya`, `kliniki`, `otzyvy`, `novosti`, `sudebnye-dela`, `faq`, `pobochnye-effekty`, `oborudovanie`, `mify-o-lkz`, `pravo`, `chat`, `geografiya`, `kakoj-metod-lazernoj-korrekcii-luchshe`, `alternativy-lkz`.
+- Статьи — только в существующих разделах: `riski-i-posledstviya`, `oslozhneniya`, `kliniki`, `otzyvy`, `novosti`, `sudebnye-dela`, `faq`, `pobochnye-effekty`, `oborudovanie`, `mify-o-lkz`, `pravo`, `chat`, `geografiya`, `kakoj-metod-lazernoj-korrekcii-luchshe`, `alternativy-lkz`, `chto-delat-esli`, `issledovaniya`, `kniga-pravda-o-lazernoj-korrekcii`, `lazernaya-koagulyaciya`, `zamena-hrustalika`, `special`, `calculator-riska-lazernoy-korrekcii-zreniya`, `soczialnyj-proekt-lazernaya-korrekcziya-zreniya-vsya-pravda`, `o-proekte`, `pisma`.
 - Не выдумывать кейсы пациентов, цифры, исследования. Цифры — только с реальным источником (PubMed, FDA, исследования).
 - Не удалять существующие title/description (CTR-пакет), не менять внутренние ссылки без проверки. Title/desc — только через согласование с владельцем.
 - Не использовать LaTeX, не упоминать дозировки лекарств (только ссылки на исследования).

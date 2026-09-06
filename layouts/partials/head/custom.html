@@ -1,6 +1,36 @@
 {{ $chatCSS := resources.Get "css/chat-related.css" | resources.Minify }}
 <link rel="stylesheet" href="{{ $chatCSS.RelPermalink }}">
 
+{{- $ogImage := .Site.Params.og_image | default "/images/unsightly_truth_lasik.webp" -}}
+{{- with .Params.image -}}{{- $ogImage = . -}}{{- end -}}
+<meta property="og:image" content="{{ $ogImage | absURL }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+{{ if .IsHome }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Коррекция Зрения",
+  "url": "{{ .Site.BaseURL }}",
+  "description": "{{ .Site.Params.description }}",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "{{ "favicon.svg" | absURL }}"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Коррекция Зрения",
+  "url": "{{ .Site.BaseURL }}",
+  "inLanguage": "ru"
+}
+</script>
+{{ end }}
 {{ if .IsPage }}
 {{ if or (eq .Section "faq") (in .Params.tags "faq") }}
 {{ $faqQ := .Title }}

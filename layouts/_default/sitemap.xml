@@ -1,5 +1,9 @@
 {{- $pages := where .Site.Pages "Kind" "page" -}}
 {{- $pages = where $pages "Params.noindex" "!=" true -}}
+{{- $root := where .Site.Pages "Kind" "home" -}}
+{{- $sections := where .Site.Pages "Kind" "section" -}}
+{{- $sections = where $sections "Params.noindex" "!=" true -}}
+{{- $pages = $pages | append $root | append $sections -}}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {{- range $pages }}
   {{- $sec := .Section }}

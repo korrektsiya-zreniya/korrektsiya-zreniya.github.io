@@ -29,6 +29,16 @@
     ],
     "redirects": [
       {
+        "source": "/tags/smilepro-moscow-отзывы-2026/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/tags/smilepro-moscow-%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%D1%8B-2026/",
+        "destination": "/smilepro-moscow-otzyvy/",
+        "type": 301
+      },
+      {
         "source": "/lasik/",
         "destination": "/lasikcomplications/",
         "type": 301

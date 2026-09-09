@@ -7,7 +7,7 @@
   "mainEntity": [
 {{- range $idx, $item := $items }}
 {{- $parts := split $item "%%" }}{{- if eq (len $parts) 2 }}
-{{- $q := trim (index $parts 0) " " }}{{- $a := trim (index $parts 1) " " }}
+{{- $q := strings.ReplaceRE "^[\"]*|[\"]*$" "" (trim (index $parts 0) " ") }}{{- $a := strings.ReplaceRE "^[\"]*|[\"]*$" "" (trim (index $parts 1) " ") }}
     {
       "@type": "Question",
       "name": {{ $q | plainify | jsonify }},

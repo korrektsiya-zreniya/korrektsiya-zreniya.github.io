@@ -155,10 +155,4 @@ PMID: 7812064 [PubMed — индексировано для MEDLINE]
 
 ![Файл из архива RKSurvivors: pasted-file-233_med.png](/rk-media/pasted-file-233_med.webp)
 
-![Файл из архива RKSurvivors: rccl0911-gps2_360.gif](/rk-media/rccl0911-gps2_360.gif)
-
-![Файл из архива RKSurvivors: rccl0911-gps1.gif](/rk-media/rccl0911-gps1.webp)
-
 ![Файл из архива RKSurvivors: rccl0911-gps2.gif](/rk-media/rccl0911-gps2.webp)
-
-![Файл из архива RKSurvivors: rccl0911-gps3.gif](/rk-media/rccl0911-gps3.webp)

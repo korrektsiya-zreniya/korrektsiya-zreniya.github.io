@@ -18,6 +18,7 @@ tags:
   - reabilitaciya
 thumbnail: "/mozhno-li-spat-licom-v-podushku-posle-lasik/son-posle-lasik.webp"
 type: post
+weight: 24
 
 aliases:
   - /riski-i-posledstviya/mozhno-li-spat-licom-v-podushku-posle-lasik/

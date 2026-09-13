@@ -4,6 +4,7 @@ slug: "mozhet-li-flep-otorvatsya"
 date: 2026-03-02T10:40:00+03:00
 draft: false
 type: post
+weight: 5
 tags:
   - oslozhneniya
   - riski

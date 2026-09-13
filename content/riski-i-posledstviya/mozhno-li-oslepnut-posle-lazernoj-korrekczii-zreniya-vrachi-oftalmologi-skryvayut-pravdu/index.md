@@ -4,6 +4,7 @@ slug: mozhno-li-oslepnut-posle-lazernoj-korrekczii-zreniya-vrachi-oftalmologi-sk
 aliases:
   - /riski-i-posledstviya/mozhno-li-oslepnut-posle-lazernoj-korrekczii-zreniya-vrachi-oftalmologi-skryvayut-pravdu/
 type: post
+weight: 27
 date: 2026-02-20
 description: "Прямой ответ на самый страшный вопрос: можно ли ослепнуть после лазерной коррекции (LASIK, SMILE). Как клиники манипулируют термином 'полная слепота' и скрывают риски инвалидности."
 keywords:

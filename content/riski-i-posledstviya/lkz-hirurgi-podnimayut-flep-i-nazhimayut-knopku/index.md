@@ -4,6 +4,7 @@ slug: lkz-hirurgi-podnimayut-flep-i-nazhimayut-knopku
 date: 2026-05-21T08:00:00+03:00
 description: "Разоблачение мифа о квалификации ЛКЗ-хирургов: почему 90% операций сводятся к механическому нажатию кнопки, что такое номограммы и почему их игнорируют."
 type: post
+weight: 28
 tags:
   - riski
   - hirurgi

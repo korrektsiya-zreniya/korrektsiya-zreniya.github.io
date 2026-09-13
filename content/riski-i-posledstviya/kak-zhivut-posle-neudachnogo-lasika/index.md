@@ -19,6 +19,7 @@ tags:
   - sovety-i-rekomendatsii
 thumbnail: "/kak-zhivut-posle-neudachnogo-lasika/zhizn-posle-neudachnogo-lasika.webp"
 type: post
+weight: 25
 
 aliases:
   - /riski-i-posledstviya/kak-zhivut-posle-neudachnogo-lasika/

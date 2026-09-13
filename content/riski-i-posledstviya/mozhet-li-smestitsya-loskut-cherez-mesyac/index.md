@@ -14,6 +14,7 @@ tags:
   - oslozhneniya
   - riski
 type: post
+weight: 22
 
 aliases:
   - /riski-i-posledstviya/mozhet-li-smestitsya-loskut-cherez-mesyac/

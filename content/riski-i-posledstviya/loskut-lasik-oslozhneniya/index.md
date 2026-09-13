@@ -23,6 +23,7 @@ keywords:
 
 aliases:
   - /riski-i-posledstviya/loskut-lasik-oslozhneniya/
+weight: 4
 ---
 
 ## Осложнения лоскута при LASIK

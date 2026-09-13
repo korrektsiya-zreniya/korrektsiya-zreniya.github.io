@@ -22,6 +22,7 @@ keywords:
 
 aliases:
   - /riski-i-posledstviya/suhoj-glaz-posle-lkz/
+weight: 6
 ---
 
 ## Синдром сухого глаза после ЛКЗ: самое частое осложнение, о котором молчат

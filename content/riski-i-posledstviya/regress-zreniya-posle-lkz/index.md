@@ -24,6 +24,7 @@ keywords:
 
 aliases:
   - /riski-i-posledstviya/regress-zreniya-posle-lkz/
+weight: 14
 ---
 
 ## Регресс зрения после лазерной коррекции

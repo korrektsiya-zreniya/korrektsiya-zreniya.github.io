@@ -4,6 +4,7 @@ slug: sryv-vakuuma-femtolasik
 date: 2026-03-05T10:15:00+03:00
 draft: false
 type: post
+weight: 19
 tags:
   - oslozhneniya
   - tehnologii-i-oborudovanie

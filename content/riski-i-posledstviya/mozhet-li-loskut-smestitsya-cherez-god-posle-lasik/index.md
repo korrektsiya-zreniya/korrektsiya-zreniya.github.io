@@ -20,6 +20,7 @@ tags:
   - lasik
 thumbnail: "/mozhet-li-loskut-smestitsya-cherez-god-posle-lasik/loskut-god.webp"
 type: post
+weight: 21
 
 aliases:
   - /riski-i-posledstviya/mozhet-li-loskut-smestitsya-cherez-god-posle-lasik/

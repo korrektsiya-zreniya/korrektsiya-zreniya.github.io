@@ -17,6 +17,7 @@ tags:
   - oslozhneniya
 thumbnail: "/chto-esli-loskut-otorvalsya-posle-lasik/flap-loss.webp"
 type: post
+weight: 11
 
 aliases:
   - /riski-i-posledstviya/chto-esli-loskut-otorvalsya-posle-lasik/

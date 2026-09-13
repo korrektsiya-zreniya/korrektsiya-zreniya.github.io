@@ -6,6 +6,7 @@ aliases:
   - /riski-i-posledstviya/rannie-katarakty/
   - /rannie-katarakty-posle-lazernoj-korrekczii-zreniya/
 type: post
+weight: 15
 date: 2025-01-01
 description: "Почему лазерная коррекция зрения (LASIK, SMILE, ФРК) ускоряет развитие катаракты и делает расчет оптической силы искусственного хрусталика (ИОЛ) экстремально сложным."
 keywords:

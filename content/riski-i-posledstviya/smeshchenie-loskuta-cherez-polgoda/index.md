@@ -4,6 +4,7 @@ slug: smeshchenie-loskuta-cherez-polgoda
 date: 2026-03-05T10:50:00+03:00
 draft: false
 type: post
+weight: 23
 tags:
   - oslozhneniya
   - riski

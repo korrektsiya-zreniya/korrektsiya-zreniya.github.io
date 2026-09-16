@@ -135,3 +135,12 @@ aliases:
 ### Вывод
 
 Фармацевтическая поддержка после лазерной коррекции зрения — строго выверенный протокол, защищающий роговицу от инфекций, фиброза и пересыхания. Главные правила безопасности: исключить препараты с консервантами, соблюдать интервал между инстилляциями, ни при каких обстоятельствах не использовать домашние анестетики и не прекращать курс стероидов одним днем. Прием любых хронических лекарств должен быть согласован с хирургом до вмешательства.
+
+## Что показывают исследования
+
+Мультицентровое исследование FDA PROWL (Eydelman, JAMA Ophthalmology) документирует стандартный послеоперационный протокол (капли, контроль) и долю пациентов с сохраняющимися симптомами несмотря на лечение[^1]. Обзор Sahay (Indian Journal of Ophthalmology) описывает медикаментозные и немедикаментозные аспекты ведения послеоперационного периода[^2].
+
+## Источники
+
+[^1]: Eydelman M., Hilmantel G., Tarver M.E., Hofmeister E.M., et al. *Symptoms and Satisfaction of Patients in the Patient-Reported Outcomes With Laser In Situ Keratomileusis (PROWL) Studies.* **JAMA Ophthalmology**, 2017;135(1):13–22. [PMID: 27893066](https://pubmed.ncbi.nlm.nih.gov/27893066/).
+[^2]: Sahay P., Bafna R.K., Reddy J.C., Vajpayee R.B. *Complications of laser-assisted in situ keratomileusis.* **Indian Journal of Ophthalmology**, 2021;69(7):1658–1669. [PMID: 34146007](https://pubmed.ncbi.nlm.nih.gov/34146007/).

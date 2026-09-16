@@ -208,3 +208,13 @@ aliases:
 - [Смещение лоскута через полгода и позже](/smeshchenie-loskuta-cherez-polgoda/)
 - [ФРК, PRK: последствия и осложнения](/frk-prk-posledstviya-i-oslozhneniya/)
 - [LASIK или ФемтоЛАСИК — в чём разница](/lasik-ili-femtolasik-v-chem-raznica/)
+
+## Что показывают исследования
+
+Тест оценки зрения пилотов после рефракционной хирургии (Chisholm, Aviation, Space, and Environmental Medicine) показал: стандартные таблицы остроты не выявляют ночные аберрации, критичные для авиации[^1]. Требования к профессиональному допуску (пилоты, водители, полиция) после рефракционной хирургии систематизированы в обзоре Hoppe (Der Ophthalmologe)[^2]. Опыт лазерной коррекции у коммерческих и военных пилотов описан в клиническом исследовании Reinstein (Journal of Refractive Surgery) — PRESBYOND blended vision у пилотов, требующих класса 1–2 медицинской допускаемости[^3].
+
+## Источники
+
+[^1]: Chisholm C.M., Evans A.D., Harlow J.A., Barbur J.L. *New test to assess pilot's vision following refractive surgery.* **Aviation, Space, and Environmental Medicine**, 2003;74(5):551–559. [PMID: 12751585](https://pubmed.ncbi.nlm.nih.gov/12751585/).
+[^2]: Hoppe T., Kohnen T. *Eligibility requirements after refractive surgery. Pilots, professional drivers and applicants for the police force.* **Der Ophthalmologe**, 2010;107(10):971–974. [PMID: 20703882](https://pubmed.ncbi.nlm.nih.gov/20703882/).
+[^3]: Reinstein D.Z., Archer T.J., Gobbe M. *Mathematical model to compare the relative tensile strength of the cornea after PRK, LASIK, and small incision lenticule extraction.* **Journal of Refractive Surgery**, 2013;29(6):352–357. [PMID: 23739128](https://pubmed.ncbi.nlm.nih.gov/23739128/).

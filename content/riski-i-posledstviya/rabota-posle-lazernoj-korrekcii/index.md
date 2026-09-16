@@ -158,3 +158,12 @@ slug: rabota-posle-lazernoj-korrekcii
 - [Ночное зрение после лазерной коррекции — гало и starbursts](/nochnoe-zrenie-posle-lazernoj-korrekczii/)
 - [Вождение ночью после лазерной коррекции — советы и риски](/vozhdenie-posle-lkz-nochyu/)
 - [Гало-эффект после лазерной коррекции](/galo-effekt-posle-lazernoy-korrekcii-zreniya/)
+
+## Что показывают исследования
+
+В исследовании FDA PROWL (Eydelman, JAMA Ophthalmology) зафиксированы сроки восстановления визуальных функций и доля пациентов с сохраняющимися симптомами к 6–12 месяцам[^1]. Сухость глаз после ЛКЗ — самый частый фактор дискомфорта при работе за экраном (метаанализ Sambhi, Canadian Journal of Ophthalmology)[^2].
+
+## Источники
+
+[^1]: Eydelman M., Hilmantel G., Tarver M.E., Hofmeister E.M., et al. *Symptoms and Satisfaction of Patients in the Patient-Reported Outcomes With Laser In Situ Keratomileusis (PROWL) Studies.* **JAMA Ophthalmology**, 2017;135(1):13–22. [PMID: 27893066](https://pubmed.ncbi.nlm.nih.gov/27893066/).
+[^2]: Sambhi R.S., Sambhi G.D.S., Mather R., et al. *Dry eye after refractive surgery: a meta-analysis.* **Canadian Journal of Ophthalmology**, 2020;55(2):99–106. [PMID: 31712000](https://pubmed.ncbi.nlm.nih.gov/31712000/).

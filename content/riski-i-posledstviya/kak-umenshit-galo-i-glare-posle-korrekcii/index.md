@@ -100,3 +100,13 @@ slug: kak-umenshit-galo-i-glare-posle-korrekcii
 ## Связанные расследования и материалы
 
 - [Когда пройдут блики после ЛКЗ: сроки](/kogda-projdut-bliki-posle-lkz/)
+
+## Что показывают исследования
+
+Клиническое исследование Pop (Ophthalmology) — факторы жалоб на гало и ослепление после LASIK: зрачок в темноте, зона абляции, степень миопии[^1]. Контрастная чувствительность в мезопических условиях с засветом объективно снижена после корнеальной коррекции — Hartmann (Graefe's Archive)[^2]. Оценка ночных аберраций у пилотов после рефракционной хирургии проводилась специальным тестом в исследовании Chisholm (Aviation, Space, and Environmental Medicine)[^3].
+
+## Источники
+
+[^1]: Pop M., Payette Y. *Risk factors for night vision complaints after LASIK for myopia.* **Ophthalmology**, 2004;111(1):3–10. [PMID: 14711706](https://pubmed.ncbi.nlm.nih.gov/14711706/).
+[^2]: Hartmann L.M., Boemer F., Hillenmayer A., et al. *Mesopic binocular contrast sensitivity under glare conditions after myopic corneal laser refractive surgery.* **Graefe's Archive for Clinical and Experimental Ophthalmology**, 2025;263(10):2945–2953. [PMID: 40580348](https://pubmed.ncbi.nlm.nih.gov/40580348/).
+[^3]: Chisholm C.M., Evans A.D., Harlow J.A., Barbur J.L. *New test to assess pilot's vision following refractive surgery.* **Aviation, Space, and Environmental Medicine**, 2003;74(5):551–559. [PMID: 12751585](https://pubmed.ncbi.nlm.nih.gov/12751585/).

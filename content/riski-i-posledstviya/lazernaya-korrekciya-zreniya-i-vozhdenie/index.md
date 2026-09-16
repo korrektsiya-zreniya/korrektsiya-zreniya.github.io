@@ -128,3 +128,12 @@ aliases:
 - [Противопоказания к лазерной коррекции: расчет риска онлайн](/protivopokazaniya-k-lazernoj-korrekcii-zreniya/)
 - [Какой метод лазерной коррекции выбрать: LASIK, SMILE или ФРК?](/kakoj-metod-lazernoj-korrekcii-vybrat/)
 - [Спортсмены после лазерной коррекции](/sportsmeny-posle-lazernoj-korrekcii-zreniya/)
+
+## Что показывают исследования
+
+Контрастная чувствительность в условиях засвета (фары встречных машин) после корнеальной лазерной коррекции объективно снижается — клиническое исследование Hartmann (Graefe's Archive for Clinical and Experimental Ophthalmology)[^1]. Факторы жалоб на ночное зрение (зрачок, оптическая зона, степень миопии) установлены в исследовании Pop (Ophthalmology)[^2].
+
+## Источники
+
+[^1]: Hartmann L.M., Boemer F., Hillenmayer A., et al. *Mesopic binocular contrast sensitivity under glare conditions after myopic corneal laser refractive surgery.* **Graefe's Archive for Clinical and Experimental Ophthalmology**, 2025;263(10):2945–2953. [PMID: 40580348](https://pubmed.ncbi.nlm.nih.gov/40580348/).
+[^2]: Pop M., Payette Y. *Risk factors for night vision complaints after LASIK for myopia.* **Ophthalmology**, 2004;111(1):3–10. [PMID: 14711706](https://pubmed.ncbi.nlm.nih.gov/14711706/).

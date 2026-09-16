@@ -92,3 +92,12 @@ _«Ваша честь! Мы обещали пациенту восстанов�
 - **Скрываемая цена:** Ради этой табличной «единицы» вы навсегда расплатитесь потерей контрастности, размытием в сумерках и ночными лучами от всех источников света.
 
 Выбросить очки — не значит начать видеть лучше. Зачастую это начало многолетней борьбы с испорченным качеством картинки, которую уже невозможно исправить стандартными методами.
+
+## Что показывают исследования
+
+Мультицентровое исследование FDA PROWL (Eydelman, JAMA Ophthalmology): у части пациентов с «единичкой» в таблице сохраняются жалобы на качество зрения — гало, двоение, сухость; острота не отражает качество изображения[^1]. Объективное измерение — мезопическая контрастная чувствительность с засветом — снижена после корнеальной коррекции (Hartmann, Graefe's Archive)[^2].
+
+## Источники
+
+[^1]: Eydelman M., Hilmantel G., Tarver M.E., Hofmeister E.M., et al. *Symptoms and Satisfaction of Patients in the Patient-Reported Outcomes With Laser In Situ Keratomileusis (PROWL) Studies.* **JAMA Ophthalmology**, 2017;135(1):13–22. [PMID: 27893066](https://pubmed.ncbi.nlm.nih.gov/27893066/).
+[^2]: Hartmann L.M., Boemer F., Hillenmayer A., et al. *Mesopic binocular contrast sensitivity under glare conditions after myopic corneal laser refractive surgery.* **Graefe's Archive for Clinical and Experimental Ophthalmology**, 2025;263(10):2945–2953. [PMID: 40580348](https://pubmed.ncbi.nlm.nih.gov/40580348/).

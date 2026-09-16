@@ -139,3 +139,11 @@ aliases:
 - [Через сколько восстанавливается зрение после коррекции](/cherez-skolko-vosstanavlivaetsya-zrenie-posle-lazernoj-korrekcii/)
 - [Сухость глаз после ЛАСИК](/sindrom-suhogo-glaza-posle-lasik/)
 - [Курение после лазерной коррекции](/kurenie-posle-lazernoj-korrekcii-zreniya-riski/)
+
+## Что показывают исследования
+
+Прямых клинических исследований влияния алкоголя на заживление после ЛКЗ в литературе нет. Общие ограничения раннего послеоперационного периода (включая алкоголь) основаны на клиническом обзоре Sahay (Indian Journal of Ophthalmology) о ведении послеоперационного периода[^1] и на общих принципах заживления ран.
+
+## Источники
+
+[^1]: Sahay P., Bafna R.K., Reddy J.C., Vajpayee R.B. *Complications of laser-assisted in situ keratomileusis.* **Indian Journal of Ophthalmology**, 2021;69(7):1658–1669. [PMID: 34146007](https://pubmed.ncbi.nlm.nih.gov/34146007/).

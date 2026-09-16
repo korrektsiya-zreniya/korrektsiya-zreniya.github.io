@@ -137,3 +137,12 @@ aliases:
 ### Вывод
 
 Лазерная коррекция зрения для геймеров и киберспортсменов — **крайне рискованно**. Синдром сухого глаза, гало-эффекты, снижение контрастности делают игру **невозможной** для профессионалов. Если вы геймер — **никогда не делайте ЛКЗ**. Очки или склеральные линзы (если уже сделали операцию) — ваш выбор. Зрение геймера должно быть стабильным, а ЛКЗ дает **колебания**. Рисковать реакцией, контрастом и зрительным ресурсом ради отказа от очков в киберспорте не имеет практического смысла.
+
+## Что показывают исследования
+
+Метаанализ Sambhi (Canadian Journal of Ophthalmology): сухость глаз — самое частое осложнение ЛКЗ, критичное при многочасовой работе за экраном[^1]. В исследовании FDA PROWL (Eydelman, JAMA Ophthalmology) у части пациентов без исходной сухости появились новые симптомы к 6 месяцам[^2].
+
+## Источники
+
+[^1]: Sambhi R.S., Sambhi G.D.S., Mather R., et al. *Dry eye after refractive surgery: a meta-analysis.* **Canadian Journal of Ophthalmology**, 2020;55(2):99–106. [PMID: 31712000](https://pubmed.ncbi.nlm.nih.gov/31712000/).
+[^2]: Eydelman M., Hilmantel G., Tarver M.E., Hofmeister E.M., et al. *Symptoms and Satisfaction of Patients in the Patient-Reported Outcomes With Laser In Situ Keratomileusis (PROWL) Studies.* **JAMA Ophthalmology**, 2017;135(1):13–22. [PMID: 27893066](https://pubmed.ncbi.nlm.nih.gov/27893066/).

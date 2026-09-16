@@ -131,3 +131,12 @@ type: post
 
 > [!CAUTION]
 > Если в процессе плача вы случайно задели или потерли глаз, после чего возникла острая боль, ощущение «песка», резкая светобоязнь или выраженное падение зрения — **немедленно свяжитесь со своим офтальмохирургом**. В случае смещения роговичного лоскута его необходимо расправить и уложить на место в первые часы после травмы для сохранения прозрачности стромы.
+
+## Что показывают исследования
+
+Гистологическое исследование Schmack (Journal of Refractive Surgery) о прочности LASIK-раны (2,4% от стромы через годы) объясняет осторожность с любым механическим воздействием на глаз в раннем периоде — включая сильное трение при плаче[^1]. Требования по ограничениям раннего послеоперационного периода систематизированы в клиническом обзоре Sahay (Indian Journal of Ophthalmology)[^2].
+
+## Источники
+
+[^1]: Schmack I., Dawson D.G., McCarey B.E., Waring G.O. 3rd, et al. *Cohesive tensile strength of human LASIK wounds with histologic, ultrastructural, and clinical correlations.* **Journal of Refractive Surgery**, 2005;21(5):433–445. [PMID: 16209440](https://pubmed.ncbi.nlm.nih.gov/16209440/).
+[^2]: Sahay P., Bafna R.K., Reddy J.C., Vajpayee R.B. *Complications of laser-assisted in situ keratomileusis.* **Indian Journal of Ophthalmology**, 2021;69(7):1658–1669. [PMID: 34146007](https://pubmed.ncbi.nlm.nih.gov/34146007/).

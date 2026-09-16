@@ -166,3 +166,13 @@ aliases:
 ### Вывод
 
 Сварка, химикаты и тяжелое производство — зоны максимального риска после любой лазерной коррекции. Первые 3 месяца контакт со сварочной дугой, пылевыми бурями и агрессивной химией категорически противопоказан. Решаясь на операцию, обязательно сообщите рефракционному хирургу о специфике своей профессии: при риске травм и запыленности предпочтение отдается безлоскутным методикам (ФРК, SMILE). Если же специфика труда связана с постоянными токсическими испарениями и экстремальным излучением, от лазерной коррекции безопаснее отказаться, сохранив очки или подобрав жесткие склеральные контактные линзы.
+
+## Что показывают исследования
+
+Требования профессионального допуска после рефракционной хирургии (включая профессии с риском травмы глаза) разобраны в обзоре Hoppe (Der Ophthalmologe)[^1]. Клиническая серия Xiao (British Journal of Ophthalmology) — 45 поздних травматических осложнений лоскута — подтверждает опасность ударов и пыли в отдалённом периоде[^2]. Прочность LASIK-раны через годы — 2,4% (Schmack, Journal of Refractive Surgery)[^3].
+
+## Источники
+
+[^1]: Hoppe T., Kohnen T. *Eligibility requirements after refractive surgery. Pilots, professional drivers and applicants for the police force.* **Der Ophthalmologe**, 2010;107(10):971–974. [PMID: 20703882](https://pubmed.ncbi.nlm.nih.gov/20703882/).
+[^2]: Xiao J., Jiang C., Zhang M. *When case report became case series: 45 cases of late traumatic flap complications after laser-assisted in situ keratomileusis.* **British Journal of Ophthalmology**, 2014;98(9):1282–1286. [PMID: 24735774](https://pubmed.ncbi.nlm.nih.gov/24735774/).
+[^3]: Schmack I., Dawson D.G., McCarey B.E., Waring G.O. 3rd, et al. *Cohesive tensile strength of human LASIK wounds with histologic, ultrastructural, and clinical correlations.* **Journal of Refractive Surgery**, 2005;21(5):433–445. [PMID: 16209440](https://pubmed.ncbi.nlm.nih.gov/16209440/).

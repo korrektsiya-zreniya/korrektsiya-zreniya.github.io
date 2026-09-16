@@ -226,3 +226,13 @@ aliases:
 - Адаптируйте каждый аспект жизни по одному.
 
 Надежда есть. Но надежда — это не магическое исцеление. Это **решимость сделать жизнь комфортной в новых условиях**.
+
+## Научные данные о последствиях
+
+Обзор Levitt (Molecular Pain) описывает хроническую после-LASIK боль и сухость как персистирующее болевое состояние, влияющее на сон, работу и психическое здоровье — по механизмам, общим с другими хроническими болевыми синдромами[^1]. Редакционная статья Salimi (Journal of Ophthalmic & Vision Research) документирует суициды после рефракционной хирургии[^2]. В исследовании FDA PROWL (Eydelman, JAMA Ophthalmology) до 1,3% пациентов через 12 месяцев оценивали итог как «очень плохое» качество зрения[^3].
+
+## Источники
+
+[^1]: Levitt A.E., Galor A., Weiss J.S., et al. *Chronic dry eye symptoms after LASIK: parallels and lessons to be learned from other persistent pain disorders.* **Molecular Pain**, 2015;11:4. [PMID: 25896684](https://pubmed.ncbi.nlm.nih.gov/25896684/).
+[^2]: Salimi A., Ing E., Nianiaris N. *Suicide and Laser Refractive Surgery.* **Journal of Ophthalmic & Vision Research**, 2020;15(3):432–434. [PMID: 32864076](https://pubmed.ncbi.nlm.nih.gov/32864076/).
+[^3]: Eydelman M., Hilmantel G., Tarver M.E., Hofmeister E.M., et al. *Symptoms and Satisfaction of Patients in the Patient-Reported Outcomes With Laser In Situ Keratomileusis (PROWL) Studies.* **JAMA Ophthalmology**, 2017;135(1):13–22. [PMID: 27893066](https://pubmed.ncbi.nlm.nih.gov/27893066/).

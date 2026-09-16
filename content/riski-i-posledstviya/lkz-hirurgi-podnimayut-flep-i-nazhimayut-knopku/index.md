@@ -361,3 +361,12 @@ aliases:
 - [«Мне предлагали сделать бесплатно, но я отказался»](/oftalmologam-predlagayut-lkz-besplatno-no-oni-ne-delayut/)
 - [Эктазия роговицы после ЛКЗ](/oslozhneniya/ektaziya-rogovicy-posle-lazernoj-korrekczii-zreniya/)
 - [Противопоказания к лазерной коррекции зрения](/protivopokazaniya-k-lazernoj-korrekcii-zreniya/)
+
+## Что показывают исследования
+
+Систематический обзор Butt (Journal of Cataract and Refractive Surgery) по частоте фемтосекундных осложнений лоскута и клинический обзор Sahay (Indian Journal of Ophthalmology) фиксируют: исход операции критически зависит от хирурга и аппаратуры, а не только от «технологии»[^1]. Влияние опыта хирурга на частоту осложнений — общий принцип микрохирургии, подтверждённый анализами кривых обучения в катарактальной хирургии (Tabuchi, Scientific Reports)[^2].
+
+## Источники
+
+[^1]: Sahay P., Bafna R.K., Reddy J.C., Vajpayee R.B. *Complications of laser-assisted in situ keratomileusis.* **Indian Journal of Ophthalmology**, 2021;69(7):1658–1669. [PMID: 34146007](https://pubmed.ncbi.nlm.nih.gov/34146007/).
+[^2]: Tabuchi H., Yamauchi T., et al. *Four learning phases in cataract surgery revealed by complication rates among novice surgeons.* **Scientific Reports**, 2026. [PMID: 41605966](https://pubmed.ncbi.nlm.nih.gov/41605966/).

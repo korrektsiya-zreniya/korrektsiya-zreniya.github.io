@@ -103,3 +103,13 @@ aliases:
 
 - [Диффузный ламеллярный кератит (ДЛК) после LASIK](/diffuznyj-lamellyarnyj-keratit-dlk/) — синдром песков Сахары: стадии, счёт на сутки, отложенные формы через годы
 </div>
+
+## Что показывают исследования
+
+Клиническая серия Xiao (British Journal of Ophthalmology) — 45 поздних травматических осложнений лоскута после LASIK: смещения, отрывы, потеря ткани — с исходами от полного восстановления до пересадки[^1]. Гистологическая база уязвимости: 2,4% прочности раны через годы после операции (Schmack, Journal of Refractive Surgery)[^2]. Отдалённые случаи через 16–24 года описаны в клинических наблюдениях Pereira (Cornea) и Zhang (American Journal of Ophthalmology Case Reports)[^3].
+
+## Источники
+
+[^1]: Xiao J., Jiang C., Zhang M. *When case report became case series: 45 cases of late traumatic flap complications after laser-assisted in situ keratomileusis.* **British Journal of Ophthalmology**, 2014;98(9):1282–1286. [PMID: 24735774](https://pubmed.ncbi.nlm.nih.gov/24735774/).
+[^2]: Schmack I., Dawson D.G., McCarey B.E., Waring G.O. 3rd, et al. *Cohesive tensile strength of human LASIK wounds with histologic, ultrastructural, and clinical correlations.* **Journal of Refractive Surgery**, 2005;21(5):433–445. [PMID: 16209440](https://pubmed.ncbi.nlm.nih.gov/16209440/).
+[^3]: Pereira C.da R., Narvaez J., King J.A., et al. *Late-onset traumatic dislocation with central tissue loss of laser in situ keratomileusis flap.* **Cornea**, 2006;25(9):1107–1110. [PMID: 17133066](https://pubmed.ncbi.nlm.nih.gov/17133066/).

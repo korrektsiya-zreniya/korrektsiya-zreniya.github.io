@@ -57,3 +57,12 @@ aliases:
 - **Желтые очки:** Блокировка синего спектра может немного снизить раздражение.
 
 **Вывод:** Если вы программист и ваше зрение позволяет работать в очках или линзах — **бегите от лазерного хирурга**. Риск потерять работоспособность ради «красоты» без очков в вашей профессии неоправданно велик.
+
+## Что показывают исследования
+
+Метаанализ Sambhi (Canadian Journal of Ophthalmology) фиксирует частоту синдрома сухого глаза после рефракционной хирургии — главный риск при постоянной работе за монитором[^1]. Мультицентровое исследование FDA PROWL (Eydelman, JAMA Ophthalmology) документирует новые симптомы сухости и визуальные артефакты у ранее здоровых пациентов[^2].
+
+## Источники
+
+[^1]: Sambhi R.S., Sambhi G.D.S., Mather R., et al. *Dry eye after refractive surgery: a meta-analysis.* **Canadian Journal of Ophthalmology**, 2020;55(2):99–106. [PMID: 31712000](https://pubmed.ncbi.nlm.nih.gov/31712000/).
+[^2]: Eydelman M., Hilmantel G., Tarver M.E., Hofmeister E.M., et al. *Symptoms and Satisfaction of Patients in the Patient-Reported Outcomes With Laser In Situ Keratomileusis (PROWL) Studies.* **JAMA Ophthalmology**, 2017;135(1):13–22. [PMID: 27893066](https://pubmed.ncbi.nlm.nih.gov/27893066/).

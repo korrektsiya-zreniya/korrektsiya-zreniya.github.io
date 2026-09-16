@@ -124,3 +124,13 @@ slug: sport-posle-lazernoj-korrekcii-zreniya-ogranicheniya
 Гражданский паспорт, заграничный паспорт или вид на жительство менять не требуется: законодательство не регламентирует наличие или отсутствие очков на фото как изменение биометрических данных лица. 
 
 Однако вопрос актуален для водителей. Если в водительском удостоверении в 14-й графе проставлена специальная медицинская отметка `GCL` (Glasses or Contact Lenses — вождение только в очках или контактных линзах), после лазерной коррекции вы обязаны пройти новую водительскую медкомиссию. С полученным заключением врача нужно обратиться в отделение ГИБДД и переоформить водительские права, чтобы снять эту отметку. В противном случае инспектор имеет формальное право выписать штраф за нарушение условий действия водительского удостоверения.
+
+## Что показывают исследования
+
+Клиническая серия Xiao (British Journal of Ophthalmology) включает травматические дислокации лоскута при занятиях спортом и играх с мячом — через месяцы и годы после LASIK[^1]. Прочность LASIK-раны через годы — 2,4% от исходной стромы (гистологическое исследование Schmack, Journal of Refractive Surgery)[^2]. Требования по допуску к профессиям с риском травмы глаза после рефракционной хирургии систематизированы в обзоре Hoppe (Der Ophthalmologe)[^3].
+
+## Источники
+
+[^1]: Xiao J., Jiang C., Zhang M. *When case report became case series: 45 cases of late traumatic flap complications after laser-assisted in situ keratomileusis.* **British Journal of Ophthalmology**, 2014;98(9):1282–1286. [PMID: 24735774](https://pubmed.ncbi.nlm.nih.gov/24735774/).
+[^2]: Schmack I., Dawson D.G., McCarey B.E., Waring G.O. 3rd, et al. *Cohesive tensile strength of human LASIK wounds with histologic, ultrastructural, and clinical correlations.* **Journal of Refractive Surgery**, 2005;21(5):433–445. [PMID: 16209440](https://pubmed.ncbi.nlm.nih.gov/16209440/).
+[^3]: Hoppe T., Kohnen T. *Eligibility requirements after refractive surgery. Pilots, professional drivers and applicants for the police force.* **Der Ophthalmologe**, 2010;107(10):971–974. [PMID: 20703882](https://pubmed.ncbi.nlm.nih.gov/20703882/).

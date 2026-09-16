@@ -59,3 +59,13 @@ aliases:
 3.  Риск потерять качество зрения из-за ошибок в расчетах или пропущенной глаукомы у вас будет значительно выше.
 
 **Помните:** Лазерная коррекция — это кредит у собственного здоровья. Вы забираете отличное зрение сейчас, но в старости этот кредит придется возвращать с процентами.
+
+## Что показывают исследования
+
+Клинический случай Zhang (American Journal of Ophthalmology Case Reports): травматическая дислокация лоскута с врастанием эпителия через **24 года** после LASIK[^1]. Билатеральная нетравматическая дислокация через 20 лет — клиническое наблюдение Ren (BMC Ophthalmology)[^2]. Систематические данные об эктазии как отложенном осложнении — в обзоре Moshirfar (Ophthalmology and Therapy)[^3].
+
+## Источники
+
+[^1]: Zhang X., Wang H., Gao X., Li W. *Late-onset traumatic corneal flap dislocation and secondary epithelial ingrowth 24 years after LASIK.* **American Journal of Ophthalmology Case Reports**, 2024;36:102180. [PMID: 39429624](https://pubmed.ncbi.nlm.nih.gov/39429624/).
+[^2]: Ren D., Xie X., Wang X., Guo X. *Non-traumatic bilateral corneal flap dislocation 20 years after LASIK.* **BMC Ophthalmology**, 2025;25(1):608. [PMID: 41168723](https://pubmed.ncbi.nlm.nih.gov/41168723/).
+[^3]: Moshirfar M., Tukan A.N., Bundogji N., Liu H.Y., et al. *Ectasia After Corneal Refractive Surgery: A Systematic Review.* **Ophthalmology and Therapy**, 2021;10(4):753–776. [PMID: 34417707](https://pubmed.ncbi.nlm.nih.gov/34417707/).

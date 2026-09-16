@@ -100,3 +100,12 @@ slug: tuman-v-glazah-posle-lazernoj-korrekcii-zreniya
 > Почему после лазерной коррекции зрения стоит туман? Потому что естественная биомеханика и идеальная оптическая однородность роговицы были нарушены хирургическим вмешательством.
 
 Если подтвержден тяжелый синдром сухого глаза, стандартные капли из аптеки малоэффективны — требуется подключение гелевых форм без консервантов, противовоспалительной терапии (циклоспорин) и окклюзии слезных точек. При выраженных аберрациях и стойких иррегулярностях стромы медикаменты бессильны. В этих случаях единственным способом вернуть четкое и контрастное зрение без тумана остаются индивидуальные **[склеральные жесткие линзы](/mozhno-li-nosit-linzy-posle-lazernoj-korrekcii/)**, которые изолируют деформированную поверхность роговицы оптической жидкой линзой. Обычные мягкие контактные линзы или стандартные очки убрать такую световую диффузию не способны.
+
+## Что показывают исследования
+
+Дифференциальный диагноз «тумана» после коррекции включает давление-индуцированный стромальный кератит (PISK) и синдром интерфейсной жидкости — клинический обзор Tello (International Ophthalmology Clinics) описывает эти состояния и их маскировку под DLK[^1]. Отложенный PISK — клинический случай Vera-Duarte (American Journal of Ophthalmology Case Reports)[^2].
+
+## Источники
+
+[^1]: Tello A., Galvis V., Mendoza B.F., et al. *LASIK Interface Complications: Pressure-induced Stromal Keratitis (PISK), Interface Fluid Syndrome (IFS) and Pressure-induced Stromal Keratitis.* **International Ophthalmology Clinics**, 2016;56(3):185–187. [PMID: 27257731](https://pubmed.ncbi.nlm.nih.gov/27257731/).
+[^2]: Vera-Duarte G.R., Guerrero-Becerril J., et al. *Delayed-onset pressure-induced interlamellar stromal keratitis (PISK) and interface elevation.* **American Journal of Ophthalmology Case Reports**, 2023. [PMID: 38161519](https://pubmed.ncbi.nlm.nih.gov/38161519/).

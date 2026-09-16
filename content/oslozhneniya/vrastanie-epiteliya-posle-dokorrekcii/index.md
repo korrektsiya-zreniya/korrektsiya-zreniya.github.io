@@ -126,3 +126,12 @@ A: Постепенное ухудшение зрения, появление н
 **Помните:** каждое повторное вмешательство на лоскуте повышает риск осложнений. Иногда лучше смириться с небольшим остаточным минусом, чем войти в замкнутый круг чисток и рецидивов.
 
 Читайте также: [Хейз после ФРК](/haze-posle-lazernoj-korrekczii) | [Осложнения LASIK](/femto-lasik-oslozhneniya) | [Повторная коррекция](/povtornaya-lazernaya-korrekcziya-dokorrekcziya)
+
+## Что показывают исследования
+
+Риски докоррекции LASIK (подъём лоскута против поверхностной абляции) систематизированы в клиническом сравнении Chan (Journal of Refractive Surgery): подъём лоскута повышает риск врастания эпителия[^1]. Частота и ведение эпителиальных осложнений после LASIK-докоррекции разобраны в исследовании Moshirfar (Journal of Clinical Medicine)[^2].
+
+## Источники
+
+[^1]: Chan C., Lawless M., Sutton G., et al. *Re-treatment in LASIK: To Flap Lift or Perform Surface Ablation.* **Journal of Refractive Surgery**, 2020;36(1):6–11. [PMID: 31917845](https://pubmed.ncbi.nlm.nih.gov/31917845/).
+[^2]: Moshirfar M., Basharat N.F., Bundogji N., et al. *Laser-Assisted In Situ Keratomileusis (LASIK) Enhancement for Residual Refractive Error after Primary LASIK.* **Journal of Clinical Medicine**, 2022;11(16):4736. [PMID: 36013070](https://pubmed.ncbi.nlm.nih.gov/36013070/).

@@ -92,3 +92,13 @@ slug: keratit-i-infekciya-posle-lazernoj-korrekcii
 - **Правило «золотого часа»:** При появлении покраснения, помутнения взора, резких болевых ощущений или отделяемого нужно показаться оперировавшему хирургу или в неотложный офтальмологический стационар в день появления жалоб.
 
 _Инфекционные осложнения — один из самых опасных пунктов в перечне того, чем опасны рефракционные вмешательства. Ознакомьтесь с материалом [риски лазерной коррекции зрения: полный список осложнений](/oslozhneniya/riski-lazernoj-korrekcii-zreniya-polnyj-spisok-oslozhnenij/), чтобы понимать все скрытые аспекты операции до того, как лечь под лазер._
+
+## Что показывают исследования
+
+Частота инфекционных кератитов после LASIK и поверхностной абляции при профилактике моксифлоксацином/тобрамицином проанализирована в клиническом исследовании Ortega-Usobiaga (Journal of Cataract and Refractive Surgery)[^1]. Данные о частоте и факторах риска — Schallhorn (Journal of Cataract and Refractive Surgery)[^2]; поздние микробные кератиты — серия Garcerant (Journal of Cataract and Refractive Surgery)[^3].
+
+## Источники
+
+[^1]: Ortega-Usobiaga J., Llovet-Osuna F., Djodeyre M.R., et al. *Incidence of corneal infections after laser in situ keratomileusis and surface ablation when moxifloxacin and tobramycin are used as postoperative treatment.* **Journal of Cataract and Refractive Surgery**, 2015;41(6):1210–1216. [PMID: 26096523](https://pubmed.ncbi.nlm.nih.gov/26096523/).
+[^2]: Schallhorn J.M., Schallhorn S.C., Hettinger K., Hannan S. *Infectious keratitis after laser vision correction: Incidence and risk factors.* **Journal of Cataract and Refractive Surgery**, 2017;43(4):473–479. [PMID: 28532931](https://pubmed.ncbi.nlm.nih.gov/28532931/).
+[^3]: Garcerant D., Cabrera-Aguas M., et al. *Late onset of microbial keratitis after laser in situ keratomileusis surgery: case series.* **Journal of Cataract and Refractive Surgery**, 2021. [PMID: 34292889](https://pubmed.ncbi.nlm.nih.gov/34292889/).

@@ -170,3 +170,13 @@ aliases:
 
 - [Стоит ли делать лазерную коррекцию зрения](/stoit-li-delat-lazernuyu-korrekcii-zreniya/)
 </div>
+
+## Что показывают исследования
+
+Мультицентровое исследование FDA PROWL-1/PROWL-2 (Eydelman, JAMA Ophthalmology) — ключевые пациент-репортируемые данные о частоте новых симптомов после LASIK[^1]. Метаанализ Sambhi (Canadian Journal of Ophthalmology) по сухому глазу[^2]; систематический обзор Moshirfar (Ophthalmology and Therapy) по эктазии[^3].
+
+## Источники
+
+[^1]: Eydelman M., Hilmantel G., Tarver M.E., Hofmeister E.M., et al. *Symptoms and Satisfaction of Patients in the Patient-Reported Outcomes With Laser In Situ Keratomileusis (PROWL) Studies.* **JAMA Ophthalmology**, 2017;135(1):13–22. [PMID: 27893066](https://pubmed.ncbi.nlm.nih.gov/27893066/).
+[^2]: Sambhi R.S., Sambhi G.D.S., Mather R., et al. *Dry eye after refractive surgery: a meta-analysis.* **Canadian Journal of Ophthalmology**, 2020;55(2):99–106. [PMID: 31712000](https://pubmed.ncbi.nlm.nih.gov/31712000/).
+[^3]: Moshirfar M., Tukan A.N., Bundogji N., Liu H.Y., et al. *Ectasia After Corneal Refractive Surgery: A Systematic Review.* **Ophthalmology and Therapy**, 2021;10(4):753–776. [PMID: 34417707](https://pubmed.ncbi.nlm.nih.gov/34417707/).

@@ -267,3 +267,12 @@ PTK — это «лазерная шлифовка» поверхности ро
 4. **Склеральные линзы — страховочный вариант.** Даже если хирургия невозможна или рискованна, склеральные линзы нейтрализуют подавляющее большинство бликов.
 
 И главное: общайтесь с теми, кто прошёл через то же самое. В [@lasik_chat](https://t.me/lasik_chat) сотни людей делятся опытом, врачи-участники консультируют по методикам. Мы не продаём операции — мы помогаем разобраться в последствиях.
+
+## Что показывают исследования
+
+Складки и смещение лоскута как причина бликов и снижения качества зрения — клиническое исследование Steinert (Ophthalmology) по фототерапевтической кератэктомии при стриях[^1] и клинический случай Morgado (Journal of Cataract and Refractive Surgery) о позднем ведении[^2].
+
+## Источники
+
+[^1]: Steinert R.F., Ashrafzadeh A., Hersh P.S. *Results of phototherapeutic keratectomy in the management of flap striae after LASIK.* **Ophthalmology**, 2004;111(4):740–746. [PMID: 15051207](https://pubmed.ncbi.nlm.nih.gov/15051207/).
+[^2]: Morgado C.R., Santhiago M.R., Steigleman W.A., et al. *Late approach for LASIK flap striae.* **Journal of Cataract and Refractive Surgery**, 2023;49(12):1285–1289. [PMID: 37982777](https://pubmed.ncbi.nlm.nih.gov/37982777/).

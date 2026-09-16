@@ -114,3 +114,11 @@ aliases:
 - [Откат зрения после лазерной коррекции](/otkat-zreniya-posle-lazernoj-korrekcii/)
 Дополнительный материал: [правда о рисках и последствиях ЛКЗ глазами практикующего офтальмолога](/riski-i-posledstviya/oftalmolog-rasskazyvaet-pravdu-o-riskah-i-posledstviyah-lazernoj-korrekczii-zreniya/).
 
+## Что показывают исследования
+
+Долгосрочные исследования рефракционных исходов LASIK фиксируют прогрессирующий миопический регресс, зависящий от степени исходной миопии и толщины стромы: клиническое исследование Zhang (BMC Ophthalmology)[^1], обзор Taneri (Der Ophthalmologe) по отдалённым результатам PRK/LASIK/SMILE[^2].
+
+## Источники
+
+[^1]: Zhang Z., Xiang L.X., Wu Y., et al. *Factors affecting long-term myopic regression after corneal refractive surgery for civilian pilots in southwest China.* **BMC Ophthalmology**, 2024;24(1):145. [PMID: 38561680](https://pubmed.ncbi.nlm.nih.gov/38561680/).
+[^2]: Taneri S., Knepper J., Rost A. *Long-term outcomes of PRK, LASIK and SMILE.* **Der Ophthalmologe**, 2022;119(2):163–169. [PMID: 34241701](https://pubmed.ncbi.nlm.nih.gov/34241701/).

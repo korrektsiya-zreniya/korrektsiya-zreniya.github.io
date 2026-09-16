@@ -136,3 +136,12 @@ slug: dvoenie-posle-frk-prk
 - [Двоение после SMILE / SMILE PRO](/smile-posledstviya-i-oslozhneniya/)
 - [Двоение и засветы днём после ЛКЗ](/dvoenie-i-zasvety-dnem-posle-lkz/)
 - [Гостинг и двоение после LASIK](/ghosting-dvoenie-posle-lasik/)
+
+## Что показывают исследования
+
+Корнеальный хейз и нерегулярное заживление после PRK — причина оптических искажений: обзор Wu (Current Opinion in Ophthalmology) по астигматизму и аберрациям[^1]. Контрастная чувствительность в мезопических условиях после корнеальной лазерной коррекции — Hartmann (Graefe's Archive)[^2].
+
+## Источники
+
+[^1]: Wu H.K. *Astigmatism and LASIK.* **Current Opinion in Ophthalmology**, 2002;13(4):250–255. [PMID: 12165710](https://pubmed.ncbi.nlm.nih.gov/12165710/).
+[^2]: Hartmann L.M., Boemer F., Hillenmayer A., et al. *Mesopic binocular contrast sensitivity under glare conditions after myopic corneal laser refractive surgery.* **Graefe's Archive for Clinical and Experimental Ophthalmology**, 2025;263(10):2945–2953. [PMID: 40580348](https://pubmed.ncbi.nlm.nih.gov/40580348/).

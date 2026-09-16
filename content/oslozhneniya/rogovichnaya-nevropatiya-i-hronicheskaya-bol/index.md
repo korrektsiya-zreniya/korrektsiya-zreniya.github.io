@@ -89,3 +89,12 @@ aliases:
 
 - [Роговичная невралгия: фантомная боль после LASIK](/rogovichnaya-nevralgiya-posle-lasik/) — механизмы, факторы риска (фибромиалгия!), диагностика конфокалией и лечение нейропатической боли
 </div>
+
+## Что показывают исследования
+
+Клиническое исследование Vázquez (American Journal of Ophthalmology) выявило изменения чувствительности роговицы и аномалии нервного сплетения у пациентов с хронической нейропатической болью и сухостью после рефракционной хирургии[^1]. Габапентин при предполагаемой нейропатической глазной боли — клиническое наблюдение Michael (American Journal of Ophthalmology Case Reports)[^2].
+
+## Источники
+
+[^1]: Vázquez A., Blanco-Vázquez M., Martínez-Plaza E., et al. *Corneal Sensory Changes and Nerve Plexus Abnormalities in Chronic Neuropathic Ocular Pain and Dry Eye Postrefractive Surgery.* **American Journal of Ophthalmology**, 2025;276:170–185. [PMID: 40252945](https://pubmed.ncbi.nlm.nih.gov/40252945/).
+[^2]: Michael R., Jeffers J.V., Messenger W., et al. *Gabapentin for presumed neuropathic ocular pain.* **American Journal of Ophthalmology Case Reports**, 2020;19:100836. [PMID: 32760852](https://pubmed.ncbi.nlm.nih.gov/32760852/).

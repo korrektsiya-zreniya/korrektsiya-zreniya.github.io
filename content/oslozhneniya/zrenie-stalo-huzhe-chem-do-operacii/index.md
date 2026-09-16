@@ -118,3 +118,12 @@ keywords:
 - [Регресс через 5 лет после ЛКЗ](/regress-cherez-5-let-posle-lkz/)
 - [Двоение после лазерной коррекции](/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii/)
 - [Сделал коррекцию — зрение снова упало: в чём ошиблись врачи](/zrenie-snova-upalo-posle-lkz/)
+
+## Что показывают исследования
+
+В исследовании FDA PROWL (Eydelman, JAMA Ophthalmology) часть пациентов сообщала об ухудшении качества зрения несмотря на формально хорошую остроту — несоответствие между таблицей и реальным видением задокументировано[^1]. Потеря корригированной остроты зрения — признанный критерий тяжёлого осложнения в систематических обзорах LASIK (Sahay, Indian Journal of Ophthalmology)[^2].
+
+## Источники
+
+[^1]: Eydelman M., Hilmantel G., Tarver M.E., Hofmeister E.M., et al. *Symptoms and Satisfaction of Patients in the Patient-Reported Outcomes With Laser In Situ Keratomileusis (PROWL) Studies.* **JAMA Ophthalmology**, 2017;135(1):13–22. [PMID: 27893066](https://pubmed.ncbi.nlm.nih.gov/27893066/).
+[^2]: Sahay P., Bafna R.K., Reddy J.C., Vajpayee R.B. *Complications of laser-assisted in situ keratomileusis.* **Indian Journal of Ophthalmology**, 2021;69(7):1658–1669. [PMID: 34146007](https://pubmed.ncbi.nlm.nih.gov/34146007/).

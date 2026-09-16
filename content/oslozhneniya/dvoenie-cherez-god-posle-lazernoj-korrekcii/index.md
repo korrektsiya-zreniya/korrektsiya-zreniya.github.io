@@ -148,3 +148,12 @@ aliases:
 **Важно по теме:**
 - [Двоение через год после ЛКЗ](/dvoenie-cherez-god-posle-lazernoj-korrekcii/)
 - [Двоение в глазах после лазерной коррекции зрения: диплопия и гостинг](/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii/)
+
+## Что показывают исследования
+
+Нерегулярный астигматизм и высокие аберрации после LASIK — признанная причина монокулярного двоения и полиопии: обзор Wu (Current Opinion in Ophthalmology) описывает оптические механизмы[^1]. Коррекция нерегулярной роговицы склеральными линзами улучшает качество зрения при пост-LASIK аберрациях — клиническое исследование Porcar (Eye and Contact Lens)[^2].
+
+## Источники
+
+[^1]: Wu H.K. *Astigmatism and LASIK.* **Current Opinion in Ophthalmology**, 2002;13(4):250–255. [PMID: 12165710](https://pubmed.ncbi.nlm.nih.gov/12165710/).
+[^2]: Porcar E., España E., Montalt J.C. *Post-LASIK Visual Quality With a Corneoscleral Contact Lens to Treat Irregular Corneas.* **Eye and Contact Lens**, 2017;43(1):46–50. [PMID: 26709983](https://pubmed.ncbi.nlm.nih.gov/26709983/).

@@ -80,3 +80,12 @@ weight: 10
 
 > [!IMPORTANT]
 > Лазерная коррекция — это не косметическая процедура, а серьезное вмешательство в иннервацию самого чувствительного органа вашего тела. Подумайте дважды, готовы ли вы к риску 1 к 10 оказаться в аду вечного жжения.
+
+## Что показывают исследования
+
+Обзор Levitt (Molecular Pain) описал хроническую послеоперационную сухость и боль после LASIK как персистирующее болевое состояние с нейропатическим компонентом — по аналогии с другими хроническими болевыми синдромами[^1]. Долгосрочное наблюдение Garcia-Gonzalez (Journal of Cataract and Refractive Surgery) зафиксировало неполное восстановление суббазальных нервных сплетений роговицы через годы после LASIK — нейроанатомическая основа хронической боли[^2].
+
+## Источники
+
+[^1]: Levitt A.E., Galor A., Weiss J.S., et al. *Chronic dry eye symptoms after LASIK: parallels and lessons to be learned from other persistent pain disorders.* **Molecular Pain**, 2015;11:4. [PMID: 25896684](https://pubmed.ncbi.nlm.nih.gov/25896684/).
+[^2]: Garcia-Gonzalez M., Cañadas P., Gros-Otero J., Rodriguez-Perez I. *Long-term corneal subbasal nerve plexus regeneration after laser in situ keratomileusis.* **Journal of Cataract and Refractive Surgery**, 2019;45(7):966–971. [PMID: 31029474](https://pubmed.ncbi.nlm.nih.gov/31029474/).

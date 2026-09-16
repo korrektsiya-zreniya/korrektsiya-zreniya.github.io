@@ -55,3 +55,12 @@ aliases:
 ## Вердикт
 
 Попадание волосинки под флэп — это не повод для паники, но повод для немедленной ревизии лоскута. Попытки «проморгаться» или закапать капли дома бесполезны: инородное тело находится **внутри** ткани глаза, и достать его может только хирург.
+
+## Что показывают исследования
+
+Клинический обзор Moshirfar (Cureus) систематизировал данные по эпителиальным и интраоперационным осложнениям LASIK, включая инородные тела интерфейса и врастание эпителия[^1]. Внутриоперационные осложнения лоскута при FemtoLASIK регистрируются и в проспективных наблюдениях — клиническое исследование Tăbăcaru (Experimental and Therapeutic Medicine) описало спектр интраоперационных проблем при использовании фемтосекундного лазера VisuMax[^2].
+
+## Источники
+
+[^1]: Moshirfar M., Santos J.M., Wang Q., et al. *A Literature Review of the Incidence, Management, and Prognosis of Corneal Epithelial-Related Complications After LASIK.* **Cureus**, 2023;15(8):e43926. [PMID: 37614825](https://pubmed.ncbi.nlm.nih.gov/37614825/).
+[^2]: Tăbăcaru B., Stanca S., Mocanu V. *Intraoperative flap-related complications in FemtoLASIK surgeries performed with Visumax® femtosecond laser: clinical study.* **Experimental and Therapeutic Medicine**, 2020;20(3):2529–2535. [PMID: 32765745](https://pubmed.ncbi.nlm.nih.gov/32765745/).

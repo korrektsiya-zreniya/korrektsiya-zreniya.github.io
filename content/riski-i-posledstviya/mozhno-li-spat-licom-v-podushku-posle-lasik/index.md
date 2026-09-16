@@ -139,3 +139,13 @@ aliases:
 
 > [!CAUTION]
 > Если после сна вы заметили резкое ухудшение зрения, чувство инородного тела, слезотечение или светобоязнь — **не ждите «само пройдёт»**. Снимите с глаз всё, закройте веко стерильной повязкой и вызовите скорую или такси до ближайшей глазной травматологии. У вас есть 4–6 часов, чтобы спасти лоскут.
+
+## Что показывают исследования
+
+Гистологическое исследование Schmack (Journal of Refractive Surgery) объясняет механизм риска: в первые недели после LASIK рана лоскута сохраняет лишь около 2,4% прочности стромы, поэтому давление подушки и трение глаз представляют реальную угрозу смещения[^1]. Клинические наблюдения травматических дислокаций при минимальных воздействиях приведены в серии Xiao (British Journal of Ophthalmology)[^2] и в клиническом случае Tsai (International Medical Case Reports Journal)[^3].
+
+## Источники
+
+[^1]: Schmack I., Dawson D.G., McCarey B.E., Waring G.O. 3rd, et al. *Cohesive tensile strength of human LASIK wounds with histologic, ultrastructural, and clinical correlations.* **Journal of Refractive Surgery**, 2005;21(5):433–445. [PMID: 16209440](https://pubmed.ncbi.nlm.nih.gov/16209440/).
+[^2]: Xiao J., Jiang C., Zhang M. *When case report became case series: 45 cases of late traumatic flap complications after laser-assisted in situ keratomileusis.* **British Journal of Ophthalmology**, 2014;98(9):1282–1286. [PMID: 24735774](https://pubmed.ncbi.nlm.nih.gov/24735774/).
+[^3]: Tsai T.H., Peng K.L., Lin C.J. *Traumatic corneal flap displacement after laser in situ keratomileusis (LASIK).* **International Medical Case Reports Journal**, 2017;10:143–148. [PMID: 28458585](https://pubmed.ncbi.nlm.nih.gov/28458585/).

@@ -53,3 +53,12 @@ aliases:
 Если вы занимаетесь контактными единоборствами, боксом, любите экстремальный отдых или ваша работа связана с риском травм лица — **LASIK вам противопоказан**. Ваш выбор — PRK или SMILE, где нет риска смещения лоскута, потому что самого лоскута не существует.
 
 **Помните:** Вы — обладатель «хрустального» глаза на всю оставшуюся жизнь. Берегите лицо.
+
+## Что показывают исследования
+
+Гистологическое исследование Schmack (Journal of Refractive Surgery) зафиксировало сохранение лишь 2,4% прочности LASIK-раны спустя годы после операции — через полгода лоскут удерживается преимущественно эпителием по краю разреза[^1]. Клинические случаи поздних дислокаций систематизированы в серии Xiao (British Journal of Ophthalmology)[^2].
+
+## Источники
+
+[^1]: Schmack I., Dawson D.G., McCarey B.E., Waring G.O. 3rd, et al. *Cohesive tensile strength of human LASIK wounds with histologic, ultrastructural, and clinical correlations.* **Journal of Refractive Surgery**, 2005;21(5):433–445. [PMID: 16209440](https://pubmed.ncbi.nlm.nih.gov/16209440/).
+[^2]: Xiao J., Jiang C., Zhang M. *When case report became case series: 45 cases of late traumatic flap complications after laser-assisted in situ keratomileusis.* **British Journal of Ophthalmology**, 2014;98(9):1282–1286. [PMID: 24735774](https://pubmed.ncbi.nlm.nih.gov/24735774/).

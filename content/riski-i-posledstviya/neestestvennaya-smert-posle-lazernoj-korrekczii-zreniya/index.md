@@ -324,3 +324,12 @@ FDA MAUDE содержит отчёты, включающие codes «Suicidal I
 - [Почему офтальмологи сами не делают себе ЛКЗ](/pochemu-oftalmologi-ne-delayut-lkz/)
 - [Психология после ЛКЗ: тревожность, панические атаки, депрессия](/psihologiya-posle-lkz/)
 - [Необратимость лазерной коррекции](/neobratimost-lazernoj-korrekczii-zreniya/)
+
+## Научные данные о психологических последствиях
+
+Редакционная статья Salimi (Journal of Ophthalmic & Vision Research) прямо рассматривает суициды после лазерной рефракционной хирургии как проблему, требующую признания в профессиональной среде[^1]. Клинический обзор Levitt (Molecular Pain) описывает механизм: хроническая нейропатическая боль и сухость после LASIK формируют персистирующий болевой синдром, ассоциированный с депрессией и снижением качества жизни[^2].
+
+## Источники
+
+[^1]: Salimi A., Ing E., Nianiaris N. *Suicide and Laser Refractive Surgery.* **Journal of Ophthalmic & Vision Research**, 2020;15(3):432–434. [PMID: 32864076](https://pubmed.ncbi.nlm.nih.gov/32864076/).
+[^2]: Levitt A.E., Galor A., Weiss J.S., et al. *Chronic dry eye symptoms after LASIK: parallels and lessons to be learned from other persistent pain disorders.* **Molecular Pain**, 2015;11:4. [PMID: 25896684](https://pubmed.ncbi.nlm.nih.gov/25896684/).

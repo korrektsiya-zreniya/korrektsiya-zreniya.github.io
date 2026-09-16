@@ -241,3 +241,13 @@ Flap loss — самая тяжёлая форма осложнения. Лос�
 - Пожизненная зависимость от склеральных линз или пересадка роговицы
 
 **LASIK — единственная в своём роде операция**, которая делает глаз уязвимым навсегда. Flap loss — не «страшилка», а задокументированный риск, который реализуется каждый год у тысяч пациентов по всему миру. Прежде чем соглашаться на лазерную коррекцию с формированием лоскута, спросите себя: готовы ли вы жить с глазом, который никогда не заживёт по-настоящему?
+
+## Что показывают исследования
+
+Клиническая серия Xiao (British Journal of Ophthalmology) — 45 случаев поздних травматических осложнений лоскута — показывает: полная потеря лоскута после бытовой травмы возможна через годы после операции, а результат восстановления зависит от сроков обращения[^1]. Клинический случай Pereira (Cornea) — поздняя травматическая дислокация с потерей центральной ткани лоскута[^2]; оценка прочности раны LASIK в исследовании Schmack (Journal of Refractive Surgery) объясняет, почему лоскут так уязвим спустя годы[^3].
+
+## Источники
+
+[^1]: Xiao J., Jiang C., Zhang M. *When case report became case series: 45 cases of late traumatic flap complications after laser-assisted in situ keratomileusis.* **British Journal of Ophthalmology**, 2014;98(9):1282–1286. [PMID: 24735774](https://pubmed.ncbi.nlm.nih.gov/24735774/).
+[^2]: Pereira C.da R., Narvaez J., King J.A., et al. *Late-onset traumatic dislocation with central tissue loss of laser in situ keratomileusis flap.* **Cornea**, 2006;25(9):1107–1110. [PMID: 17133066](https://pubmed.ncbi.nlm.nih.gov/17133066/).
+[^3]: Schmack I., Dawson D.G., McCarey B.E., Waring G.O. 3rd, et al. *Cohesive tensile strength of human LASIK wounds with histologic, ultrastructural, and clinical correlations.* **Journal of Refractive Surgery**, 2005;21(5):433–445. [PMID: 16209440](https://pubmed.ncbi.nlm.nih.gov/16209440/).

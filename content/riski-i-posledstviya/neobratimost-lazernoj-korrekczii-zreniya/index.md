@@ -71,3 +71,12 @@ weight: 18
 - [Эктазия роговицы после LASIK](/ektaziya-rogovicy-posle-lasik/)
 
 > 👓 **Главные свидетели необратимости — сами хирурги:** [почему офтальмологи не делают ЛКЗ себе](/pochemu-oftalmologi-ne-delayut-lkz/).
+
+## Что показывают исследования
+
+Гистологическое исследование Schmack (Journal of Refractive Surgery) на человеческих роговицах показало: рана LASIK-лоскута спустя годы сохраняет лишь 2,4% исходной прочности стромы — удалённая ткань и рассечённые коллагеновые пластины не восстанавливаются[^1]. Биомеханическая модель Reinstein (Journal of Refractive Surgery) количественно оценила необратимое снижение прочности роговицы после LASIK относительно ФРК[^2].
+
+## Источники
+
+[^1]: Schmack I., Dawson D.G., McCarey B.E., Waring G.O. 3rd, et al. *Cohesive tensile strength of human LASIK wounds with histologic, ultrastructural, and clinical correlations.* **Journal of Refractive Surgery**, 2005;21(5):433–445. [PMID: 16209440](https://pubmed.ncbi.nlm.nih.gov/16209440/).
+[^2]: Reinstein D.Z., Archer T.J., Gobbe M. *Mathematical model to compare the relative tensile strength of the cornea after PRK, LASIK, and small incision lenticule extraction.* **Journal of Refractive Surgery**, 2013;29(6):352–357. [PMID: 23739128](https://pubmed.ncbi.nlm.nih.gov/23739128/).

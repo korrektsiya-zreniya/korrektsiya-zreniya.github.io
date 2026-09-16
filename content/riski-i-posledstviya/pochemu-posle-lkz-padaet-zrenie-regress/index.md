@@ -104,3 +104,12 @@ weight: 13
 - [Падение зрения после коррекции — регресс](/padenie-zreniya-posle-lazernoj-korrekcii-regress/)
 - [Зрение упало через месяц после ЛКЗ](/zrenie-upalo-cherez-mesyac-posle-lkz/)
 - [Сделал коррекцию — зрение снова упало: в чём ошиблись врачи](/zrenie-snova-upalo-posle-lkz/)
+
+## Что показывают исследования
+
+В проспективном клиническом исследовании Kocamış (Seminars in Ophthalmology) пациенты с тонкой остаточной стромой после эксимерной хирургии имели худшие долгосрочные рефракционные результаты — прогрессирующий регресс и падение некорригированной остроты зрения[^1]. Систематические данные о ремоделировании роговицы после LASIK приведены в обзоре Taneri (Der Ophthalmologe)[^2].
+
+## Источники
+
+[^1]: Kocamış S.İ., Çakmak H.B., Gerçeker S. *Long-Term Clinical Outcomes of Myopic Patients Having Thin Residual Corneal Thickness after Excimer Laser Surface Ablation.* **Seminars in Ophthalmology**, 2017;32(4):474–481. [PMID: 27078188](https://pubmed.ncbi.nlm.nih.gov/27078188/).
+[^2]: Taneri S., Knepper J., Rost A. *Long-term outcomes of PRK, LASIK and SMILE.* **Der Ophthalmologe**, 2022;119(2):163–169. [PMID: 34241701](https://pubmed.ncbi.nlm.nih.gov/34241701/).

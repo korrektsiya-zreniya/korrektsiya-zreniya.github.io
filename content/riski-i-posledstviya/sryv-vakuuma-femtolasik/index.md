@@ -69,3 +69,13 @@ aliases:
 4. **Выбор повторной тактики:** Через положенные 3–6 месяцев повторное вмешательство чаще всего переводят в формат поверхностной абляции (ФРК / TransPRK), чтобы не пересекать старую плоскость реза, либо закладывают новый фемто-срез на большей глубине.
 
 **Важно:** Срыв вакуума — это не ошибка, приводящая к слепоте, а защитная реакция оборудования на изменение внешних условий. В худшем случае вы уйдете из операционной со своим прежним зрением, временным покраснением глаза от лопнувших сосудов конъюнктивы и переносом даты процедуры. Это психологически тяжело, но сохраняет здоровье роговицы для безопасной коррекции в будущем.
+
+## Что показывают исследования
+
+Клинический обзор Wan (Journal of Cataract and Refractive Surgery) систематизировал варианты ведения потери вакуума при фемтосекундной хирургии — от немедленного повторного_app до конверсии методики[^1]. Частота интраоперационных осложнений лоскута при FemtoLASIK, включая проблемы вакуума, отражена в проспективном клиническом исследовании Tăbăcaru (Experimental and Therapeutic Medicine)[^2] и в систематическом обзоре Butt (Journal of Cataract and Refractive Surgery)[^3].
+
+## Источники
+
+[^1]: Wan K.H., Lin T.P.H., Lai K.H.W., et al. *Options and results in managing suction loss during small-incision lenticule extraction.* **Journal of Cataract and Refractive Surgery**, 2021;47(7):933–941. [PMID: 33315737](https://pubmed.ncbi.nlm.nih.gov/33315737/).
+[^2]: Tăbăcaru B., Stanca S., Mocanu V. *Intraoperative flap-related complications in FemtoLASIK surgeries performed with Visumax® femtosecond laser: clinical study.* **Experimental and Therapeutic Medicine**, 2020;20(3):2529–2535. [PMID: 32765745](https://pubmed.ncbi.nlm.nih.gov/32765745/).
+[^3]: Butt A.B., Hanna A., Tohidi Kaloorazi M., et al. *Incidence of femtosecond laser-assisted LASIK flap complications: A Systematic Review.* **Journal of Cataract and Refractive Surgery**, 2026. [PMID: 42592790](https://pubmed.ncbi.nlm.nih.gov/42592790/).

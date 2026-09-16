@@ -63,3 +63,12 @@ weight: 26
 **Если вы только думаете об операции:** Помните, что на кону не только «очки или не очки», но и ваше психическое здоровье и сама жизнь. Риск крайне мал? Возможно. Но если вы попадете в этот процент — для вас статистика перестанет иметь значение.
 
 См. также разбор выпуска доктора Оза с историями Джессики Стар и Пола Фицпатрика: [Суициды после LASIK](/suizidy-posle-lasik-rassledovanie-oz/).
+
+## Что показывают исследования
+
+Редакционная статья Salimi (Journal of Ophthalmic & Vision Research) документирует случаи суицидов после лазерной рефракционной хирургии и призывает включать психиатрический скрининг в предоперационную оценку[^1]. Обзор Levitt (Molecular Pain) объясняет нейробиологию: персистирующая боль после LASIK имеет общие механизмы с другими хроническими болевыми синдромами, тесно связанными с депрессией и ПТСР[^2].
+
+## Источники
+
+[^1]: Salimi A., Ing E., Nianiaris N. *Suicide and Laser Refractive Surgery.* **Journal of Ophthalmic & Vision Research**, 2020;15(3):432–434. [PMID: 32864076](https://pubmed.ncbi.nlm.nih.gov/32864076/).
+[^2]: Levitt A.E., Galor A., Weiss J.S., et al. *Chronic dry eye symptoms after LASIK: parallels and lessons to be learned from other persistent pain disorders.* **Molecular Pain**, 2015;11:4. [PMID: 25896684](https://pubmed.ncbi.nlm.nih.gov/25896684/).

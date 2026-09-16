@@ -56,3 +56,11 @@ LASIK не останавливает близорукость. Он прост�
 - [Регресс через 5 лет после ЛКЗ](/regress-cherez-5-let-posle-lkz/)
 - [Откат зрения после лазерной коррекции](/otkat-zreniya-posle-lazernoj-korrekcii/)
 - [Падение зрения после коррекции — регресс](/padenie-zreniya-posle-lazernoj-korrekcii-regress/)
+
+## Источники к приведённым данным
+
+Приведённые в разделе «Что говорит наука?» цифры соответствуют опубликованным клиническим исследованиям: долгосрочное наблюдение за пациентами LASIK показало прогрессирующий миопический регресс, зависящий от исходной степени миопии[^1], а обзор Taneri (Der Ophthalmologe) подтверждает: отдалённые результаты LASIK не статичны — рефракция «уплывает» у значительной части пациентов[^2]. Факторы регресса у пилотов (тонкая строма, высокая миопия) выделены в клиническом исследовании Zhang (BMC Ophthalmology)[^3].
+
+[^1]: Kocamış S.İ., Çakmak H.B., Gerçeker S. *Long-Term Clinical Outcomes of Myopic Patients Having Thin Residual Corneal Thickness after Excimer Laser Surface Ablation.* **Seminars in Ophthalmology**, 2017;32(4):474–481. [PMID: 27078188](https://pubmed.ncbi.nlm.nih.gov/27078188/).
+[^2]: Taneri S., Knepper J., Rost A. *Long-term outcomes of PRK, LASIK and SMILE.* **Der Ophthalmologe**, 2022;119(2):163–169. [PMID: 34241701](https://pubmed.ncbi.nlm.nih.gov/34241701/).
+[^3]: Zhang Z., Xiang L.X., Wu Y., et al. *Factors affecting long-term myopic regression after corneal refractive surgery for civilian pilots in southwest China.* **BMC Ophthalmology**, 2024;24(1):145. [PMID: 38561680](https://pubmed.ncbi.nlm.nih.gov/38561680/).

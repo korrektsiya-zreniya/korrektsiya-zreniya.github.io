@@ -139,3 +139,13 @@ aliases:
 Если после травмы или сильного трения появился любой из симптомов — не думайте «это не может быть дислокация, прошло 10 лет». Может. Едьте к врачу.
 
 Обсудить свой случай и получить поддержку от людей, столкнувшихся с осложнениями лазерной коррекции, можно в нашем телеграм-чате: [@lasik_chat](https://t.me/lasik_chat).
+
+## Что показывают исследования
+
+Гистологическое исследование Schmack (Journal of Refractive Surgery): через годы после LASIK рана лоскута сохраняет лишь 2,4% исходной прочности стромы — «прирастания» не происходит и через 10 лет[^1]. Клинические подтверждения: серия Xiao (British Journal of Ophthalmology) — 45 поздних травматических дислокаций и потерь лоскута[^2]; случай Zhang (American Journal of Ophthalmology Case Reports) — дислокация с врастанием эпителия через 24 года после LASIK[^3].
+
+## Источники
+
+[^1]: Schmack I., Dawson D.G., McCarey B.E., Waring G.O. 3rd, et al. *Cohesive tensile strength of human LASIK wounds with histologic, ultrastructural, and clinical correlations.* **Journal of Refractive Surgery**, 2005;21(5):433–445. [PMID: 16209440](https://pubmed.ncbi.nlm.nih.gov/16209440/).
+[^2]: Xiao J., Jiang C., Zhang M. *When case report became case series: 45 cases of late traumatic flap complications after laser-assisted in situ keratomileusis.* **British Journal of Ophthalmology**, 2014;98(9):1282–1286. [PMID: 24735774](https://pubmed.ncbi.nlm.nih.gov/24735774/).
+[^3]: Zhang X., Wang H., Gao X., Li W. *Late-onset traumatic corneal flap dislocation and secondary epithelial ingrowth 24 years after LASIK.* **American Journal of Ophthalmology Case Reports**, 2024;36:102180. [PMID: 39429624](https://pubmed.ncbi.nlm.nih.gov/39429624/).

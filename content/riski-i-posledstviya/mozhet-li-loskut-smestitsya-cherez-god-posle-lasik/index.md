@@ -140,3 +140,13 @@ aliases:
 Если вы потёрли глаз и что-то «не так» — не ждите. Не надейтесь, что «само пройдёт». Не гуглите «пройдёт ли». Едьте в клинику. Четыре часа промедления могут стоить строчки на таблице Сивцева.
 
 Обсудить свой случай, узнать опыт других пациентов и получить поддержку можно в нашем телеграм-чате: [@lasik_chat](https://t.me/lasik_chat). Там сотни людей, прошедших через то же самое — и многие из них спасли зрение именно потому, что вовремя обратились к врачу.
+
+## Что показывают исследования
+
+Гистологическое исследование Schmack (Journal of Refractive Surgery) показало сохранение лишь 2,4% когезионной прочности LASIK-раны спустя годы[^1]. Клинические наблюдения подтверждают уязвимость и в отдалённом периоде: систематизированная серия Xiao (British Journal of Ophthalmology) — 45 случаев поздних травматических осложнений лоскута[^2]; систематический обзор Butt (Journal of Cataract and Refractive Surgery) по частоте фемтосекундных осложнений лоскута[^3].
+
+## Источники
+
+[^1]: Schmack I., Dawson D.G., McCarey B.E., Waring G.O. 3rd, et al. *Cohesive tensile strength of human LASIK wounds with histologic, ultrastructural, and clinical correlations.* **Journal of Refractive Surgery**, 2005;21(5):433–445. [PMID: 16209440](https://pubmed.ncbi.nlm.nih.gov/16209440/).
+[^2]: Xiao J., Jiang C., Zhang M. *When case report became case series: 45 cases of late traumatic flap complications after laser-assisted in situ keratomileusis.* **British Journal of Ophthalmology**, 2014;98(9):1282–1286. [PMID: 24735774](https://pubmed.ncbi.nlm.nih.gov/24735774/).
+[^3]: Butt A.B., Hanna A., Tohidi Kaloorazi M., et al. *Incidence of femtosecond laser-assisted LASIK flap complications: A Systematic Review.* **Journal of Cataract and Refractive Surgery**, 2026. [PMID: 42592790](https://pubmed.ncbi.nlm.nih.gov/42592790/).

@@ -119,3 +119,13 @@ weight: 6
 
 - [Нервы роговицы не восстанавливаются после лазерной коррекции](/nervy-rogovicy-ne-vosstanavlivayutsya/) — конфокальные исследования: 3–5 лет и не как было
 </div>
+
+## Что показывают исследования
+
+Метаанализ Sambhi (Canadian Journal of Ophthalmology) объединил данные по синдрому сухого глаза после рефракционной хирургии: сухость — самое частое осложнение LASIK, с пиком в первые месяцы и переходом в хроническую форму у части пациентов[^1]. В мультицентровом исследовании FDA PROWL-1/PROWL-2 (Eydelman, JAMA Ophthalmology) 28% пациентов без исходной сухости сообщили о новых симптомах сухого глаза через 6 месяцев после LASIK[^2]. Долгосрочное наблюдение Garcia-Gonzalez (Journal of Cataract and Refractive Surgery) показало: суббазальные нервные волокна роговицы восстанавливаются лишь частично даже через годы[^3].
+
+## Источники
+
+[^1]: Sambhi R.S., Sambhi G.D.S., Mather R., et al. *Dry eye after refractive surgery: a meta-analysis.* **Canadian Journal of Ophthalmology**, 2020;55(2):99–106. [PMID: 31712000](https://pubmed.ncbi.nlm.nih.gov/31712000/).
+[^2]: Eydelman M., Hilmantel G., Tarver M.E., Hofmeister E.M., et al. *Symptoms and Satisfaction of Patients in the Patient-Reported Outcomes With Laser In Situ Keratomileusis (PROWL) Studies.* **JAMA Ophthalmology**, 2017;135(1):13–22. [PMID: 27893066](https://pubmed.ncbi.nlm.nih.gov/27893066/).
+[^3]: Garcia-Gonzalez M., Cañadas P., Gros-Otero J., Rodriguez-Perez I. *Long-term corneal subbasal nerve plexus regeneration after laser in situ keratomileusis.* **Journal of Cataract and Refractive Surgery**, 2019;45(7):966–971. [PMID: 31029474](https://pubmed.ncbi.nlm.nih.gov/31029474/).

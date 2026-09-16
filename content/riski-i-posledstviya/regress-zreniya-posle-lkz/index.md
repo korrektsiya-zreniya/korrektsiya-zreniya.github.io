@@ -101,3 +101,12 @@ weight: 14
 - [Регресс через 5 лет после ЛКЗ](/regress-cherez-5-let-posle-lkz/)
 - [Откат зрения после лазерной коррекции](/otkat-zreniya-posle-lazernoj-korrekcii/)
 - [Падение зрения после коррекции — регресс](/padenie-zreniya-posle-lazernoj-korrekcii-regress/)
+
+## Что показывают исследования
+
+Клиническое исследование Zhang (BMC Ophthalmology) на большой выборке выявило факторы долгосрочного миопического регресса после корнеальной рефракционной хирургии: высокая исходная миопия, тонкая остаточная строма и молодой возраст[^1]. Обзор Taneri (Der Ophthalmologe) по отдалённым результатам PRK, LASIK и SMILE фиксирует: регресс — нормальное биологическое явление, а не «плохая операция конкретной клиники»[^2].
+
+## Источники
+
+[^1]: Zhang Z., Xiang L.X., Wu Y., et al. *Factors affecting long-term myopic regression after corneal refractive surgery for civilian pilots in southwest China.* **BMC Ophthalmology**, 2024;24(1):145. [PMID: 38561680](https://pubmed.ncbi.nlm.nih.gov/38561680/).
+[^2]: Taneri S., Knepper J., Rost A. *Long-term outcomes of PRK, LASIK and SMILE.* **Der Ophthalmologe**, 2022;119(2):163–169. [PMID: 34241701](https://pubmed.ncbi.nlm.nih.gov/34241701/).

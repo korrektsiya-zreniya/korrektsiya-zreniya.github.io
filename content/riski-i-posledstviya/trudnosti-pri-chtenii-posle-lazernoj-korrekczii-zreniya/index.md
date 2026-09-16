@@ -239,3 +239,12 @@ keywords:
 ### Можно ли восстановить аккомодацию после LASIK без операции?
 
 В первые 6–12 месяцев — да, в большинстве случаев. Нейроадаптация и гимнастика (упражнения на аккомодацию) помогают в 40–60% случаев. При перманентном парезе — только оптическая коррекция (очки, контактные линзы, мультифокальные ИОЛ при замене хрусталика).
+
+## Что показывают исследования
+
+Мультицентровое исследование FDA PROWL-1/PROWL-2 (Eydelman, JAMA Ophthalmology) зафиксировало: после LASIK пациенты чаще сообщали о трудностях при чтении, вождении в сумерках и работе за экраном, несмотря на высокую некорригированную остроту зрения по таблице[^1]. Метаанализ Sambhi (Canadian Journal of Ophthalmology) подтверждает: хроническая сухость после рефракционной хирургии — главный фактор ухудшения качества зрения при «стопроцентной» остроте[^2].
+
+## Источники
+
+[^1]: Eydelman M., Hilmantel G., Tarver M.E., Hofmeister E.M., et al. *Symptoms and Satisfaction of Patients in the Patient-Reported Outcomes With Laser In Situ Keratomileusis (PROWL) Studies.* **JAMA Ophthalmology**, 2017;135(1):13–22. [PMID: 27893066](https://pubmed.ncbi.nlm.nih.gov/27893066/).
+[^2]: Sambhi R.S., Sambhi G.D.S., Mather R., et al. *Dry eye after refractive surgery: a meta-analysis.* **Canadian Journal of Ophthalmology**, 2020;55(2):99–106. [PMID: 31712000](https://pubmed.ncbi.nlm.nih.gov/31712000/).

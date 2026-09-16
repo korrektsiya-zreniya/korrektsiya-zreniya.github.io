@@ -144,3 +144,9 @@ DLK (диффузный ламеллярный кератит), известны
 
 - [Складки и стрии лоскута после LASIK](/skladki-i-strii-loskuta-posle-lasik/) — макро vs микро, окно раннего рефлоатинга и дислокации через 16–24 года
 </div>
+
+## Источники
+
+[^1]: Sahay P., Bafna R.K., Reddy J.C., Vajpayee R.B. *Complications of laser-assisted in situ keratomileusis.* **Indian Journal of Ophthalmology**, 2021;69(7):1658–1669. [PMID: 34146007](https://pubmed.ncbi.nlm.nih.gov/34146007/).
+[^2]: Schmack I., Dawson D.G., McCarey B.E., Waring G.O. 3rd, et al. *Cohesive tensile strength of human LASIK wounds with histologic, ultrastructural, and clinical correlations.* **Journal of Refractive Surgery**, 2005;21(5):433–445. [PMID: 16209440](https://pubmed.ncbi.nlm.nih.gov/16209440/).
+[^3]: Moshirfar M., Santos J.M., Wang Q., et al. *A Literature Review of the Incidence, Management, and Prognosis of Corneal Epithelial-Related Complications After LASIK.* **Cureus**, 2023;15(8):e43926. [PMID: 37614825](https://pubmed.ncbi.nlm.nih.gov/37614825/).

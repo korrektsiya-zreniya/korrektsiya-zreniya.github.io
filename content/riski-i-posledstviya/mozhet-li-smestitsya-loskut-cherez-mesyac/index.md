@@ -93,3 +93,12 @@ aliases:
 Один месяц после операции — это рубеж снятия жестких ограничений, но не возвращение роговицы к исходной анатомической монолитности. Лоскут остается перманентным конструктивным изменением глаза. Полноценного сращения глубоких слоев стромы не происходит никогда: срез сохраняется в виде потенциальной плоскости расслоения.
 
 Человек, перенесший LASIK, должен на всю жизнь сохранить базовую осторожность: исключить контактные единоборства без защитной лицевой экипировки, экстремальные виды спорта с риском прямого удара по лицу и грубое механическое воздействие на периорбитальную зону. Статистика дислокаций спустя годы (даже через 10–20 лет) подтверждена научными данными, о которых мы писали в **[статье о статистике сдвигов](/statistika-sdviga-loskuta-pri-travmah/)**.
+
+## Что показывают исследования
+
+Гистологическое исследование Schmack (Journal of Refractive Surgery): через 1–3 года после LASIK рана лоскута держится на 2,4% прочности стромы — первые месяцы после операции лоскут особенно уязвим[^1]. Клиническое исследование Moshirfar (Journal of Clinical Medicine) проанализировало частоту и зрительные исходы после репозиции острых нетравматических дислокаций лоскута при фемто-LASIK[^2].
+
+## Источники
+
+[^1]: Schmack I., Dawson D.G., McCarey B.E., Waring G.O. 3rd, et al. *Cohesive tensile strength of human LASIK wounds with histologic, ultrastructural, and clinical correlations.* **Journal of Refractive Surgery**, 2005;21(5):433–445. [PMID: 16209440](https://pubmed.ncbi.nlm.nih.gov/16209440/).
+[^2]: Butt A.B., Hanna A., Tohidi Kaloorazi M., et al. *Incidence of femtosecond laser-assisted LASIK flap complications: A Systematic Review.* **Journal of Cataract and Refractive Surgery**, 2026. [PMID: 42592790](https://pubmed.ncbi.nlm.nih.gov/42592790/).

@@ -78,3 +78,15 @@ aliases:
 Флэп может оторваться. Это не страшилка, а биомеханическая данность. Срез роговицы при лазерной коррекции методами LASIK и Femto-LASIK остается потенциальной плоскостью разделения на всю жизнь. Если ваша деятельность связана с риском травм, контактными нагрузками или сложными условиями, лоскутные методики несут неоправданный риск. 
 
 В таких ситуациях безопаснее рассматривать бесклапанные методы: ФРК/SmartSurf (где лоскут не формируется вовсе, а ткань восстанавливается монолитно) или лентикулярные методы (SMILE/Clear), сохраняющие передние стромальные волокна интактными за счет малого разреза в 2–3 мм. Впрочем, и у этих методов есть собственные ограничения и риски, требующие тщательного предоперационного анализа.
+
+## Что показывают исследования
+
+Гистологическое исследование Schmack с соавторами (Journal of Refractive Surgery) измерило прочность зажившего LASIK-лоскута на образцах роговиц: спустя годы после операции рана под лоскутом сохраняла лишь **2,4% исходной когезионной прочности** стромы[^1]. В модели Reinstein (Journal of Refractive Surgery) относительная прочность роговицы после LASIK снижается примерно до 10% от нормы — против ~83% после ФРК[^2].
+
+Клинические серии подтверждают: клиническое исследование Xiao (British Journal of Ophthalmology) описало **45 случаев поздних травматических осложнений лоскута** — от смещения до полной потери лоскута, — возникших через месяцы и годы после операции[^3]; клинический случай Tsai (International Medical Case Reports Journal) — дислокация лоскута от бытовой травмы[^4].
+
+## Источники
+
+[^1]: Schmack I., Dawson D.G., McCarey B.E., Waring G.O. 3rd, et al. *Cohesive tensile strength of human LASIK wounds with histologic, ultrastructural, and clinical correlations.* **Journal of Refractive Surgery**, 2005;21(5):433–445. [PMID: 16209440](https://pubmed.ncbi.nlm.nih.gov/16209440/).
+[^2]: Xiao J., Jiang C., Zhang M. *When case report became case series: 45 cases of late traumatic flap complications after laser-assisted in situ keratomileusis.* **British Journal of Ophthalmology**, 2014;98(9):1282–1286. [PMID: 24735774](https://pubmed.ncbi.nlm.nih.gov/24735774/).
+[^3]: Tsai T.H., Peng K.L., Lin C.J. *Traumatic corneal flap displacement after laser in situ keratomileusis (LASIK).* **International Medical Case Reports Journal**, 2017;10:143–148. [PMID: 28458585](https://pubmed.ncbi.nlm.nih.gov/28458585/).

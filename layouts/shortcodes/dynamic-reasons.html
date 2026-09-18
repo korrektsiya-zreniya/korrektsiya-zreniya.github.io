@@ -1,13 +1,13 @@
 {{- /* dynamic-reasons: лёгкий блок на главной. Тезисы подгружаются AJAX из /data/1000-reasons.json после рендера.
      HTML страницы остаётся лёгким → быстрый TTFB. */ -}}
 <div class="dynamic-reasons" id="dynamic-reasons">
-  <h2>Причины не делать лазерную коррекцию</h2>
+  <h2>Интересный или неочевидный факт о лазерной коррекции</h2>
   <div class="dr-box" aria-live="polite">
     <p class="dr-text" id="dr-text">Загрузка…</p>
     <p class="dr-note" id="dr-note"></p>
   </div>
-  <button type="button" class="dr-btn" id="dr-btn" onclick="drNext()">Ещё причина</button>
-  <p class="dr-link"><a href="/1000-prichin-ne-delat-lkz/">Все 1000+ причин →</a></p>
+  <button type="button" class="dr-btn" id="dr-btn" onclick="drNext()">Ещё факт</button>
+  <p class="dr-link"><a href="/1000-prichin-ne-delat-lkz/">1000 причин не делать ЛКЗ →</a></p>
 </div>
 <script>
 (function(){

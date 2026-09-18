@@ -1,0 +1,35 @@
+{{- /* dynamic-reasons: лёгкий блок на главной. Тезисы подгружаются AJAX из /data/1000-reasons.json после рендера.
+     HTML страницы остаётся лёгким → быстрый TTFB. */ -}}
+<div class="dynamic-reasons" id="dynamic-reasons">
+  <h2>Причины не делать лазерную коррекцию</h2>
+  <div class="dr-box" aria-live="polite">
+    <p class="dr-text" id="dr-text">Загрузка…</p>
+    <p class="dr-note" id="dr-note"></p>
+  </div>
+  <button type="button" class="dr-btn" id="dr-btn" onclick="drNext()">Ещё причина</button>
+  <p class="dr-link"><a href="/1000-prichin-ne-delat-lkz/">Все 1000+ причин →</a></p>
+</div>
+<script>
+(function(){
+  var t=document.getElementById('dr-text'), n=document.getElementById('dr-note'), data=null, used=[];
+  function show(){
+    if(!data||!data.length) return;
+    if(used.length>=data.length) used=[];
+    var idx; do{ idx=Math.floor(Math.random()*data.length); }while(used.indexOf(idx)>=0);
+    used.push(idx);
+    t.textContent=data[idx].text;
+    n.textContent='Причина №'+(idx+1)+' из '+data.length;
+  }
+  window.drNext=show;
+  fetch('/data/1000-reasons.json',{cache:'force-cache'}).then(function(r){return r.json();}).then(function(d){data=d;show();}).catch(function(){t.textContent='Кликните, чтобы увидеть причину.';});
+})();
+</script>
+<style>
+.dynamic-reasons{margin:1.5em 0;padding:1.2em 1.5em;background:#f9f3f1;border-left:4px solid #e22d30;border-radius:4px}
+.dr-box{min-height:4.5em}
+.dr-text{font-size:1.05em;line-height:1.5;margin:0 0 .4em}
+.dr-note{color:#777;font-size:.85em;margin:0 0 .8em}
+.dr-btn{cursor:pointer;background:#e22d30;color:#fff;border:0;padding:.5em 1.2em;border-radius:4px;font-size:.95em}
+.dr-btn:hover{opacity:.9}
+.dr-link{margin:.8em 0 0;font-size:.9em}
+</style>

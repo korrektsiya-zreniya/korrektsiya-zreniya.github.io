@@ -46,6 +46,10 @@ keywords:
 
 {{< include-page "homepage-sections/intro.md" >}}
 
+{{< dynamic-reasons >}}
+
 {{< include-page "homepage-sections/side-effects.md" >}}
 
 {{< include-page "homepage-sections/stories.md" >}}
+
+{{< reasons-teaser >}}

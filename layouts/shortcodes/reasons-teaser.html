@@ -1,0 +1,24 @@
+{{- /* reasons-teaser: 3 коротких тезиса, подгружаются AJAX после рендера. */ -}}
+<div class="reasons-teaser" id="reasons-teaser">
+  <h3>Например</h3>
+  <ul id="rt-list"><li>Загрузка…</li></ul>
+  <a href="/1000-prichin-ne-delat-lkz/">Ещё 1000+ причин →</a>
+</div>
+<script>
+(function(){
+  var list=document.getElementById('rt-list');
+  fetch('/data/1000-reasons.json',{cache:'force-cache'}).then(function(r){return r.json();}).then(function(d){
+    if(!d.length) return;
+    var pick=[];
+    while(pick.length<3&&pick.length<d.length){ var i=Math.floor(Math.random()*d.length); if(pick.indexOf(i)<0) pick.push(i); }
+    list.innerHTML='';
+    pick.forEach(function(i){ var li=document.createElement('li'); li.textContent=d[i].text; list.appendChild(li); });
+  }).catch(function(){ list.innerHTML='<li>Кликните, чтобы увидеть.</li>'; });
+})();
+</script>
+<style>
+.reasons-teaser{margin:1.5em 0;padding:1em 1.4em;background:#f7f7f7;border-radius:4px}
+.reasons-teaser h3{margin:0 0 .6em;font-size:1.05em}
+.reasons-teaser li{margin:.35em 0;line-height:1.45}
+.reasons-teaser a{font-size:.9em}
+</style>

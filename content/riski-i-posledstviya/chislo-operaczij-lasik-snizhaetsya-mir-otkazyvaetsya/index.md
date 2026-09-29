@@ -1,7 +1,7 @@
 ---
 title: "Число операций LASIK падает во всём мире: страны, врачи и пациенты всё чаще говорят «нет»"
 slug: chislo-operaczij-lasik-snizhaetsya-mir-otkazyvaetsya
-description: "Пруфы снижения объёмов ЛКЗ: 2025 год — рекордное дно в США (Market Scope), −50% от пика, Япония с 400 000 до 100 000 операций, военные США сокращают программы, FDA требует предупреждения. Почему пациенты всё чаще отказываются от LASIK."
+description: "Пруфы снижения объёмов ЛКЗ: 2025 год — рекордное дно в США, ~480 тыс. операций (−66% от пика), Япония с 400 000 до 100 000 операций, военные США сокращают программы, FDA требует предупреждения. Почему пациенты всё чаще отказываются от LASIK."
 type: post
 date: 2026-09-03T12:00:00+03:00
 keywords:
@@ -19,9 +19,9 @@ aliases:
 
 Ещё десять лет назад LASIK был символом «технологичного будущего»: очереди в клиники, реклама «навсегда забудьте об очках», миллионы операций в год. В 2024–2026 годах картина другая: **объёмы операций падают по всему миру, регуляторы требуют новых предупреждений, а сами хирурги публично обсуждают «упадок LASIK»**. Мы собрали фактуру из профессиональных и отраслевых источников.
 
-## США: вдвое меньше пика — и минус 18–20% только за 2024 год
+## США: минус 66% от пика — и минус 18–20% только за 2024 год
 
-- Пик пришёлся на 2000–2001 годы — примерно **1,4 миллиона операций в год** в США. Сегодня — **600–700 тысяч**, то есть падение более чем вдвое за два десятилетия[^1][^2];
+- Пик пришёлся на 2000–2001 годы — примерно **1,4 миллиона операций в год** в США. К 2025-му объём опустился до **~480 тысяч** — минус 66% от пика[^1][^2][^16];
 - В 2024 году объёмы лазерной коррекции в США снизились ещё на **18–20% год к году** (оценки отраслевых аналитиков)[^3];
 - Отраслевой журнал EyeWorld (издание ASCRS — американского общества катарактальных и рефракционных хирургов) в 2024 году вышел с материалом «**A decline in LASIK procedures**»: хирурги подтверждают падение на 4–15% даже в собственных клиниках, а «то, что раньше называлось LASIK, теперь распределяется между другими методами»[^4];
 - Показательно: **сами рефракционные хирурги** начали задаваться вопросом о будущем LASIK — как пишет CRST Europe, «если хирурги, выполняющие операцию, сомневаются в её будущем, это тревожный знак»[^2];
@@ -29,7 +29,7 @@ aliases:
 
 ## 2025: рекордное дно — рынок США упал до минимума за всё время наблюдений
 
-Отраслевая аналитика Market Scope (ежеквартальные опросы практикующих рефракционных хирургов США) подвела итог 2025 года прямо: **объёмы рефракционных операций в США достигли рекордно низкого уровня за всё время наблюдений** — в обзоре «2025 in Review» причина названа без обиняков: экономический спад[^16].
+Отраслевая аналитика Market Scope (ежеквартальные опросы практикующих рефракционных хирургов США) подвела итог 2025 года прямо: **объёмы рефракционных операций в США достигли рекордно низкого уровня за всё время наблюдений — около 480 тысяч процедур за год, минус 66% от пика 2000 года**[^16]. В обзоре «2025 in Review» причина названа без обиняков: экономический спад. Детальные цифры за 2020–2025 годы — из отчёта Market Scope «2025 Refractive Surgery Market Report», основного источника данных этого рынка[^16].
 
 Почему именно эта операция страдает первой:
 
@@ -134,7 +134,7 @@ CRST Europe разбирает «загадку непривязанного в�
 [^13]: Jaafar M., Han K.D., et al. *Evaluating the Rate and Causes of Non-candidacy After LASIK Screening.* **Cureus**, 2025;17(6):e86618. [PMID: 40704251](https://pubmed.ncbi.nlm.nih.gov/40704251/) — 69,4% кандидатов признаны негодными.
 [^14]: Коммерсантъ. *С широко открытыми глазами* (российский рынок рефракционных операций ~2 млрд ₽, ~150 клиник, «косметический» статус). [kommersant.ru](https://www.kommersant.ru/doc/2582792)
 [^15]: Прозрение. *Низкая цена на лазерную коррекцию — подарок или угроза?* [prozrenie73.ru](https://prozrenie73.ru/uslugi/pocemu-lazernaia-korrekciia-zreniia-ne-mozet-stoit-desevo)
-[^16]: Market Scope. *2025 in Review: US Refractive Surgery Volumes Hit Record Low Amid Economic Funk.* 2026. [market-scope.com](https://www.market-scope.com/pages/news/8917/2025-in-review-us-refractive-surgery-volumes-hit-record-low-amid-economic-funk)
+[^16]: Market Scope. *2025 in Review: US Refractive Surgery Volumes Hit Record Low Amid Economic Funk* (цифры 2020–2025 — из Market Scope «2025 Refractive Surgery Market Report»: 2025 ≈ 480 тыс. операций, −66% от пика 2000). 2026. [market-scope.com](https://www.market-scope.com/pages/news/8917/2025-in-review-us-refractive-surgery-volumes-hit-record-low-amid-economic-funk)
 [^17]: Healio. *Refractive procedures could be affected by volatile economic climate* (доклад K.H. Ingenito, CEO Market Scope, Eyecelerator; май 2025). [healio.com](https://www.healio.com/news/ophthalmology/20250502/refractive-procedures-could-be-affected-by-volatile-economic-climate)
 [^18]: Joffe S.N. *The 25th Anniversary of Laser Vision Correction in the United States.* **Clinical Ophthalmology**, 2021;15:1163–1172. [PMID: 33762815](https://pubmed.ncbi.nlm.nih.gov/33762815/)
 [^19]: Review of Ophthalmology. *Strategies for Weathering the Refractive Surgery Recession* (−26% в 2008; прогноз 965 тыс. на 2009 — впервые ниже миллиона с 2002). [reviewofophthalmology.com](https://www.reviewofophthalmology.com/article/strategies-for-weathering-the-refractive-surgery-recession)

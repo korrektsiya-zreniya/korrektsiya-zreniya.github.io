@@ -21,3 +21,4 @@ static/lasik/
 static/lasikcomplications/
 *.db
 *.db-journal
+__pycache__/

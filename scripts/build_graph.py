@@ -21,7 +21,7 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "public"
-OUT = ROOT / "static" / "graph"
+OUT = ROOT / "graph"  # НЕ static/ — не деплоится; граф только локальный
 
 TITLE_RE = re.compile(r"<title>(.*?)</title>", re.S | re.I)
 HREF_RE = re.compile(r"""href=(?:"([^"]*)"|'([^']*)'|([^\s">]+))""")

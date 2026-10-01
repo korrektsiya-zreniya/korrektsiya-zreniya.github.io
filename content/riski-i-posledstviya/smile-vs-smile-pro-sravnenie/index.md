@@ -222,6 +222,8 @@ aliases:
 
 ## Связанные расследования и материалы
 
+- [SMILE Pro — что это такое: как проходит операция и чем отличается от SMILE](/kakoj-metod-lazernoj-korrekcii-luchshe/smile-pro-chto-eto-takoe/)
+
 - [SMILE PRO отзывы: реальный опыт пациентов](/smile-pro-otzyvy-pacientov/)
 
 - [SMILE и SMILE PRO: осложнения, последствия и отзывы пострадавших](/smile-posledstviya-i-oslozhneniya/)

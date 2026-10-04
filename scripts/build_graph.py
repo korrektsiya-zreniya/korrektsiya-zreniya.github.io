@@ -115,6 +115,24 @@ def main() -> int:
         n["inDegree"] = in_deg.get(n["url"], 0)
         n["outDegree"] = len(n["out"])
 
+    # честный inDegree: входящие из ЛЮБОЙ страницы public/ (пагинация, теги,
+    # листинги), alias-заглушки с meta refresh исключаются — иначе «сироты по
+    # графу» (только <main> sitemap-страниц) расходятся с реальностью
+    REFRESH_RE = re.compile(r'<meta http-equiv="?refresh', re.I)
+    real_in: Counter = Counter()
+    for f in PUBLIC.rglob("*.html"):
+        html = f.read_text(encoding="utf-8", errors="replace")
+        if REFRESH_RE.search(html[:400]):
+            continue
+        rel = f.parent.relative_to(PUBLIC).as_posix()
+        page = "/" if rel == "." else "/" + rel + "/"
+        for href in hrefs_of(html):
+            n2 = norm(href)
+            if n2 and n2 in urls and n2 != page:
+                real_in[n2] += 1
+    for n in nodes:
+        n["inDegreeReal"] = real_in.get(n["url"], 0)
+
     # плотная матрица смежности
     N = len(nodes)
     adj = [[0] * N for _ in range(N)]
@@ -151,6 +169,10 @@ def main() -> int:
     top_in = sorted(nodes, key=lambda n: n["inDegree"], reverse=True)[:5]
     for n in top_in:
         print(f"  top-in: {n['inDegree']:4d}  {n['url']}")
+    orph = [n for n in nodes if n["inDegreeReal"] == 0]
+    print(f"orphans(real)={len(orph)}")
+    for n in orph[:10]:
+        print(f"  orphan: {n['url']}")
     return 0
 
 

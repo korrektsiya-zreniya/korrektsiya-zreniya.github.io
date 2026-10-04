@@ -8,6 +8,8 @@
 	{{- $selfCanon := printf "https://korrektsiya-zreniya.net%s" .RelPermalink -}}
 	{{- if eq .Kind "404" }}
 	<meta name="robots" content="noindex, nofollow">
+	{{- else if .Params.noindex }}
+	<meta name="robots" content="noindex">
 	{{- else if .Params.canonical }}
 	<link rel="canonical" href="{{ .Params.canonical }}">
 	<meta name="robots" content="noindex">

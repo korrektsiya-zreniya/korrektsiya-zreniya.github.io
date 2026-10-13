@@ -116,3 +116,9 @@
 - [x] **Расчет ИОЛ при катаракте после лазерной коррекции зрения: скрытая ошибка на 2–4 диоптрии через 15–20 лет**: `/content/oslozhneniya/katarakta-i-raschet-iol-posle-lazernoy-korrekcii/index.md` (1 710 слов)
 - [x] **Травматическое смещение лоскута после LASIK: почему роговичный клапан не прирастает до конца**: `/content/riski-i-posledstviya/smeshchenie-loskuta-posle-lasik-travmy-sport/index.md` (1 687 слов)
 - [x] **«Вдаль 100%, а телефон не вижу»: почему миопы после 40 лет теряют зрение вблизи после коррекции**: `/content/faq/uhudshenie-zreniya-vblizi-posle-40-let-posle-korrekcii/index.md` (1 843 слова)
+
+### ✅ Опубликовано (Пул 3 — бинокулярность, тонометрия, интраоперационные сбои ReLEx SMILE, стероидный ответ)
+- [x] **«Один глаз 1.0, второй 0.8»: анизометропия и нарушение слияния образов после лазерной коррекции**: `/content/oslozhneniya/anizometropiya-posle-lazernoy-korrekcii/index.md` (1 645 слов)
+- [x] **Тонометрия Маклакова после лазерной коррекции: как истонченная роговица занижает внутриглазное давление**: `/content/faq/tonometriya-maklakova-posle-lazernoy-korrekcii-vgd/index.md` (1 749 слов)
+- [x] **Осложнения лентикулы при SMILE: срыв вакуума, разрыв купола и остаточные фрагменты**: `/content/oslozhneniya/oslozhneniya-lentikuly-pri-smile-razryv-ostatochnye-fragmenty/index.md` (1 680 слов)
+- [x] **Стероидная гипертензия после лазерной коррекции: скрытый подъем ВГД от дексаметазона**: `/content/oslozhneniya/steroidnaya-gipertenziya-posle-lazernoy-korrekcii-deksametazon/index.md` (1 644 слова)

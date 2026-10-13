@@ -128,3 +128,10 @@
 - [x] **Рецидивирующая эрозия роговицы после лазерной коррекции: почему утро начинается с резкой боли**: `/content/oslozhneniya/recidiviruyushchaya-eroziya-rogovicy-posle-lazernoy-korrekcii/index.md` (1 691 слово)
 - [x] **Лазерная коррекция при высокой миопии: почему клиники скрывают риски урезанной зоны абляции**: `/content/riski-i-posledstviya/lazernaya-korrekciya-pri-vysokoj-miopii-riski/index.md` (1 810 слов)
 - [x] **Лазерная коррекция дальнозоркости (гиперметропии): почему результат регрессирует и возвращается плюс**: `/content/riski-i-posledstviya/lazernaya-korrekciya-dalnozorkosti-gipermetropii-riski-regress/index.md` (1 720 слов)
+
+### ✅ Опубликовано (Пул 5 — corneal warpage, авторефрактометры, нейропатия и токсичность БАК, маркетинг AI-LASIK / Ray-Tracing, ДМЖ и блефарит)
+- [x] **Сколько дней нельзя носить линзы перед ЛКЗ: деформация роговицы (corneal warpage) и скрытый кератоконус**: `/content/riski-i-posledstviya/skolko-dnej-nelzya-nosit-linzy-pered-lazernoj-korrekciej-warpage/index.md` (2 320 слов)
+- [x] **Почему авторефрактометры в разных клиниках показывают разный результат: по какому рецепту настраивают лазер**: `/content/riski-i-posledstviya/raznye-dannye-avtorefraktometra-v-klinikah-oshibka-lazera/index.md` (2 257 слов)
+- [x] **Почему капли не помогают после ЛКЗ: роговичная нейропатия и токсический кератит от консервантов (БАК)**: `/content/oslozhneniya/kapli-posle-lazernoj-korrekcii-ne-pomogayut-toksicheskij-keratit-bak/index.md` (1 955 слов)
+- [x] **AI-LASIK и Ray-Tracing: почему искусственный интеллект в новых лазерах не защищает от регресса и аберраций**: `/content/riski-i-posledstviya/ray-tracing-ai-lasik-marketing-i-riski/index.md` (2 340 слов)
+- [x] **Дисфункция мейбомиевых желез (ДМЖ) и блефарит после лазерной коррекции: почему веки горят годами**: `/content/oslozhneniya/disfunkciya-mejbomievyh-zhelez-blefarit-posle-lazernoj-korrekcii/index.md` (2 478 слов)

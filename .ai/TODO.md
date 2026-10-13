@@ -122,3 +122,9 @@
 - [x] **Тонометрия Маклакова после лазерной коррекции: как истонченная роговица занижает внутриглазное давление**: `/content/faq/tonometriya-maklakova-posle-lazernoy-korrekcii-vgd/index.md` (1 749 слов)
 - [x] **Осложнения лентикулы при SMILE: срыв вакуума, разрыв купола и остаточные фрагменты**: `/content/oslozhneniya/oslozhneniya-lentikuly-pri-smile-razryv-ostatochnye-fragmenty/index.md` (1 680 слов)
 - [x] **Стероидная гипертензия после лазерной коррекции: скрытый подъем ВГД от дексаметазона**: `/content/oslozhneniya/steroidnaya-gipertenziya-posle-lazernoy-korrekcii-deksametazon/index.md` (1 644 слова)
+
+### ✅ Опубликовано (Пул 4 — циклоторсия, эрозия роговицы, риски высокой миопии, регресс дальнозоркости)
+- [x] **Ошибка оси астигматизма и циклоторсия: почему двоится в глазах после операции**: `/content/oslozhneniya/oshibka-osi-astigmatizma-ciklotorsiya-posle-korrekcii/index.md` (1 773 слова)
+- [x] **Рецидивирующая эрозия роговицы после лазерной коррекции: почему утро начинается с резкой боли**: `/content/oslozhneniya/recidiviruyushchaya-eroziya-rogovicy-posle-lazernoy-korrekcii/index.md` (1 691 слово)
+- [x] **Лазерная коррекция при высокой миопии: почему клиники скрывают риски урезанной зоны абляции**: `/content/riski-i-posledstviya/lazernaya-korrekciya-pri-vysokoj-miopii-riski/index.md` (1 810 слов)
+- [x] **Лазерная коррекция дальнозоркости (гиперметропии): почему результат регрессирует и возвращается плюс**: `/content/riski-i-posledstviya/lazernaya-korrekciya-dalnozorkosti-gipermetropii-riski-regress/index.md` (1 720 слов)

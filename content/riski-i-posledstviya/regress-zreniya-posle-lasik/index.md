@@ -51,6 +51,7 @@ LASIK не останавливает близорукость. Он прост�
 ## Связанные расследования и материалы
 
 **Важно по теме:**
+- [AI-LASIK и Ray-Tracing: почему искусственный интеллект не защищает от регресса](/riski-i-posledstviya/ray-tracing-ai-lasik-marketing-i-riski/)
 - [Почему после ЛКЗ падает зрение](/pochemu-posle-lkz-padaet-zrenie-regress/)
 - [Регресс зрения после ЛКЗ](/regress-zreniya-posle-lkz/)
 - [Регресс через 5 лет после ЛКЗ](/regress-cherez-5-let-posle-lkz/)

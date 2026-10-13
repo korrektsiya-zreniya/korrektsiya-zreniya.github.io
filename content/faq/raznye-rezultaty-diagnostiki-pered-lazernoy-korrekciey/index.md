@@ -2,6 +2,7 @@
 title: "Разные результаты диагностики перед коррекцией зрения: почему расходятся минус и толщина роговицы"
 slug: raznye-rezultaty-diagnostiki-pered-lazernoy-korrekciey
 aliases:
+  - /raznye-rezultaty-diagnostiki-pered-lazernoy-korrekciey/
   - /faq/raznye-rezultaty-diagnostiki-pered-lazernoy-korrekciey/
 type: post
 date: 2026-10-13T10:30:00+03:00

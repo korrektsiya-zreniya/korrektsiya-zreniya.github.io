@@ -2,6 +2,7 @@
 title: "«Вдаль 100%, а телефон не вижу»: почему миопы после 40 лет теряют зрение вблизи после коррекции"
 slug: uhudshenie-zreniya-vblizi-posle-40-let-posle-korrekcii
 aliases:
+  - /uhudshenie-zreniya-vblizi-posle-40-let-posle-korrekcii/
   - /faq/uhudshenie-zreniya-vblizi-posle-40-let-posle-korrekcii/
 type: post
 date: 2026-10-13T11:45:00+03:00

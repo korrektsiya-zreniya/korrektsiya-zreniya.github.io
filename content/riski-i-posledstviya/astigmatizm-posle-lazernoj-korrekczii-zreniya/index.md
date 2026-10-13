@@ -129,6 +129,7 @@ tags:
 <div class="related-block">
 **Важно по теме:**
 
+- [Ошибка оси астигматизма и циклоторсия](/oshibka-osi-astigmatizma-ciklotorsiya-posle-korrekcii/)
 - [Ghosting: белые буквы двоятся](/belye-bukvy-dvoyatsya-ghosting-posle-lasik/)
 - [Двоение и засветы днём после ЛКЗ](/dvoenie-i-zasvety-dnem-posle-lkz/)
 - [Децентрация оптической зоны](/decentraciya-opticheskoj-zony/)

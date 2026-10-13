@@ -89,6 +89,7 @@ LASIK продается как "вечная свобода", а докорре
 
 **Читайте также:**
 
+- [Рецидивирующая эрозия роговицы после лазерной коррекции](/recidiviruyushchaya-eroziya-rogovicy-posle-lazernoy-korrekcii/)
 - [Симптомы и признаки врастания эпителия: как распознать вовремя](/vrastanie-epiteliya-pod-loskut-simptomy/)
 - [Почему докоррекция в разы опаснее первичной операции](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/)
 - [Вступить в чат пострадавших от ЛКЗ в Telegram](https://t.me/lasik_chat)

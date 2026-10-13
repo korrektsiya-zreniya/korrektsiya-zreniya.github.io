@@ -5,7 +5,10 @@ date: 2026-10-12T12:00:00+03:00
 lastmod: 2026-10-12T12:00:00+03:00
 description: "Реальная статистика 2607 жалоб пациентов и 1405 клинических историй после LASIK, Femto-LASIK и ФРК. Частота двоения, регресса, ночных аберраций и типичные ответы клиник."
 categories:
-  - riski-i-posledstviya
+  - otzyvy
+aliases:
+  - /riski-i-posledstviya/zhaloby-pacientov-posle-lazernoy-korrektsii/
+  - /otzyvy/zhaloby-pacientov-posle-lazernoy-korrektsii/
 tags:
   - жалобы пациентов
   - осложнения лазерной коррекции

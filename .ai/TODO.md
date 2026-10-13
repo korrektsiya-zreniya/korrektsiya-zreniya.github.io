@@ -98,6 +98,21 @@
 
 ### ⏳ В планах
 | Имя файла (старый сайт) | Заголовок (Новая статья) | Путь (новый сайт) |
-| :--- | :--- | :--- |
+| :--- | :--- | :---
 | halos.htm | Гало (Ореолы) | /content/pobochnye-effekty/oreoly-i-galo/index.md |
 | blurryvision.htm | Размытое зрение | /content/pobochnye-effekty/razmytoe-zrenie-posle-lasik/index.md |
+
+---
+
+## 🚀 Экспертные аналитические статьи на основе базы знаний lkz_knowledge.db (Октябрь 2026)
+
+### ✅ Опубликовано (Пул 1)
+- [x] **Несколько тысяч жалоб после лазерной коррекции зрения: статистика 2607 обращений и скрытые риски**: `/content/otzyvy/zhaloby-pacientov-posle-lazernoy-korrektsii/index.md` (1 735 слов)
+- [x] **Отказ в докоррекции: 5 причин, почему клиники не переделывают лазерную операцию**: `/content/oslozhneniya/otkaz-v-dokorrekcii-posle-lazernoy-operacii/index.md` (1 630 слов)
+- [x] **Разные результаты диагностики перед коррекцией зрения: почему расходятся минус и толщина роговицы**: `/content/faq/raznye-rezultaty-diagnostiki-pered-lazernoy-korrekciey/index.md` (1 737 слов)
+
+### ✅ Опубликовано (Пул 2 — расширение охвата без каннибализации)
+- [x] **«Капайте капли, это спазм»: почему клиники назначают капли при жалобах на недокоррекцию**: `/content/oslozhneniya/spazm-akkomodacii-posle-lazernoy-korrekcii-kapli/index.md` (1 745 слов)
+- [x] **Расчет ИОЛ при катаракте после лазерной коррекции зрения: скрытая ошибка на 2–4 диоптрии через 15–20 лет**: `/content/oslozhneniya/katarakta-i-raschet-iol-posle-lazernoy-korrekcii/index.md` (1 710 слов)
+- [x] **Травматическое смещение лоскута после LASIK: почему роговичный клапан не прирастает до конца**: `/content/riski-i-posledstviya/smeshchenie-loskuta-posle-lasik-travmy-sport/index.md` (1 687 слов)
+- [x] **«Вдаль 100%, а телефон не вижу»: почему миопы после 40 лет теряют зрение вблизи после коррекции**: `/content/faq/uhudshenie-zreniya-vblizi-posle-40-let-posle-korrekcii/index.md` (1 843 слова)

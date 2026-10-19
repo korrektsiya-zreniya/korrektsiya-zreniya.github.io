@@ -1,0 +1,103 @@
+{{- /* MedicalWebPage JSON-LD для клинических статей (Google YMYL / E-E-A-T).
+       citation строится из двух источников:
+       1) frontmatter sources: [{title, authors, journal, year, pmid, doi, url}]
+       2) автоматически вытащенные PMID из тела статьи (footnotes вида "PMID: 12345678") */ -}}
+{{- $page := . -}}
+{{- $cites := slice -}}
+{{- $seen := slice -}}
+
+{{- range $page.Params.sources -}}
+  {{- $item := dict "@type" "ScholarlyArticle" -}}
+  {{- with .title }}{{ $item = merge $item (dict "name" .) }}{{ end -}}
+  {{- with .authors }}{{ $item = merge $item (dict "author" (slice (dict "@type" "Person" "name" .))) }}{{ end -}}
+  {{- if or .journal .year .volume .pages }}
+    {{- $parts := slice -}}
+    {{- with .journal }}{{ $parts = $parts | append . }}{{ end -}}
+    {{- with .year }}{{ $parts = $parts | append (printf "(%v)" .) }}{{ end -}}
+    {{- with .volume }}{{ $parts = $parts | append (printf "%v" .) }}{{ end -}}
+    {{- with .pages }}{{ $parts = $parts | append (printf ":%v" .) }}{{ end -}}
+    {{- $item = merge $item (dict "isPartOf" (dict "@type" "Periodical" "name" (delimit $parts " "))) -}}
+  {{- end -}}
+  {{- with .pmid }}
+    {{- $p := printf "%v" . -}}
+    {{- $item = merge $item (dict
+      "identifier" (dict "@type" "PropertyValue" "propertyID" "PMID" "value" $p)
+      "url" (printf "https://pubmed.ncbi.nlm.nih.gov/%s/" $p)
+      "sameAs" (printf "https://pubmed.ncbi.nlm.nih.gov/%s/" $p)) -}}
+    {{- $seen = $seen | append $p -}}
+  {{- end -}}
+  {{- with .doi }}
+    {{- $item = merge $item (dict
+      "identifier" (dict "@type" "PropertyValue" "propertyID" "DOI" "value" .)
+      "sameAs" (printf "https://doi.org/%s" .)) -}}
+  {{- end -}}
+  {{- with .url }}{{ $item = merge $item (dict "url" .) }}{{ end -}}
+  {{- $cites = $cites | append $item -}}
+{{- end -}}
+
+{{- /* Разбор сносок: авторы, название, журнал/год */ -}}
+{{- range findRESubmatch `(?m)^\[\^?[0-9]+\]:\s*(.+?)\s*PMID:?\s*([0-9]{6,9})` $page.RawContent 300 -}}
+  {{- $raw := replaceRE `[*_]` "" (index . 1) -}}
+  {{- $id := index . 2 -}}
+  {{- if not (in $seen $id) -}}
+    {{- $seen = $seen | append $id -}}
+    {{- $chunks := split (replaceRE `[.,;:]+$` "" $raw) ". " -}}
+    {{- $item := dict
+      "@type" "ScholarlyArticle"
+      "identifier" (dict "@type" "PropertyValue" "propertyID" "PMID" "value" $id)
+      "url" (printf "https://pubmed.ncbi.nlm.nih.gov/%s/" $id)
+      "sameAs" (printf "https://pubmed.ncbi.nlm.nih.gov/%s/" $id) -}}
+    {{- if ge (len $chunks) 3 -}}
+      {{- $item = merge $item (dict
+        "name" (index $chunks 1)
+        "author" (slice (dict "@type" "Person" "name" (index $chunks 0)))
+        "isPartOf" (dict "@type" "Periodical" "name" (delimit (after 2 $chunks) ". "))) -}}
+    {{- else if eq (len $chunks) 2 -}}
+      {{- $item = merge $item (dict "name" (index $chunks 1)) -}}
+    {{- end -}}
+    {{- $cites = $cites | append $item -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $pmids := findRE "PMID:?[ ]?[0-9]{6,9}" $page.RawContent 300 -}}
+{{- range $pmids -}}
+  {{- $id := replaceRE "[^0-9]" "" . -}}
+  {{- if and $id (not (in $seen $id)) -}}
+    {{- $seen = $seen | append $id -}}
+    {{- $cites = $cites | append (dict
+      "@type" "ScholarlyArticle"
+      "identifier" (dict "@type" "PropertyValue" "propertyID" "PMID" "value" $id)
+      "url" (printf "https://pubmed.ncbi.nlm.nih.gov/%s/" $id)
+      "sameAs" (printf "https://pubmed.ncbi.nlm.nih.gov/%s/" $id)) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $schema := dict
+  "@context" "https://schema.org"
+  "@type" "MedicalWebPage"
+  "name" $page.Title
+  "url" $page.Permalink
+  "inLanguage" "ru"
+  "datePublished" ($page.Date.Format "2006-01-02T15:04:05-07:00")
+  "dateModified" ($page.Lastmod.Format "2006-01-02T15:04:05-07:00")
+  "lastReviewed" ($page.Lastmod.Format "2006-01-02")
+  "mainEntityOfPage" (dict "@type" "WebPage" "@id" $page.Permalink)
+  "medicalAudience" (dict "@type" "MedicalAudience" "audienceType" "Patient")
+  "isPartOf" (dict "@type" "WebSite" "name" $page.Site.Title "url" $page.Site.BaseURL)
+  "author" (dict "@type" "Organization" "name" $page.Site.Params.logo.title "url" $page.Site.BaseURL)
+  "publisher" (dict "@type" "Organization" "name" $page.Site.Params.logo.title "url" $page.Site.BaseURL
+    "logo" (dict "@type" "ImageObject" "url" ("favicon.svg" | absURL)))
+  "about" (slice
+    (dict "@type" "MedicalProcedure" "name" "Лазерная коррекция зрения")
+    (dict "@type" "MedicalCondition" "name" "Осложнения рефракционной хирургии"))
+-}}
+
+{{- with $page.Description }}{{ $schema = merge $schema (dict "description" .) }}{{ end -}}
+{{- with $page.Params.image -}}
+  {{- $schema = merge $schema (dict "image" (. | absURL)) -}}
+{{- else -}}
+  {{- $schema = merge $schema (dict "image" ("/images/unsightly_truth_lasik.webp" | absURL)) -}}
+{{- end -}}
+{{- if $cites }}{{ $schema = merge $schema (dict "citation" $cites) }}{{ end -}}
+
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>

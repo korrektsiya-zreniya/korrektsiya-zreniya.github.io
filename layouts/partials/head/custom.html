@@ -52,6 +52,11 @@
 }
 </script>
 {{ end }}
+{{- $medicalSections := slice "riski-i-posledstviya" "oslozhneniya" "pobochnye-effekty" "faq" "issledovaniya" "mify-o-lkz" "zamena-hrustalika" "lazernaya-koagulyaciya" "kakoj-metod-lazernoj-korrekcii-luchshe" "chto-delat-esli" "alternativy-lkz" "oborudovanie" "kliniki" "kniga-pravda-o-lazernoj-korrekcii" "radial-keratotomy" "sudebnye-dela" -}}
+{{- $isMedical := in $medicalSections .Section -}}
+{{- if $isMedical -}}
+{{ partial "head/schema-medical.html" . }}
+{{- else }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -81,6 +86,7 @@
   }
 }
 </script>
+{{- end }}
 {{- $bcItems := slice (dict "@type" "ListItem" "position" 1 "name" "Главная" "item" .Site.BaseURL) -}}
 {{- if ne .Section "" -}}
   {{- $sectitle := .CurrentSection.Title | default (humanize .Section) -}}

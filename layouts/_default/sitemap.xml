@@ -4,7 +4,7 @@
 {{- $sections := where .Site.Pages "Kind" "section" -}}
 {{- $sections = where $sections "Params.noindex" "!=" true -}}
 {{- $pages = $pages | append $root | append $sections -}}
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {{- range $pages }}
   {{- $sec := .Section }}
   {{- $prio := "0.5" }}
@@ -21,6 +21,16 @@
   {{- end }}
   <url>
     <loc>{{ .Permalink }}</loc>
+    {{- /* hreflang: самоссылка на русскую версию + x-default.
+           Когда появится английское зеркало (content/en/...), Hugo начнёт отдавать
+           .Translations и английский alternate подставится автоматически. */}}
+    <xhtml:link rel="alternate" hreflang="ru" href="{{ .Permalink }}"/>
+    {{- range .Translations }}
+    <xhtml:link rel="alternate" hreflang="{{ .Language.LanguageCode | default .Language.Lang }}" href="{{ .Permalink }}"/>
+    {{- end }}
+    {{- if not .Translations }}
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ .Permalink }}"/>
+    {{- end }}
     {{- if .Lastmod }}<lastmod>{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}</lastmod>{{ else if .Date }}<lastmod>{{ .Date.Format "2006-01-02T15:04:05-07:00" }}</lastmod>{{ end }}
     <changefreq>{{ $freq }}</changefreq>
     <priority>{{ $prio }}</priority>

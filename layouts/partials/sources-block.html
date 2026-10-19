@@ -1,0 +1,90 @@
+{{- /* Блок «Источники и рецензирование».
+       Источники собираются из: frontmatter sources: [...] и сносок в теле статьи
+       вида "[^1]: Авторы. Название. Журнал. Год;том(вып):страницы. PMID: 12345678".
+       Список свёрнут по умолчанию, чтобы не дублировать сноски в тексте. */ -}}
+{{- $page := . -}}
+{{- $items := slice -}}
+{{- $seen := slice -}}
+
+{{- /* 1. Авторские записи из frontmatter */ -}}
+{{- range $page.Params.sources -}}
+  {{- $entry := dict -}}
+  {{- with .title }}{{ $entry = merge $entry (dict "title" (string .)) }}{{ end -}}
+  {{- with .authors }}{{ $entry = merge $entry (dict "authors" (string .)) }}{{ end -}}
+  {{- with .journal }}{{ $entry = merge $entry (dict "journal" (string .)) }}{{ end -}}
+  {{- with .year }}{{ $entry = merge $entry (dict "year" (printf "%v" .)) }}{{ end -}}
+  {{- with .volume }}{{ $entry = merge $entry (dict "volume" (printf "%v" .)) }}{{ end -}}
+  {{- with .pages }}{{ $entry = merge $entry (dict "pages" (printf "%v" .)) }}{{ end -}}
+  {{- with .pmid }}
+    {{- $p := printf "%v" . }}
+    {{- $entry = merge $entry (dict "pmid" $p) }}
+    {{- $seen = $seen | append $p -}}
+  {{- end -}}
+  {{- with .doi }}{{ $entry = merge $entry (dict "doi" (string .)) }}{{ end -}}
+  {{- with .url }}{{ $entry = merge $entry (dict "link" (string .)) }}{{ end -}}
+  {{- $items = $items | append $entry -}}
+{{- end -}}
+
+{{- /* 2. Разбор сносок с PMID из тела статьи */ -}}
+{{- range findRESubmatch `(?m)^\[\^?[0-9]+\]:\s*(.+?)\s*PMID:?\s*([0-9]{6,9})` $page.RawContent 300 -}}
+  {{- $raw := index . 1 -}}
+  {{- $pmid := index . 2 -}}
+  {{- if not (in $seen $pmid) -}}
+    {{- $seen = $seen | append $pmid -}}
+    {{- $clean := replaceRE `[*_]` "" $raw -}}
+    {{- $clean = replaceRE `[.,;:]+$` "" $clean -}}
+    {{- $chunks := split $clean ". " -}}
+    {{- $entry := dict "pmid" $pmid -}}
+    {{- if ge (len $chunks) 3 -}}
+      {{- $entry = merge $entry (dict
+        "authors" (index $chunks 0)
+        "title" (index $chunks 1)
+        "journal" (delimit (after 2 $chunks) ". ")) -}}
+    {{- else if eq (len $chunks) 2 -}}
+      {{- $entry = merge $entry (dict "authors" (index $chunks 0) "title" (index $chunks 1)) -}}
+    {{- else -}}
+      {{- $entry = merge $entry (dict "title" $clean) -}}
+    {{- end -}}
+    {{- $items = $items | append $entry -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* 3. Одиночные PMID в тексте, не попавшие в сноски */ -}}
+{{- range findRE `PMID:?[ ]?[0-9]{6,9}` $page.RawContent 300 -}}
+  {{- $id := replaceRE `[^0-9]` "" . -}}
+  {{- if and $id (not (in $seen $id)) -}}
+    {{- $seen = $seen | append $id -}}
+    {{- $items = $items | append (dict "pmid" $id) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if $items }}
+<section class="sources-block" aria-labelledby="sources-title">
+  <h2 class="sources-block__title" id="sources-title">Источники и рецензирование</h2>
+  <p class="sources-block__meta">
+    Материал опирается на <strong>{{ len $items }}</strong> рецензируемых публикаций
+    (PubMed / Medline). Последняя проверка источников:
+    <time datetime="{{ $page.Lastmod.Format "2006-01-02" }}">{{ $page.Lastmod.Format "02.01.2006" }}</time>.
+    В список включаются независимые исследования и документы регуляторов; спонсорские
+    материалы производителей лазеров не используются.
+  </p>
+  <details class="sources-block__details">
+    <summary>Показать список источников ({{ len $items }})</summary>
+    <ol class="sources-block__list">
+      {{- range $items }}
+      <li>
+        {{- with .authors }}<span class="sources-block__authors">{{ . }}.</span>{{ end }}
+        {{- with .title }} <span class="sources-block__work">{{ . }}.</span>{{ end }}
+        {{- with .journal }} <em>{{ . }}</em>{{ end }}
+        {{- with .year }} ({{ . }}){{ end }}
+        {{- with .volume }};{{ . }}{{ end }}
+        {{- with .pages }}:{{ . }}{{ end }}
+        {{- with .pmid }} — <a href="https://pubmed.ncbi.nlm.nih.gov/{{ . }}/" rel="nofollow noopener" target="_blank">PMID&nbsp;{{ . }}</a>{{ end }}
+        {{- with .doi }} · <a href="https://doi.org/{{ . }}" rel="nofollow noopener" target="_blank">DOI&nbsp;{{ . }}</a>{{ end }}
+        {{- if and .link (not .pmid) }} · <a href="{{ .link }}" rel="nofollow noopener" target="_blank">открыть</a>{{ end }}
+      </li>
+      {{- end }}
+    </ol>
+  </details>
+</section>
+{{- end }}

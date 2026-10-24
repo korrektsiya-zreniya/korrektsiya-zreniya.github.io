@@ -1,23 +1,28 @@
-{{ $items := split (.Get "items") "||" }}
-{{ $len := len $items }}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-{{- range $idx, $item := $items }}
-{{- $parts := split $item "%%" }}{{- if eq (len $parts) 2 }}
-{{- $q := strings.ReplaceRE "^[\"]*|[\"]*$" "" (trim (index $parts 0) " ") }}{{- $a := strings.ReplaceRE "^[\"]*|[\"]*$" "" (trim (index $parts 1) " ") }}
-    {
-      "@type": "Question",
-      "name": {{ $q | plainify | jsonify }},
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": {{ $a | plainify | jsonify }}
-      }
-    }{{- if ne (add $idx 1) $len }},{{- end }}
+{{- /* FAQ: видимый аккордеон + FAQPage JSON-LD из одного источника данных.
+       Google требует, чтобы размеченные вопросы были видны на странице. */ -}}
+{{- $list := slice -}}
+{{- $pairs := slice -}}
+{{- range split (.Get "items") "||" -}}
+  {{- $parts := split . "%%" -}}
+  {{- if eq (len $parts) 2 -}}
+    {{- $q := replaceRE `^[\s"'«»„“”‘’]+|[\s"'«»„“”‘’]+$` "" (plainify (index $parts 0)) -}}
+    {{- $a := replaceRE `^[\s"'«»„“”‘’]+|[\s"'«»„“”‘’]+$` "" (plainify (index $parts 1)) -}}
+    {{- $list = $list | append (dict
+      "@type" "Question"
+      "name" $q
+      "acceptedAnswer" (dict "@type" "Answer" "text" $a)) -}}
+    {{- $pairs = $pairs | append (dict "q" $q "a" $a) -}}
+  {{- end -}}
+{{- end -}}
+{{- with $pairs }}
+<div class="faq-block">
+<h2>Вопросы и ответы</h2>
+{{- range . }}
+<details class="faq-item">
+<summary>{{ .q }}</summary>
+<div class="faq-answer"><p>{{ .a }}</p></div>
+</details>
 {{- end }}
+</div>
 {{- end }}
-  ]
-}
-</script>
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $list | jsonify | safeJS }}</script>

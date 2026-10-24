@@ -411,3 +411,31 @@ article table td {
 @media (prefers-color-scheme: dark) {
   .sources-block__meta { color: #b9b9b9; }
 }
+
+/* FAQ-аккордеон (faq-schema shortcode): видимые Q&A, соответствующие FAQPage JSON-LD */
+.faq-block { margin: 2rem 0 1rem; }
+.faq-block > h2 { margin-bottom: .8rem; }
+.faq-item {
+  border-top: 1px solid rgba(128,128,128,.28);
+  padding: .7rem 0;
+}
+.faq-item:last-child { border-bottom: 1px solid rgba(128,128,128,.28); }
+.faq-item summary {
+  cursor: pointer;
+  font-weight: 600;
+  line-height: 1.45;
+  list-style: none;
+  display: flex;
+  gap: .5rem;
+  align-items: baseline;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::before {
+  content: "+";
+  color: var(--highlightColor, #e22d30);
+  font-weight: 700;
+  flex: 0 0 auto;
+}
+.faq-item[open] summary::before { content: "–"; }
+.faq-answer { margin: .55rem 0 0 1.1rem; }
+.faq-answer p { margin: 0; }

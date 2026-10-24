@@ -75,18 +75,22 @@
 {{- $schema := dict
   "@context" "https://schema.org"
   "@type" "MedicalWebPage"
+  "@id" (printf "%s#webpage" $page.Permalink)
   "name" $page.Title
   "url" $page.Permalink
   "inLanguage" "ru"
   "datePublished" ($page.Date.Format "2006-01-02T15:04:05-07:00")
   "dateModified" ($page.Lastmod.Format "2006-01-02T15:04:05-07:00")
   "lastReviewed" ($page.Lastmod.Format "2006-01-02")
-  "mainEntityOfPage" (dict "@type" "WebPage" "@id" $page.Permalink)
+  "mainEntityOfPage" (dict "@type" "WebPage" "@id" (printf "%s#webpage" $page.Permalink))
   "medicalAudience" (dict "@type" "MedicalAudience" "audienceType" "Patient")
-  "isPartOf" (dict "@type" "WebSite" "name" $page.Site.Title "url" $page.Site.BaseURL)
-  "author" (dict "@type" "Organization" "name" $page.Site.Params.logo.title "url" $page.Site.BaseURL)
-  "publisher" (dict "@type" "Organization" "name" $page.Site.Params.logo.title "url" $page.Site.BaseURL
-    "logo" (dict "@type" "ImageObject" "url" ("favicon.svg" | absURL)))
+  "medicalSpecialty" "Ophthalmologic"
+  "isAccessibleForFree" true
+  "isPartOf" (dict "@type" "WebSite" "@id" (printf "%s#website" $page.Site.BaseURL) "name" $page.Site.Title "url" $page.Site.BaseURL)
+  "author" (dict "@type" "Organization" "@id" (printf "%s#organization" $page.Site.BaseURL) "name" $page.Site.Title "url" $page.Site.BaseURL
+    "sameAs" (slice "https://t.me/lasik_chat"))
+  "publisher" (dict "@type" "Organization" "@id" (printf "%s#organization" $page.Site.BaseURL) "name" $page.Site.Title "url" $page.Site.BaseURL
+    "logo" (dict "@type" "ImageObject" "url" ("web-app-manifest-512x512.png" | absURL) "width" 512 "height" 512))
   "about" (slice
     (dict "@type" "MedicalProcedure" "name" "Лазерная коррекция зрения")
     (dict "@type" "MedicalCondition" "name" "Осложнения рефракционной хирургии"))

@@ -119,7 +119,7 @@ aliases:
 
 - [Синдром сухого глаза после коррекции: проходит ли](/oslozhneniya/suhost-glaz-posle-lazernoj-korrekcii-zreniya/)
 - [Ночное зрение после ЛКЗ: гало и ореолы](/oslozhneniya/nochnoe-zrenie-posle-lazernoj-korrekczii/)
-- [Психологическое здоровье после коррекции: депрессия, тревога, ПТСР](/riski-i-posledstviya/lasik-i-psihicheskoe-zdorove/)
+- [Психологическое здоровье после коррекции: депрессия, тревога, ПТСР](/lasik-i-psihicheskoe-zdorove/)
 - [Депрессия после неудачной ЛКЗ](/depressiya-posle-lazernoj-korrekczii-zreniya/)
 - [Противопоказания к лазерной коррекции: полный список](/protivopokazaniya-k-lazernoj-korrekcii/)
 - [Сколько спать после коррекции: правила первых недель](/kak-spat-posle-lazernoj-korrekcii-zreniya/)

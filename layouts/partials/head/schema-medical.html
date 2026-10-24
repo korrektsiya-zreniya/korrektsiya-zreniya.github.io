@@ -41,7 +41,7 @@
   {{- $id := index . 2 -}}
   {{- if not (in $seen $id) -}}
     {{- $seen = $seen | append $id -}}
-    {{- $chunks := split (replaceRE `[.,;:]+$` "" $raw) ". " -}}
+    {{- $chunks := split (replaceRE `[\[\]().,;:]+$` "" $raw) ". " -}}
     {{- $item := dict
       "@type" "ScholarlyArticle"
       "identifier" (dict "@type" "PropertyValue" "propertyID" "PMID" "value" $id)

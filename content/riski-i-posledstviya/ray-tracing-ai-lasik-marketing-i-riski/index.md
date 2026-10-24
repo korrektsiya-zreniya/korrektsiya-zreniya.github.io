@@ -197,6 +197,6 @@ Ray-Tracing учитывает оптические аберрации хрус�
 * [Почему авторефрактометры в разных клиниках показывают разный результат: по какому рецепту настраивают лазер](/riski-i-posledstviya/raznye-dannye-avtorefraktometra-v-klinikah-oshibka-lazera/)
 * [Сколько дней нельзя носить линзы перед операцией: деформация роговицы и скрытый кератоконус](/riski-i-posledstviya/skolko-dnej-nelzya-nosit-linzy-pered-lazernoj-korrekciej-warpage/)
 * [Почему капли не помогают после ЛКЗ: роговичная нейропатия и токсический кератит от консервантов](/oslozhneniya/kapli-posle-lazernoj-korrekcii-ne-pomogayut-toksicheskij-keratit-bak/)
-* [Регресс близорукости после лазерной коррекции: почему возвращается минус](/riski-i-posledstviya/regress-miopii-posle-lazernoy-korrekcii/)
+* [Регресс близорукости после лазерной коррекции: почему возвращается минус](/riski-i-posledstviya/regress-posle-lazernoj-korrekczii-zreniya/)
 
 </div>****

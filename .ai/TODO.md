@@ -135,3 +135,12 @@
 - [x] **Почему капли не помогают после ЛКЗ: роговичная нейропатия и токсический кератит от консервантов (БАК)**: `/content/oslozhneniya/kapli-posle-lazernoj-korrekcii-ne-pomogayut-toksicheskij-keratit-bak/index.md` (1 955 слов)
 - [x] **AI-LASIK и Ray-Tracing: почему искусственный интеллект в новых лазерах не защищает от регресса и аберраций**: `/content/riski-i-posledstviya/ray-tracing-ai-lasik-marketing-i-riski/index.md` (2 340 слов)
 - [x] **Дисфункция мейбомиевых желез (ДМЖ) и блефарит после лазерной коррекции: почему веки горят годами**: `/content/oslozhneniya/disfunkciya-mejbomievyh-zhelez-blefarit-posle-lazernoj-korrekcii/index.md` (2 478 слов)
+
+## ✅ Опубликовано (научный хаб + методология статистики, 2026-10-19)
+- [x] `issledovaniya/nauchnye-issledovaniya-o-riskah-lazernoj-korrekcii` — сводка 11 рецензируемых исследований с PMID (1513 слов). Ссылка с главной.
+- [x] `riski-i-posledstviya/pochemu-oslozhneniya-lkz-schitayut-po-drugomu-1-procent` — разбор методологии «менее 1%» (1678 слов).
+- [x] Главная: блок `homepage-sections/science.md` («НАУЧНЫЕ ДОКАЗАТЕЛЬСТВА, А НЕ МНЕНИЯ») с таблицей цифр и кнопкой на хаб.
+- [x] Внедрены PMID 39653022 (Hei Lai 2025) в ДМЖ и статью о сухости; 39120021 (Tran & Manche 2024) в мета-анализ Bailey.
+- [x] Исправлены 11 битых внутренних ссылок (sectioned URL → root permalink) в 11 файлах.
+- [ ] Осталось: 60 legacy-битых ссылок (в осн. `kakoj-metod-lazernoj-korrekcii-luchshe`, `/rk-media/*`).
+- [ ] Осталось: EN-зеркало для реального hreflang.

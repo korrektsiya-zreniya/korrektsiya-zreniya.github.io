@@ -128,6 +128,8 @@ tags:
 
 Главная опасность заключается в переходе со 2-й на 3-ю и 4-ю стадии: если заблокированная железа не опорожняется в течение 6–12 месяцев, высокое давление секрета внутри альвеолы приводит к ее компрессионной атрофии. Железа рассасывается и замещается соединительной тканью — наступает **необратимый склероз (gland dropout)**, восстановить который невозможно никакими операциями [^7].
 
+Сколько это длится у реальных пациентов — вопрос отдельный. Hei Lai с соавторами обследовали пациентов после LASIK на сроках от 48 до 240 месяцев и обнаружили симптомы со стороны глазной поверхности и признаки дисфункции мейбомиевых желёз у 75% выборки [^9]. Двадцать лет — это уже не «послеоперационный период», а устойчивое состояние глазной поверхности; цифры такого порядка несовместимы с формулировкой «сухость пройдёт за две-три недели» (подробнее — в разборе [как считают статистику осложнений](/pochemu-oslozhneniya-lkz-schitayut-po-drugomu-1-procent/)).
+
 ---
 
 ## 4. Диагностика: почему обычного осмотра на щелевой лампе недостаточно
@@ -206,6 +208,7 @@ tags:
 [^6]: Dougherty JM, McCulley JP. Analysis of the free fatty acid component of meibomian secretions in chronic blepharitis. *Invest Ophthalmol Vis Sci*. 1986;27(1):52-56. PMID: 3941037
 [^7]: Arita R, Fukuoka S. Non-contact infrared meibography to assess meibomian gland morphology and function in dry eye. *Exp Eye Res*. 2020;197:108110. PMID: 32540356
 [^8]: Shetty R, Sethu S, Deshpande K, et al. Assessing clinical and molecular outcomes of prophylactic thermal pulsation therapy in refractive surgery. *Indian J Ophthalmol*. 2023;71(4):1456-1463. PMID: 37026292
+[^9]: Hei Lai KK, Hu Z, Chiu JT, et al. Long-term evaluation of ocular surface and meibomian gland function after laser-assisted in situ keratomileusis surgery. *Ophthalmic Res*. 2025;68(1):84-89. PMID: 39653022
 
 ---
 

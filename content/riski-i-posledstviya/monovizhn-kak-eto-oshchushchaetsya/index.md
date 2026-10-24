@@ -3,7 +3,6 @@ title: "Моновижн на практике: Как мозг борется �
 slug: monovizhn-kak-eto-oshchushchaetsya
 description: "Что на самом деле чувствует человек с моновижн (monovision)? Как мозг адаптируется к тому, что один глаз видит вблизи, а другой — вдаль, и какие подводные камни у этого метода."
 date: 2026-03-06
-thumbnail: "/monovizhn-kak-eto-oshchushchaetsya/monovision-sensory-experience.webp"
 keywords:
   - моновижн
   - monovision

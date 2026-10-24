@@ -4,7 +4,6 @@ slug: nalogovyj-vychet-za-lazernuyu-korrekciyu
 description: "Сколько вернут за лазерную коррекцию зрения: до 15 600 ₽ с 120 000 расходов, за кого можно получить (себя, spouse, детей), документы, сроки и 5 ошибок, из-за которых ФНС отказывает."
 date: 2026-08-10T12:00:00+03:00
 draft: false
-image: "/img/articles/nalogovyj-vychet-za-lazernuyu-korrekciyu.webp"
 tags:
   - riski-i-posledstviya
   - voprosy-i-otvety

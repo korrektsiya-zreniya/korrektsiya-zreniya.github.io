@@ -15,7 +15,6 @@ keywords:
   - правда о лазерной коррекции зрения осложнения
   - обман в клиниках офтальмологии
   - вся правда о lasik статистика
-image: "kak-nas-obmanyvayut-v-lazernoj-korrekcii-zreniya/marketing-obman.webp"
 
 aliases:
   - /riski-i-posledstviya/kak-nas-obmanyvayut-v-lazernoj-korrekcii-zreniya/

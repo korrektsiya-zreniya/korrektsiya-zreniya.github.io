@@ -17,7 +17,6 @@ tags:
   - kachestvo-zhizni
   - otzyvy-postradavshih
   - sovety-i-rekomendatsii
-thumbnail: "/kak-zhivut-posle-neudachnogo-lasika/zhizn-posle-neudachnogo-lasika.webp"
 type: post
 weight: 25
 

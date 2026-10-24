@@ -2,7 +2,6 @@
 title: "Глаукома и лазерная коррекция: Как операция «скрывает» потерю зрения"
 description: "Почему после лазерной коррекции зрения ( LASIK) тонометр показывает неправильное давление и как это ведет к пропуску начальной стадии глаукомы."
 date: 2026-02-20T00:00:00
-image: "/img/articles/glaukoma-i-lazernaya-korrekciya.webp"
 tags:
   - oslozhneniya
   - riski-i-posledstviya

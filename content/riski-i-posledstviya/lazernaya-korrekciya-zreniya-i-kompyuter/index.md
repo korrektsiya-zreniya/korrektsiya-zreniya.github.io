@@ -4,7 +4,6 @@ slug: lazernaya-korrekciya-zreniya-i-kompyuter
 description: "Почему после лазерной коррекции (LASIK, SMILE, ФРК) болят глаза от монитора, расплываются буквы, двоится текст и возникает непереносимость экранов. Реальные сроки и советы."
 date: 2026-06-16T15:30:00+03:00
 draft: false
-image: "/images/blurry-text-monitor-after-lasik.webp"
 tags:
   - riski-i-posledstviya
   - oslozhneniya

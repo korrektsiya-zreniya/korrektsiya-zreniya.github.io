@@ -2,7 +2,6 @@
 title: "Ожог роговицы и черное пятно перед глазом после лазерной коррекции"
 description: "Может ли лазер сжечь глаз? Почему появляется черное пятно по центру после операции, что такое Haze (хейз) и почему опасно удалять большие цилиндры (астигматизм)."
 date: 2026-02-20T00:00:00
-image: "/img/articles/ozhog-rogovicy-chernoe-pyatno-posle-lazera.webp"
 tags:
   - oslozhneniya
 keywords:

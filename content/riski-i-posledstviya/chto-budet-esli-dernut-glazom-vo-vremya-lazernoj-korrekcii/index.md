@@ -4,7 +4,6 @@ slug: chto-budet-esli-dernut-glazom-vo-vremya-lazernoj-korrekcii
 description: "Что реально произойдет, если случайно дернуть глазом или моргнуть во время лазерной коррекции зрения (LASIK, ФРК, SMILE). Задержка Eye-Tracker, децентрация абляции и потеря вакуума."
 date: 2026-06-16T15:00:00+03:00
 draft: false
-image: "/img/articles/dernut-glazom-vo-vremya-lasik.webp"
 tags:
   - riski-i-posledstviya
   - oslozhneniya

@@ -7,7 +7,6 @@ tags:
   - pobochnye-effekty
   - suhoj-glaz
 description: "Что делать, если после ЛКЗ глаза постоянно болят и жгут, а капли не помогают? Узнайте правду о нейропатической боли (NCP), повреждении нервов роговицы и почему клиники называют это обычным 'сухим глазом'."
-image: "corneal-neuralgia-confocal-images.webp"
 
 aliases:
   - /riski-i-posledstviya/nejropaticheskaya-bol-posle-korrekcii/

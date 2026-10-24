@@ -3,7 +3,6 @@
 title: "Ночные линзы (Ортокератология): Скрытые угрозы и реальный риск инфекций"
 description: "Правда об ортокератологических линзах. Почему они не лечат близорукость, риск потери зрения из-за инфекций и стоит ли мучить ими ребенка."
 date: 2026-02-20T00:00:00
-image: "/img/articles/nochnye-linzy-dlya-vostanovleniya-zreniya-otzyvy.webp"
 tags:
   - metody-lecheniya
 keywords:

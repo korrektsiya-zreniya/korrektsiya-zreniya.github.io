@@ -7,7 +7,6 @@ tags:
   - marketing
   - tekhnologii
 description: "Разбор рекламных уловок: что на самом деле стоит за названиями «3D-LASIK», «ИИ-моделирование» и «цифровой двойник глаза». Почему персонализация не гарантирует отсутствие осложнений."
-image: "marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/3d-lasik-ii-marketingovye-mify/

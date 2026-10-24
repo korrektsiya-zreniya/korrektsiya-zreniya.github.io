@@ -14,7 +14,6 @@ keywords:
   - признаки дислокации флэпа
   - сдвинулся лоскут после коррекции зрения
   - самодиагностика лоскута роговицы
-image: "mozhno-li-samomu-opredelit-chto-loskut-sdvinulsya/sdvig-loskuta-simptomy.webp"
 
 aliases:
   - /riski-i-posledstviya/mozhno-li-samomu-opredelit-chto-loskut-sdvinulsya/

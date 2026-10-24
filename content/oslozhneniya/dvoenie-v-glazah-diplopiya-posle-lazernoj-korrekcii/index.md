@@ -2,7 +2,6 @@
 title: "Двоение после лазерной коррекции: почему двоится в глазах и как лечить"
 description: "Двоение после лазерной коррекции зрения: гостинг и диплопия после LASIK и SMILE. Причины, лечение, склеральные линзы и когда пройдёт."
 date: 2026-02-20T00:00:00
-image: "/img/articles/dvoenie-v-glazah-posle-lazernoj-korrekcii.webp"
 tags:
   - oslozhneniya
   - nochnoe-zrenie
@@ -107,11 +106,6 @@ slug: dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii
 ---
 
 ## 3. Симуляция: Как это видит пациент
-
-<figure style="text-align: center;">
-  <img src="/img/articles/ghosted_images_simulation.webp" alt="Симуляция гостинга и двоения после ЛКЗ">
-  <figcaption>Типичный Ghosting: буквы имеют полупрозрачные тени, чтение становится невозможным без напряжения.</figcaption>
-</figure>
 
 В послеоперационный период форумы переполнены темами: **«двоятся буквы после лазерной коррекции форум»**, где прооперированные пытаются выяснить, пройдет ли этот дефект самостоятельно.
 

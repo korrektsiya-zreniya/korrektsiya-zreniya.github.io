@@ -7,7 +7,6 @@ tags:
   - obraz-zhizni
   - zdorove
 description: "Как инъекции ботокса и филлеров могут спровоцировать тяжелый синдром сухого глаза или проблемы с веками после лазерной коррекции. Почему косметологи и офтальмологи редко общаются друг с другом."
-image: "marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/botoks-fillery-posle-lkz/

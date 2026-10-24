@@ -7,7 +7,6 @@ tags:
   - sudebnyj-isk
   - riski
 description: "Разбор судебных исков к клиникам лазерной коррекции. Сколько отсудила пациентка из Казахстана за потерю глаза и почему в России «цена глаза» часто не превышает стоимости самой операции."
-image: "criminal-case-reviews.webp"
 
 aliases:
   - /riski-i-posledstviya/skolko-stoit-poteryannyj-glaz-kompensacii/

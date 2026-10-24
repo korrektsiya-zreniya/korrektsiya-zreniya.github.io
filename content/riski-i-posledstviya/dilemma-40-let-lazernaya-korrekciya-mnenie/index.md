@@ -2,7 +2,6 @@
 title: "Дилемма 42 лет: Лазерная коррекция близорукости — стоит ли делать в этом возрасте?"
 description: "Отзывы о лазерной коррекции зрения в 42-45 лет. Почему убрав близорукость, вы сразу получите очки для чтения, и что такое ПРЕСБИОПИЯ."
 date: 2026-02-20T00:00:00
-image: "/img/articles/dilemma-40-let-lazernaya-korrekciya-mnenie.webp"
 tags:
   - riski-i-posledstviya
   - oslozhneniya

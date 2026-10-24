@@ -2,7 +2,6 @@
 title: "Лазерное лечение глаукомы: СЛТ, трабекулопластика и отзывы пациентов"
 description: "Всё о современных методах лазерного лечения глаукомы. Плюсы и минусы СЛТ, как проходит процедура и помогает ли она отказаться от капель."
 date: 2026-02-20T00:00:00
-image: "/img/articles/lechenie-glaukomy-lazerom-plyusy-i-minusy.webp"
 tags:
   - metody-lecheniya
 keywords:

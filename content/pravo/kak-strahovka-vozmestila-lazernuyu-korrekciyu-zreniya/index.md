@@ -17,7 +17,6 @@ tags:
   - strakhovka
   - kompensaciya
   - oms
-thumbnail: "/kak-strahovka-vozmestila-lazernuyu-korrekciyu-zreniya/strahovka-vozmestila.webp"
 type: post
 
 aliases:

@@ -4,7 +4,6 @@ slug: neobratimost-lazernoj-korrekczii-zreniya
 description: "Почему лазерная коррекция необратима: лазер испаряет часть стромы роговицы, и эта ткань не регенерирует. Последствия необратимости ЛКЗ."
 date: 2026-06-16T12:00:00+03:00
 draft: false
-image: "/img/articles/neobratimost-lazernoj-korrekczii.webp"
 tags:
   - riski-i-posledstviya
 keywords:

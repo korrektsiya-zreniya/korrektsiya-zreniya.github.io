@@ -3,7 +3,6 @@
 title: "Не получилось прикрепить сетчатку глаза лазером: Почему ППЛК не помогает?"
 description: "Что делать, если после лазерной коагуляции (ППЛК) сетчатка не «приварилась»? Причины неудач, риски отслойки и когда нужна витрэктомия."
 date: 2026-02-20T00:00:00
-image: "/img/articles/ne-poluchilos-prikrepit-setchatku-lazerom.webp"
 tags:
   - oslozhneniya
   - riski-i-posledstviya

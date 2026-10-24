@@ -2,7 +2,6 @@
 title: "Как уменьшить Гало после лазерной коррекции: Правда о чудо-каплях"
 description: "Ночью глаза слепят фонари и встречные фары? Почему гало после лазерной коррекции (LASIK, SMILE) не лечится докоррекцией, и чем опасны капли для сужения зрачка (Бримонидин)."
 date: 2026-02-20T00:00:00
-image: "/img/articles/kak-umenshit-galo-i-glare-posle-korrekcii.webp"
 tags:
   - metody-lecheniya
   - nochnoe-zrenie

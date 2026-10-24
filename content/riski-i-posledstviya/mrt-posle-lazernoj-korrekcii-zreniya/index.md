@@ -14,7 +14,6 @@ keywords:
   - есть ли металл в глазах после коррекции
   - можно ли делать мрт головного мозга после операции на глаза
   - противопоказания к мрт после лкз
-image: "mrt-posle-lazernoj-korrekcii-zreniya/mrt-posle-lkz.webp"
 
 aliases:
   - /riski-i-posledstviya/mrt-posle-lazernoj-korrekcii-zreniya/

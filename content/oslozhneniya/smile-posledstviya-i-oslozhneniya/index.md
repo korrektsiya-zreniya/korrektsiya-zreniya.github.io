@@ -4,7 +4,6 @@ slug: smile-posledstviya-i-oslozhneniya
 description: "Осложнения и последствия лазерной коррекции зрения SMILE и SMILE PRO. Реальные отзывы пострадавших: потеря вакуума (suction loss), почему не делают докоррекцию, двоение и туман."
 date: 2026-06-16T19:00:00+03:00
 draft: false
-image: "/img/articles/dvoenie-posle-smile-smile-pro.webp"
 tags:
   - smile
   - smile-pro

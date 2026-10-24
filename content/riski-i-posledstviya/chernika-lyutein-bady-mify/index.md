@@ -7,7 +7,6 @@ tags:
   - zdorove
   - marketing
 description: "Честный разбор популярных добавок для зрения. Помогают ли витамины при осложнениях после лазерной коррекции и почему врачи назначают их вместо реального лечения."
-image: "marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/chernika-lyutein-bady-mify/

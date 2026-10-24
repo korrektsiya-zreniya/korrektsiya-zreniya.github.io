@@ -13,7 +13,6 @@ keywords:
   - дмс лазерная коррекция зрения риски
   - претензия к клинике офтальмологии образец
   - суд с клиникой микрохирургии глаза
-image: "pochemu-strahovka-ne-pokroet-oslozhneniya/insurance-contract.webp"
 
 aliases:
   - /riski-i-posledstviya/pochemu-strahovka-ne-pokroet-oslozhneniya/

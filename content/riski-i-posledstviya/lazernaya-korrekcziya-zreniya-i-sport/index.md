@@ -4,7 +4,6 @@ slug: lazernaya-korrekcziya-zreniya-i-sport
 description: "Спорт после лазерной коррекции зрения (LASIK, SMILE, ФРК): правила тренировок в спортзале, бодибилдинг, бег, бокс и единоборства. Почему лоскут не прирастает никогда."
 date: 2026-06-16T16:30:00+03:00
 draft: false
-image: "/images/lasik-flap-dislodged-by-screwdriver(NEJM).webp"
 tags:
   - riski-i-posledstviya
   - sport-i-aktivnost

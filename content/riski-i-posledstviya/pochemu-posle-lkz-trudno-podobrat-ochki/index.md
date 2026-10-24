@@ -8,7 +8,6 @@ tags:
   - kachestvo-zhizni
   - skleralnye-linzy
 description: "Многие пациенты после лазерной коррекции сталкиваются stumbling с тем, что обычные очки или линзы больше не дают четкого зрения. Разбираемся, почему изменения роговицы необратимы и как с этим жить."
-image: "pochemu-posle-lkz-trudno-podobrat-ochki/marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/pochemu-posle-lkz-trudno-podobrat-ochki/

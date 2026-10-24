@@ -6,7 +6,6 @@ aliases:
 type: post
 date: 2026-02-20
 description: "Правдиво о том, до скольки лет стоит делать лазерную коррекцию, и почему после 40-45 лет операция уничтожит ваше чтение, ускорит пресбиопию и катаракту."
-image: "/img/articles/lazernaya-korrekciya-zreniya-vozrast.webp"
 tags:
   - riski-i-posledstviya
   - kachestvo-zhizni

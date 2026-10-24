@@ -6,6 +6,8 @@
   {{ $resized := .Resize (printf "%s webp" $size) }}
   <img src="{{ $resized.RelPermalink }}" alt="{{ $alt }}" loading="lazy" decoding="async">
 {{ else }}
-  <!-- fallback если картинка не найдена -->
+  {{/* фолбэк только для абсолютных путей: отсутствующий ресурс не должен давать битый <img> */}}
+  {{ if hasPrefix $src "/" }}
   <img src="{{ $src }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+  {{ end }}
 {{ end }}

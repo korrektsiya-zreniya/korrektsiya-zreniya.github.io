@@ -40,8 +40,8 @@ keywords:
 
 ### ✍️ Рассказать свою историю
 
-Заполните форму — и мы опубликуем ваше письмо в этом разделе:
+Напишите нам — и мы опубликуем ваше письмо в этом разделе:
 
-<p style="text-align:center;margin:1.5rem 0;"><a href="ССЫЛКА_НА_ФОРМУ" style="display:inline-block;padding:0.9rem 2rem;font-size:1.1rem;font-weight:bold;" class="btn">✍️ Написать открытое письмо</a></p>
+<p style="text-align:center;margin:1.5rem 0;"><a href="https://t.me/lasik_chat" target="_blank" rel="noopener" style="display:inline-block;padding:0.9rem 2rem;font-size:1.1rem;font-weight:bold;" class="btn">✍️ Написать открытое письмо</a></p>
 
-*Форма откроется в новом окне (Google Формы). Заполнение займёт 5–10 минут.*
+*Откроется чат в Telegram. Анонимность гарантируем: публикуем только то, что вы разрешите.*

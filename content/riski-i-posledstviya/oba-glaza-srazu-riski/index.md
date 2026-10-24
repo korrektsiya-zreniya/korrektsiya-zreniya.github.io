@@ -7,7 +7,6 @@ tags:
   - oslozhneniya
   - marketing
 description: "Почему в лазерной коррекции принято оперировать оба глаза одновременно? Разбор опасной практики, которая лишает пациента шанса на нормальный исход в случае ошибки."
-image: "medical-error-lasik.webp"
 
 aliases:
   - /riski-i-posledstviya/oba-glaza-srazu-riski/

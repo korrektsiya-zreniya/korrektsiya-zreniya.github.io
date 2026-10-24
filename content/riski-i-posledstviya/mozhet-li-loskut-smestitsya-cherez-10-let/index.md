@@ -18,7 +18,6 @@ tags:
   - riski
   - loskut
   - lasik
-thumbnail: "/mozhet-li-loskut-smestitsya-cherez-10-let/loskut-10-let.webp"
 type: post
 weight: 12
 

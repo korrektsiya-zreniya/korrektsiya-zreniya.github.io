@@ -7,7 +7,6 @@ tags:
   - psihologiya
   - obraz-zhizni
 description: "Почему родственники часто обесценивают жалобы пациента после ЛКЗ и как донести до них, что ваши страдания — не выдумка. Практические советы по коммуникации в семье."
-image: "marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/kak-obyasnit-oslozhneniya-blizkim/

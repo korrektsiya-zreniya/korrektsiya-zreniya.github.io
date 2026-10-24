@@ -9,7 +9,6 @@ tags:
   - obman
   - marketing
 description: "В России до сих пор отсутствуют единые утвержденные клинические рекомендации Минздрава по проведению лазерной коррекции зрения. Узнайте, как этот правовой пробел позволяет клиникам избегать ответственности за врачебные ошибки."
-image: "medical-error-lasik.webp"
 
 aliases:
   - /riski-i-posledstviya/pravovoj-vakuum-i-klinicheskie-rekomendacii/

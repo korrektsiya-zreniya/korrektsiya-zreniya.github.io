@@ -3,7 +3,6 @@ title: "Когда врач ошибается: Случаи перепутан�
 slug: vrachebnye-oshibki-pereputali-glaza
 description: "Человеческий фактор в лазерной коррекции зрения. Бывают ли случаи, когда врач путает глаза пациента или вводит неверные данные в лазер? Реальные истории и механизмы защиты."
 date: 2026-03-06
-thumbnail: "/vrachebnye-oshibki-pereputali-glaza/medical-error-consultation.webp"
 keywords:
   - врачебная ошибка офтальмолога
   - перепутали глаза ласик

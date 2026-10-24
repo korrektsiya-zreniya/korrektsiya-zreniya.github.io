@@ -2,7 +2,6 @@
 title: "Синдром визуального снега (Visual Snow) после лазерной коррекции зрения"
 description: "Визуальный снег после ЛКЗ по PubMed: аберрантные кортикальные осцилляции (Hsiao 2026), нейроофтальмологические находки (Park 2025), терапия MBCT-vision (Wong), ТМС (Neri 2026). Триггеры и что делать."
 date: 2026-02-20T00:00:00
-image: "/img/articles/vizualnyy-sneg-posle-lazernoy-korrekcii.webp"
 tags:
   - oslozhneniya
   - pobochnye-effekty

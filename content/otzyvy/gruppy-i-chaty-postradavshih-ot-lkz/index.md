@@ -2,7 +2,6 @@
 title: "Группы и чаты пострадавших от лазерной коррекции зрения"
 description: "Где найти поддержку после неудачной ЛКЗ? Список активных Telegram-чатов, групп ВКонтакте и форумов для людей с осложнениями после LASIK, SMILE и ФРК."
 date: 2026-02-19T00:00:00
-image: "/img/articles/gruppy-postradavshih-lkz.webp"
 tags:
   - podderzhka
   - otzyvy

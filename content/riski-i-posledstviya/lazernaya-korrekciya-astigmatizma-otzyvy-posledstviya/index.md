@@ -2,7 +2,6 @@
 title: "Лазерная коррекция при астигматизме: предсказуемость, риски, границы метода"
 description: "Коррекция астигматизма по PubMed 2026: векторные исходы Trans-PRK (Prodescu), SMILE Pro на VISUMAX 800 (Tran), сравнение с Фемто-LASIK (Phan), контраст после SMILE PRO. Регресс, иррегулярный астигматизм, склеральные линзы."
 date: 2026-02-20T00:00:00
-image: "/img/articles/lazernaya-korrekciya-astigmatizma-otzyvy.webp"
 tags:
   - metody-lecheniya
 keywords:

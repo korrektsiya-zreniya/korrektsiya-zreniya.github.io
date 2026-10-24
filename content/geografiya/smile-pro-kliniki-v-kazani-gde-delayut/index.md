@@ -4,7 +4,6 @@ slug: smile-pro-kliniki-v-kazani-gde-delayut
 description: "Где делают SMILE PRO в Казани: обзор клиник (Корд, Кузляр, Расческов, Смотри), лазеры VisuMax 800 и VisuMax 500, реальные цены на операцию в Татарстане и риски."
 date: 2026-06-16T13:30:00+03:00
 draft: false
-image: "/img/articles/smile-pro-kliniki-moskva.webp"
 tags:
   - kliniki
   - smile-pro

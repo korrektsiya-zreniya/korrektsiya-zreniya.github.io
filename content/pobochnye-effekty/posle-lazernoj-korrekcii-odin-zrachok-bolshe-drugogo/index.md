@@ -15,7 +15,6 @@ tags:
   - pobochnye-effekty
   - zrachki
   - anizokoriya
-thumbnail: "/posle-lazernoj-korrekcii-odin-zrachok-bolshe-drugogo/raznye-zrachki.webp"
 type: post
 
 aliases:

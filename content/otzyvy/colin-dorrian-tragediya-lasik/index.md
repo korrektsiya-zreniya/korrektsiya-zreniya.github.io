@@ -3,7 +3,6 @@
 title: "Колин Дорриан: Трагедия, которая заставила США заговорить о жертвах LASIK"
 description: "История Колина Дорриана — студента-медика, чья смерть после неудачной лазерной коррекции зрения в корне изменила отношение FDA к безопасности LASIK в США."
 date: 2026-02-20T00:00:00
-image: "/img/articles/colin-dorrian-tragediya-lasik.webp"
 tags:
   - otzyvy-postradavshih
   - suiczid

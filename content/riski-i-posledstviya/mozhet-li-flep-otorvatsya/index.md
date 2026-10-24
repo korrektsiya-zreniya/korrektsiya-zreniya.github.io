@@ -15,7 +15,6 @@ keywords:
   - травма глаза после лазерной коррекции
   - прочность роговицы после lasik
   - потеря флэпа последствия
-image: "mozhet-li-flep-otorvatsya/flep-otorvalsya.webp"
 
 aliases:
   - /riski-i-posledstviya/mozhet-li-flep-otorvatsya/

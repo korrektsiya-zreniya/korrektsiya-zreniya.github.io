@@ -2,7 +2,6 @@
 title: "Индуцированный неправильный астигматизм после лазерной коррекции зрения"
 description: "До лазерной коррекции был только 'минус', а после — появился сложный астигматизм и зрение скачет? Что такое индуцированный астигматизм и почему это осложнение не лечится очками."
 date: 2026-02-20T00:00:00
-image: "/img/articles/inducirovannyj-astigmatizm-posle-lazernoy-korrekcii.webp"
 tags:
   - oslozhneniya
   - pobochnye-effekty

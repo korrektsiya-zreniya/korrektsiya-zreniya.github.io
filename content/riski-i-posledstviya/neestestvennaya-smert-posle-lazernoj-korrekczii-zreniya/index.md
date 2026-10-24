@@ -2,7 +2,6 @@
 title: "Депрессия и суицид после LASIK: Теневая сторона идеального зрения"
 description: "Почему лазерная коррекция зрения может привести к потере смысла жизни. Хроническая боль, роговичная невралгия и истории тех, кто не смог пережить последствия."
 date: 2026-02-20T00:00:00
-image: "/img/articles/depression-and-suicide-after-lasik.webp"
 tags:
   - oslozhneniya
   - riski-i-posledstviya

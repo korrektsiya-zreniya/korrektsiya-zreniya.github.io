@@ -15,7 +15,6 @@ keywords:
   - когда можно действующему сотруднику мвд приступать к работе после лазерной коррекции зрения
   - больничный после лазерной операции мвд
   - лазерная коррекция зрения ввк мвд
-image: "lovushka-vvk-mvd-fsb-posle-lkz/marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/lovushka-vvk-mvd-fsb-posle-lkz/

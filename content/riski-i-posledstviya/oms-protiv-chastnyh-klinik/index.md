@@ -8,7 +8,6 @@ tags:
   - oslozhneniya
   - sudebnyj-isk
 description: "Частные клиники лазерной коррекции обожают ваши деньги, но ненавидят ваши проблемы. Узнайте, почему после неудачной операции вас отправят лечиться в обычную глазную больницу по ОМС и как это работает."
-image: "marketing-scam.webp"
 
 aliases:
   - /riski-i-posledstviya/oms-protiv-chastnyh-klinik/

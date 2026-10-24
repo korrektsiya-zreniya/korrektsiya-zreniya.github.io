@@ -3,7 +3,6 @@ title: "Негативные отзывы о лазерной коррекции
 description: "Негативные отзывы о LASIK, ФРК и SMILE — с научной проверкой: качество зрения после wavefront-операций (Chung JRS 2026), удовлетворённость топо-гайдед LASIK (Brunson 2025), предпочтения пациентов (Beshtawi 2025). Какие жалобы подтверждаются данными, а какие — маркетинговый шум."
 date: 2026-02-19T00:00:00
 lastmod: 2026-08-29
-image: "/img/articles/negativnye-otzyvy-lasik.webp"
 tags:
   - otzyvy
   - negativnyj-opyt

@@ -2,7 +2,6 @@
 title: "Сравнение эксимерных лазеров: Wavelight EX500, Schwind Amaris и Teneo. Маркетинг или реальная разница?"
 description: "Какой лазер лучше для коррекции зрения? Разбираем частоту (Гц), eye-tracker и маркетинговые уловки клиник вокруг Wavelight EX500, Schwind Amaris 1050RS и Bausch+Lomb Teneo 317."
 date: 2026-02-20T00:00:00
-image: "/img/articles/sravnenie-lazerov-wavelight-schwind.webp"
 tags:
   - metody-lecheniya
   - kak-vybrat-kliniku

@@ -94,7 +94,11 @@
 
 {{- with $page.Description }}{{ $schema = merge $schema (dict "description" .) }}{{ end -}}
 {{- with $page.Params.image -}}
-  {{- $schema = merge $schema (dict "image" (. | absURL)) -}}
+  {{- $img := . -}}
+  {{- if not (hasPrefix $img "/") -}}
+    {{- with $page.Resources.GetMatch $img -}}{{- $img = .RelPermalink -}}{{- end -}}
+  {{- end -}}
+  {{- $schema = merge $schema (dict "image" ($img | absURL)) -}}
 {{- else -}}
   {{- $schema = merge $schema (dict "image" ("/images/unsightly_truth_lasik.webp" | absURL)) -}}
 {{- end -}}

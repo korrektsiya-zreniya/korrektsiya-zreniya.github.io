@@ -4,7 +4,6 @@ title: "Бесплатная лазерная коррекция зрения п
 description: "Можно ли сделать лазерную коррекцию зрения бесплатно инвалиду или по полису ОМС в России? Разбираем законодательство, квоты и почему ЛКЗ считается косметической услугой."
 date: 2026-02-20T00:00:00
 lastmod: 2026-08-29
-image: "/img/articles/besplatnaya-lazernaya-korrekciya-zreniya.webp"
 tags:
   - voprosy-i-otvety
   - metody-lecheniya

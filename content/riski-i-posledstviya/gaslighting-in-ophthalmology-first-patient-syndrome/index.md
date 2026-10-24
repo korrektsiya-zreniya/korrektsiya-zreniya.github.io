@@ -8,7 +8,6 @@ tags:
   - obman
   - oslozhneniya
 description: "«У нас такое впервые», «Вы — единственный пациент с такой проблемой» — почему врачи лгут об уникальности ваших осложнений и как это разрушает психику."
-image: "gaslighting-in-ophthalmology-first-patient-syndrome/marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/gaslighting-in-ophthalmology-first-patient-syndrome/

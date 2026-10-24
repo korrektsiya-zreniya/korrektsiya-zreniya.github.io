@@ -15,7 +15,6 @@ keywords:
   - ворсинка под флепом последствия
   - промывание интерфейса после ласик
   - длк после лазерной коррекции
-image: "volosinka-pod-flep-lasik/volosinka-pod-flep.webp"
 aliases:
   - /riski-i-posledstviya/volosinka-pod-flep-lasik/
   - /kosmetika-pod-loskutom/

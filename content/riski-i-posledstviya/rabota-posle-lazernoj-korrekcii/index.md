@@ -3,7 +3,6 @@ title: "Через сколько можно работать после лаз�
 description: "Сколько дней реально восстанавливается зрение после ЛКЗ — компьютер, спорт, вождение. Обещания клиник vs реальность: сухость за экраном, мерцание, нестабильность."
 date: 2026-06-16T12:00:00+03:00
 draft: false
-image: "/img/articles/rabota-posle-lazernoj-korrekcii.webp"
 tags:
   - riski-i-posledstviya
   - voprosy-i-otvety

@@ -16,7 +16,6 @@ tags:
   - riski
   - loskut
   - reabilitaciya
-thumbnail: "/mozhno-li-spat-licom-v-podushku-posle-lasik/son-posle-lasik.webp"
 type: post
 weight: 24
 

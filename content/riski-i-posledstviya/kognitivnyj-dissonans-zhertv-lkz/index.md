@@ -7,7 +7,6 @@ tags:
   - marketing
   - riski
 description: "Вы заплатили 100 000 рублей за операцию, а зрение стало хуже. Почему ваш мозг заставляет вас верить, что это «нормально»? Разбираем психологию когнитивного диссонанса и «синдром выжившего» в лазерной коррекции."
-image: "marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/kognitivnyj-dissonans-zhertv-lkz/

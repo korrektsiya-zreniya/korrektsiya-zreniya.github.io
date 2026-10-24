@@ -2,7 +2,6 @@
 title: "ФРК (PRK) или ЛАСИК: почему старый метод безопаснее, но клиники молчат про боль"
 description: "ФРК vs ЛАСИК по данным 2026: сравнение боли и сухости (Kang AJO/JAMA), оптимизация митомицина С против хейза (Soares, Okasha), амниотическая мембрана (Hopkinson). Кому поверхностная техника безопаснее в горизонте лет."
 date: 2026-02-20T00:00:00
-image: "/img/articles/frk-prk-lazernaya-korrekciya-zreniya-otzyvy.webp"
 tags:
   - metody-lecheniya
   - reabilitaciya

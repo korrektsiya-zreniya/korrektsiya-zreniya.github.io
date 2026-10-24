@@ -3,7 +3,6 @@ title: "Что будет, если пошевелить глазом во вр�
 slug: chto-budet-esli-poshevelit-glazom-vo-vremya-operacii
 description: "Разбор маркетинговых сказок об Eye-tracking 1000 Гц. Почему движение глаза во время лазерной коррекции всегда влияет на точность, несмотря на системы слежения."
 date: 2025-03-27T16:00:00+03:00
-image: "/images/eye-tracker-latency-misconception.webp"
 keywords:
   - что будет если пошевелить глазом во время операции
   - eye-tracking 1000 Гц мифы

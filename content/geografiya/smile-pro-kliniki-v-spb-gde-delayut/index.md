@@ -4,7 +4,6 @@ slug: smile-pro-kliniki-v-spb-gde-delayut
 description: "Где делают SMILE PRO в Санкт-Петербурге: клиники, лазер VisuMax 800 и VisuMax 500, реальные цены на коррекцию в СПб, сравнение с CLEAR и скрытые риски."
 date: 2026-06-16T13:00:00+03:00
 draft: false
-image: "/img/articles/smile-pro-kliniki-moskva.webp"
 tags:
   - kliniki
   - smile-pro

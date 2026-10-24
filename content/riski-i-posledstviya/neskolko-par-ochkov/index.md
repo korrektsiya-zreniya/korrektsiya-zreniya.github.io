@@ -4,7 +4,6 @@ slug: neskolko-par-ochkov
 aliases:
   - /neskolko-par-ochkov/
   - /riski-i-posledstviya/neskolko-par-ochkov/
-thumbnail: /wp-content/uploads/2025/04/scale_1200-4.jpeg
 type: post
 date: 2025-01-01
 description: "Оптический парадокс лазерной коррекции: почему после 40–45 лет прооперированные пациенты вынуждены покупать 2–3 пары очков для разных дистанций (чтение, монитор, ночное вождение)."

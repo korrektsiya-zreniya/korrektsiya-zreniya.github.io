@@ -3,7 +3,6 @@
 title: "Когда можно тереть глаза и краситься после лазерной коррекции зрения?"
 description: "Полный график ограничений после операции: когда можно умываться, тереть глаза, использовать косметику и посещать баню."
 date: 2026-02-20T00:00:00
-image: "/img/articles/kogda-mozhno-teret-glaza-i-krasitsya.webp"
 tags:
   - voprosy-i-otvety
   - riski-i-posledstviya

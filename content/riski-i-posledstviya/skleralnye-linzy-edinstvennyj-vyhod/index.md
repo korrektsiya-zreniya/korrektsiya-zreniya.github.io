@@ -14,7 +14,6 @@ keywords:
   - жесткие контактные линзы при кератоконусе стоимость
   - как привыкнуть к склеральным линзам
   - зрение не корректируется очками после операции
-image: "skleralnye-linzy-edinstvennyj-vyhod/scleral-lens.webp"
 
 aliases:
   - /riski-i-posledstviya/skleralnye-linzy-edinstvennyj-vyhod/

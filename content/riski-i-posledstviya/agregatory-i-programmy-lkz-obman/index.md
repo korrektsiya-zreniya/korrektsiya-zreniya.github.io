@@ -16,7 +16,6 @@ keywords:
   - лазерная коррекция зрения отзывы
   - обман агрегаторы лкз
   - дешевая лазерная коррекция
-image: "agregatory-i-programmy-lkz-obman/testimonial-woman.webp"
 
 aliases:
   - /riski-i-posledstviya/agregatory-i-programmy-lkz-obman/

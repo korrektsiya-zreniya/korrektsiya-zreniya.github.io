@@ -18,7 +18,6 @@ tags:
   - riski
   - loskut
   - lasik
-thumbnail: "/mozhet-li-loskut-smestitsya-cherez-god-posle-lasik/loskut-god.webp"
 type: post
 weight: 21
 

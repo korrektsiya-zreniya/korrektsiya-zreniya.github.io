@@ -8,7 +8,6 @@ tags:
   - sport
   - riski
 description: "Лазерная коррекция зрения и контактные виды спорта — опасное сочетание. Узнайте, почему лоскут (флэп) никогда не прирастает полностью и чем грозит обычный удар мячом спустя годы после операции."
-image: "movement-risk-laser-correction.webp"
 
 aliases:
   - /riski-i-posledstviya/sport-posle-lasik-riski/

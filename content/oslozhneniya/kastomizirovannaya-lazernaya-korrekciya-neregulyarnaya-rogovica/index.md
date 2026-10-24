@@ -18,7 +18,6 @@ tags:
   - oslozhneniya
   - nauchnye-dannye
   - topografiya
-thumbnail: "/kastomizirovannaya-lazernaya-korrekciya-neregulyarnaya-rogovica/tcat-ablation.webp"
 type: post
 
 aliases:

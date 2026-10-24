@@ -5,7 +5,6 @@ date: 2025-06-11
 lastmod: 2026-08-28
 draft: false
 slug: katarakta-posle-lasik
-image: images/cataract-lasik.webp
 keywords:
   - катаракта после лазерной коррекции
   - расчет хрусталика после ласик

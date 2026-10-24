@@ -4,7 +4,6 @@ slug: smile-pro-kliniki-v-moskve-gde-delayut
 description: "Где делают SMILE PRO в Москве: обзор клиник, лазеры VisuMax 800 и VisuMax 500, реальная стоимость операции и схема агрессивного маркетинга на Зоологической 22."
 date: 2026-06-16T12:00:00+03:00
 draft: false
-image: "/img/articles/smile-pro-kliniki-moskva.webp"
 tags:
   - kliniki
   - smile-pro

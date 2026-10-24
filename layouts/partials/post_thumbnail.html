@@ -8,6 +8,9 @@
 {{ $visibility = default (slice "list" "post") (default .page.Site.Params.thumbnail.visibility $thumbnail.visibility) }}
 {{ $thumbnail = $thumbnail.src }}
 {{- end }}
+{{- if not (hasPrefix $thumbnail "/") -}}
+	{{- with .page.Resources.GetMatch $thumbnail -}}{{- $thumbnail = .RelPermalink -}}{{- end -}}
+{{- end -}}
 
 {{- if in $visibility $class }}
 <figure class="{{ with $class }}{{ . }}__thumbnail {{ end }}thumbnail">

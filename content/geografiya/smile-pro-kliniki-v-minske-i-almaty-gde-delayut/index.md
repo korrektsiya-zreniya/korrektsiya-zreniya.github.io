@@ -4,7 +4,6 @@ slug: smile-pro-kliniki-v-minske-i-almaty-gde-delayut
 description: "Где делают SMILE PRO и SMILE в Минске (Беларусь) и Алматы (Казахстан): реальное оборудование клиник, цены, сравнение с CLEAR и скрытые риски для пациентов."
 date: 2026-06-16T14:00:00+03:00
 draft: false
-image: "/img/articles/smile-pro-kliniki-moskva.webp"
 tags:
   - kliniki
   - smile-pro

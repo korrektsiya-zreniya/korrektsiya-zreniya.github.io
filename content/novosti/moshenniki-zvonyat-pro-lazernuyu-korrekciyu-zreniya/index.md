@@ -19,7 +19,6 @@ tags:
   - moshennichestvo
   - bezopasnost
   - obman
-thumbnail: "/moshenniki-zvonyat-pro-lazernuyu-korrekciyu-zreniya/moshenniki-zvonki.webp"
 type: post
 
 aliases:

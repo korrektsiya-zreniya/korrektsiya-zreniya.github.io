@@ -14,7 +14,6 @@ keywords:
   - вред кофеина для глаз после операции
   - внутриглазное давление и энергетики
   - сухость глаз после энергетических напитков
-image: "mozhno-li-pit-energetiki-posle-korrekcii/energetiki-lkz.webp"
 
 aliases:
   - /riski-i-posledstviya/mozhno-li-pit-energetiki-posle-korrekcii/

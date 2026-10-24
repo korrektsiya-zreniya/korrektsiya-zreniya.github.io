@@ -177,6 +177,6 @@ F_cornea = F_spectacle / (1 - d * F_spectacle)
 * [Сколько дней нельзя носить линзы перед операцией: деформация роговицы и скрытый кератоконус](/riski-i-posledstviya/skolko-dnej-nelzya-nosit-linzy-pered-lazernoj-korrekciej-warpage/)
 * [AI-LASIK и Ray-Tracing: почему искусственный интеллект не защищает от регресса и аберраций](/riski-i-posledstviya/ray-tracing-ai-lasik-marketing-i-riski/)
 * [Ошибка оси астигматизма и циклоторсия: почему двоит после коррекции](/oslozhneniya/oshibka-osi-astigmatizma-ciklotorsiya-posle-korrekcii/)
-* [Астигматизм после лазерной коррекции зрения: причины и риски](/riski-i-posledstviya/astigmatizm-posle-lazernoj-korrekczii-zreniya/)
+* [Астигматизм после лазерной коррекции зрения: причины и риски](/astigmatizm-posle-lazernoj-korrekczii-zreniya/)
 
 </div>

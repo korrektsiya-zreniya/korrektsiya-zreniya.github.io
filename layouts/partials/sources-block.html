@@ -32,7 +32,7 @@
   {{- if not (in $seen $pmid) -}}
     {{- $seen = $seen | append $pmid -}}
     {{- $clean := replaceRE `[*_]` "" $raw -}}
-    {{- $clean = replaceRE `[.,;:]+$` "" $clean -}}
+    {{- $clean = replaceRE `[\[\]().,;:]+$` "" $clean -}}
     {{- $chunks := split $clean ". " -}}
     {{- $entry := dict "pmid" $pmid -}}
     {{- if ge (len $chunks) 3 -}}

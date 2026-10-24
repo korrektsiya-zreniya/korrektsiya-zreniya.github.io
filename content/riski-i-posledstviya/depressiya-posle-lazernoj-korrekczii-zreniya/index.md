@@ -200,7 +200,7 @@ keywords:
 
 Осложнение — невралгия роговицы — привело к повреждению нервов глаза и было настолько мучительным, что он не мог работать.
 
-Источник: [CTV News, 28.11.2018](https://www.ctvnews.ca/health/painful-side-effects-from-laser-eye-surgery-linked-to-man-s-suicide-family-1.4196890)
+Источник: CTV News, 28.11.2018
 
 ### Ларри Кэмпбелл — полицейский, США, 2008
 

@@ -16,7 +16,6 @@ tags:
   - marketing
   - ekonomika
   - kliniki
-thumbnail: "/kak-industriya-zarabatyvaet-na-korrekcii-zreniya/industriya-zarabatyvaet.webp"
 type: post
 
 aliases:

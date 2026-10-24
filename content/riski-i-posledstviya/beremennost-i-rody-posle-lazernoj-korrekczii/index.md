@@ -3,7 +3,6 @@
 title: "Беременность и Естественные Роды после Лазерной Коррекции Зрения: О чем молчат врачи"
 description: "Можно ли рожать естественным путем после LASIK или SMILE? Почему во время беременности и ГВ минус возвращается, а зрение падает. Разбираем мифы и реальные риски."
 date: 2026-02-20T00:00:00
-image: "/img/articles/beremennost-i-rody-posle-lazernoj-korrekcii.webp"
 tags:
   - riski-i-posledstviya
   - komu-nelzya

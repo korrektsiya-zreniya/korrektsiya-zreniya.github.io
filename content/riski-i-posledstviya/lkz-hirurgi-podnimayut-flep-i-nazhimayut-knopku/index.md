@@ -20,7 +20,6 @@ keywords:
   - квалификация рефракционного хирурга
   - ошибки при расчете лкз
   - обучение хирургов лазерной коррекции
-thumbnail: "/lkz-hirurgi-podnimayut-flep-i-nazhimayut-knopku/hirurg-knopka.webp"
 
 aliases:
   - /riski-i-posledstviya/lkz-hirurgi-podnimayut-flep-i-nazhimayut-knopku/

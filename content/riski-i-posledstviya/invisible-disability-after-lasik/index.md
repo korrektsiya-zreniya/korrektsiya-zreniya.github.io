@@ -7,7 +7,6 @@ tags:
   - kachestvo-zhizni
   - oslozhneniya
 description: "Почему люди с осложнениями после лазерной коррекции становятся социальными инвалидами, не имея права на помощь государства? Разбор феномена «невидимой» инвалидности."
-image: "invisible-disability-after-lasik/marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/invisible-disability-after-lasik/

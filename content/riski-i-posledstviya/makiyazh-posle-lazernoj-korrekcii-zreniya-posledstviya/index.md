@@ -3,7 +3,6 @@ title: "Макияж после лазерной коррекции зрения
 slug: makiyazh-posle-lazernoj-korrekcii-zreniya-posledstviya
 description: "Когда можно красить глаза после LASIK и SMILE? Последствия макияжа через две недели после операции, риск инфекции и рекомендации офтальмологов."
 date: 2026-02-23T21:20:00+02:00
-thumbnail: "/makiyazh-posle-lazernoj-korrekcii-zreniya-posledstviya/makiyazh-posle-lkz.webp"
 keywords:
   - последствия макияжа глаз после двух недель после операции на глаза
   - когда можно красить глаза после лазерной коррекции

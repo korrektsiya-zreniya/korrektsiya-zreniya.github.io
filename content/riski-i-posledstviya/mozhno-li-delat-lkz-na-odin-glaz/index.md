@@ -7,7 +7,6 @@ tags:
   - riski
   - obman
 description: "Разбор возможности операции на один глаз. Почему врачи настаивают на паре и как операция на одном глазу может стать вашим главным тестом на качество зрения."
-image: "is_lasik_safe.webp"
 
 aliases:
   - /riski-i-posledstviya/mozhno-li-delat-lkz-na-odin-glaz/

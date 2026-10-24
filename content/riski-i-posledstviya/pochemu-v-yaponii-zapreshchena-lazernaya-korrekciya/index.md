@@ -3,7 +3,6 @@ title: "Правда ли, что в Японии запрещена лазер�
 description: "Разбор мифа о запрете LASIK в Японии с данными PubMed: трагедия радиальной кератотомии Сато в 1950-х, эпидемия миопии у японских детей (Kamei 2025, Fujioka 2026), аберрации школьников (Nakamura 2026). Почему японцы ходят в очках и что реально происходит с коррекцией в Японии."
 date: 2026-02-20T00:00:00
 lastmod: 2026-08-29
-image: "/img/articles/pochemu-v-yaponii-zapreshchena-lazernaya-korrekciya.webp"
 tags:
   - riski-i-posledstviya
 keywords:

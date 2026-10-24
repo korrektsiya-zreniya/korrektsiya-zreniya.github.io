@@ -17,7 +17,6 @@ tags:
   - kliniki
   - smile
   - cena
-thumbnail: "/klinika-kord/klinika-kord-smile-pro.webp"
 type: post
 ---
 

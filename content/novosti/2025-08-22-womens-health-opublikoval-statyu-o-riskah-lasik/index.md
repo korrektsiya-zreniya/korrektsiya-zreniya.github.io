@@ -5,7 +5,6 @@ date: 2025-08-22
 slug: 2025-08-22-womens-health-opublikoval-statyu-o-riskah-lasik
 aliases:
   - /novosti/2025-08-22-womens-health-opublikoval-statyu-o-riskah-lasik/
-thumbnail: /2025-08-22-womens-health-opublikoval-statyu-o-riskah-lasik/womens-health-lasik-risks.webp
 type: post
 description: "Women's Health о рисках лазерной коррекции зрения: сухость глаз, хроническая боль, регресс зрения. Реальные истории пострадавших и статистика осложнений."
 keywords:

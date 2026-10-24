@@ -20,7 +20,6 @@ keywords:
   - репозиция лоскута отзывы
   - складки на флэпе после ласик
   - травма глаза после lasik отзывы
-image: "u-kogo-smeshchalsya-flep-posle-lasik-forum/smeshchenie-flepa-istorii.webp"
 
 aliases:
   - /riski-i-posledstviya/u-kogo-smeshchalsya-flep-posle-lasik-forum/

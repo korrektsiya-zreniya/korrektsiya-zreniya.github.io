@@ -14,7 +14,6 @@ keywords:
 aliases:
   - /mozhno-li-morgnut-ili-poshevelit-glazom-vo-vremya-lasik/
   - /riski-i-posledstviya/chto-budet-esli-poshevelit-glazom-vo-vremya-lazernoj-korrekcii/
-thumbnail: /chto-budet-esli-poshevelit-glazom-vo-vremya-lazernoj-korrekcii/positioning-buratto-brint.webp
 ---
 
 Если вы пошевелите глазом во время лазерной коррекции, система слежения попытается компенсировать смещение или прервать импульс. Однако возможности электроники не безграничны. При резком вздрагивании, микросмещении головы на подголовнике или изменении угла наклона лица лазерная абляция смещается относительно зрительной оси. 

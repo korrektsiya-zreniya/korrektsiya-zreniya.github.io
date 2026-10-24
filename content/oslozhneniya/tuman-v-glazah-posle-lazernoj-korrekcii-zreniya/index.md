@@ -2,7 +2,6 @@
 title: "Туман в глазах после лазерной коррекции зрения: Отек, сухость или Хейз?"
 description: "Разбираемся, почему после LASIK, SMILE или ФРК перед глазами стоит пелена и затуманенность. Когда туман — это норма, а когда симптом опасного рубцевания (хейза) или отека роговицы."
 date: 2026-02-20T00:00:00
-image: "/img/articles/tuman-v-glazah-posle-lazernoj-korrekcii.webp"
 tags:
   - oslozhneniya
   - reabilitaciya

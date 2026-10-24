@@ -2,7 +2,6 @@
 title: "Месячные, Транексам и лазерная коррекция зрения: Можно ли делать операцию?"
 description: "Можно ли делать лазерную коррекцию зрения во время месячных? Разбор влияния Транексама на гемостаз, риск кровоизлияний и заживление роговицы."
 date: 2026-02-20T00:00:00
-image: "/img/articles/traneksam-mesyachnye-v-den-lazernoj-korrekcii.webp"
 tags:
   - voprosy-i-otvety
 keywords:

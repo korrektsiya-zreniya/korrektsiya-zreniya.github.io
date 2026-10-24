@@ -4,7 +4,6 @@ slug: ochki-ili-linzy-posle-lkz
 description: "Очки или линзы после лазерной коррекции: роговица изменена, сухость сохраняется. Сравнение обратимости, безопасности, цены. Что выбрать после ЛКЗ для зрения."
 date: 2026-06-16T12:00:00+03:00
 draft: false
-image: "/img/articles/ochki-ili-linzy-posle-lkz.webp"
 tags:
   - riski-i-posledstviya
   - voprosy-i-otvety

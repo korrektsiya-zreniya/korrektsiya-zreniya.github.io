@@ -4,7 +4,6 @@ slug: skolko-vremeni-spat-na-spine-posle-lazernoj-korrekcii
 description: "Сон после лазерной коррекции зрения по PubMed: позднее смещение лоскута даже через 20–24 года (Ren BMC 2025, Zhang AJO 2024), исходы репозиции лоскута (Dvivedi IJO 2024), биомеханика LASIK vs KLEx (Luo JRS 2025). Сроки сна на спине по методам, защита глаза во сне."
 date: 2025-03-27T14:00:00+03:00
 lastmod: 2026-08-29
-image: "/images/sleeping-after-lasik-recovery.webp"
 keywords:
   - сколько времени спать на спине после лазерной коррекции зрения
   - когда можно спать на боку после лазерной коррекции зрения

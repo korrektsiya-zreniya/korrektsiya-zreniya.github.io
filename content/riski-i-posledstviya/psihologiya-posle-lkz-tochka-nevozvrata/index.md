@@ -6,7 +6,6 @@ draft: false
 tags:
   - psihologiya
 description: "Разбираем психологическое состояние пациента после операции. Почему мы боимся признаться себе в ошибке, как работает «синдром выжившего» и почему первая неделя часто становится началом депрессии."
-image: "marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/psihologiya-posle-lkz-tochka-nevozvrata/

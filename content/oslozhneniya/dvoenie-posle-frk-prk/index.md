@@ -3,7 +3,6 @@ title: "Двоение после ФРК (PRK): причины, хейз и ко
 description: "Двоение и гостинг после ФРК/TransPRK: бывает ли, почему появляется хейз (мутная пелена), неправильный астигматизм, сроки заживления и лечение."
 date: 2026-06-16T12:00:00+03:00
 draft: false
-image: "/img/articles/dvoenie-posle-frk-prk.webp"
 tags:
   - frk
   - oslozhneniya

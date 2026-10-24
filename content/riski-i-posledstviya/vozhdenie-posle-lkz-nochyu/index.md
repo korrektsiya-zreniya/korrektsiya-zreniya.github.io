@@ -4,7 +4,6 @@ slug: vozhdenie-posle-lkz-nochyu
 description: "Как видят фонари и фары встречных машин водители после LASIK, SMILE и ФРК. Причины гало-эффектов, старберстов и ночной слепоты. Пупиллометрия, риски и советы за рулем."
 date: 2026-06-16T16:00:00+03:00
 draft: false
-image: "/images/halos-fonari.webp"
 tags:
   - riski-i-posledstviya
   - oslozhneniya

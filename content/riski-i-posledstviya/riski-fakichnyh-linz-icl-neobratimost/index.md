@@ -9,7 +9,6 @@ tags:
   - riski
   - hrustalik
 description: "Узнайте правду о факичных линзах (ICL). Почему маркетинг об их обратимости скрывает риски хронического воспаления, пигментной глаукомы и ранней катаракты."
-image: "riski-fakichnyh-linz-icl-neobratimost/marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/riski-fakichnyh-linz-icl-neobratimost/

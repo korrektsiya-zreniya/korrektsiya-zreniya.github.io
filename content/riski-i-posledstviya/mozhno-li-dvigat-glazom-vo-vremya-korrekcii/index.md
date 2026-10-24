@@ -14,7 +14,6 @@ keywords:
   - что будет если дернуть глазом при лазерной коррекции
   - eye tracking лазерная коррекция
   - страх ослепнуть во время операции
-image: "mozhno-li-dvigat-glazom-vo-vremya-korrekcii/dvizhenie-glazom-lkz.webp"
 
 aliases:
   - /riski-i-posledstviya/mozhno-li-dvigat-glazom-vo-vremya-korrekcii/

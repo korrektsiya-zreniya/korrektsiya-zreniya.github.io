@@ -19,7 +19,6 @@ tags:
   - riski
   - dvoenie
   - gler
-thumbnail: "/dvoenie-i-zasvety-dnem-posle-lkz/dvoenie-i-zasvety-dnem.webp"
 type: post
 ---
 

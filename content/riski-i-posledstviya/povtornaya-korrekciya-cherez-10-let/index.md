@@ -7,7 +7,6 @@ tags:
   - riski
   - tekhnologii
 description: "Что происходит со зрением спустя десятилетие после ЛКЗ. Почему регресс (возврат минуса) неизбежен и почему роговица может не выдержать вторую операцию."
-image: "marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/povtornaya-korrekciya-cherez-10-let/

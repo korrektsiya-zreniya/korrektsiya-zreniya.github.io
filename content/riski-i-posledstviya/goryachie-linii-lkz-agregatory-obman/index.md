@@ -18,7 +18,6 @@ keywords:
   - отзывы лазерная коррекция
   - горячая линия микрохирургия глаза
   - скидка за отзыв лкз
-image: "goryachie-linii-lkz-agregatory-obman/testimonial-woman.webp"
 
 aliases:
   - /riski-i-posledstviya/goryachie-linii-lkz-agregatory-obman/

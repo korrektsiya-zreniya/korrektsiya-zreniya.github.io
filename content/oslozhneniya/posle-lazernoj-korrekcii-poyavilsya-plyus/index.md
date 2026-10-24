@@ -3,7 +3,6 @@ title: "После лазерной коррекции появился «плю
 description: "Гиперметропия после LASIK и ФРК по данным PubMed: гиперкоррекция, спазм аккомодации (Milán-Castillo JRS 2025), разница циклоплегической и сухой рефракции (Sorkin EJO 2026), лечение уплощённой роговицы SLAK (Kymionis JRS 2026). Плюс хуже минуса: почему и что делать."
 date: 2026-02-20T12:00:00
 lastmod: 2026-08-29
-image: "/images/plus_after.webp"
 tags:
   - oslozhneniya
 keywords:

@@ -2,7 +2,6 @@
 title: "Факичные линзы (ФИОЛ): Спасение для тех, кому отказали в лазерной коррекции"
 description: "Что такое факичные интраокулярные линзы (ICL), в каких случаях их ставят вместо лазерной коррекции и какие риски несет эта операция."
 date: 2026-02-20T00:00:00
-image: "/img/articles/fakichnye-linzy-alternativa-lazernoj-korrekcii.webp"
 tags:
   - metody-lecheniya
 keywords:

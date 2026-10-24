@@ -7,7 +7,6 @@ tags:
   - riski
   - obraz-zhizni
 description: "Разбираем феномен нестабильного зрения после лазерной коррекции. Почему утром вы видите идеально, а вечером буквы расплываются, и как на это влияют усталость, свет и влажность."
-image: "marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/mikrokolebaniya-zreniya-posle-lkz/

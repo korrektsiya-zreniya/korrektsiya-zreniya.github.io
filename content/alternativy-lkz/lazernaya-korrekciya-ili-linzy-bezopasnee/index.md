@@ -4,7 +4,6 @@ slug: lazernaya-korrekciya-ili-linzy-bezopasnee
 description: "Сравнение рисков лазерной коррекции зрения и контактных линз. ЛКЗ vs мягкие, жёсткие, орто-линзы vs очки — что реально безопаснее для глаз."
 date: 2026-06-16T12:00:00+03:00
 draft: false
-image: /img/articles/lazernaya-korrekciya-ili-linzy-bezopasnee.webp
 tags:
   - alternativy
   - riski-i-posledstviya

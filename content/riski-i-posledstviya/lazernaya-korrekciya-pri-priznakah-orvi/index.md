@@ -14,7 +14,6 @@ keywords:
   - можно ли делать ласик с насморком
   - операция на глаза при вирусной инфекции
   - герпес и лазерная коррекция зрения
-image: "lazernaya-korrekciya-pri-priznakah-orvi/orvi-lkz.webp"
 
 aliases:
   - /riski-i-posledstviya/lazernaya-korrekciya-pri-priznakah-orvi/

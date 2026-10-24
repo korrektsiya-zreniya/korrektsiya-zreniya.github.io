@@ -8,7 +8,6 @@ tags:
   - oslozhneniya
   - metodi-diagnostiki
 description: "Шокирующая правда о том, как ради прибыли клиники игнорируют предупреждения Pentacam и оперируют пациентов с противопоказаниями. Узнайте, как скрываются данные о риске эктазии."
-image: "meditsinskiy-sabotazh-pentacam-riski/marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/meditsinskiy-sabotazh-pentacam-riski/

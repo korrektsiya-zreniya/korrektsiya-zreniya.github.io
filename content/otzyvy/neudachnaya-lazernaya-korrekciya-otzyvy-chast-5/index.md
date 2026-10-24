@@ -65,7 +65,7 @@ keywords:
 
 Московские врачи готовы взяться за операцию по устранению дефекта, но гарантировать результат не могут.
 
-*Источник: [Press.kz](https://press.kz/novosti/v-aktobe-paczientka-posle-neudachnoj-korrekczii-zreniya-smogla-otsudit-u-kliniki-vsego-million-tenge-1632216).*
+*Источник: Press.kz.*
 
 ## 45. Правый глаз видит очень плохо, как маленькое окошко с помятой бумагой, глаз все время в напряжении, не корректируется очками
 

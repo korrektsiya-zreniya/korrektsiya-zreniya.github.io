@@ -14,7 +14,6 @@ keywords:
   - работа за компьютером после ласик регресс
   - стоит ли делать коррекцию зрения если много работаешь за монитором
   - лазерная коррекция зрения для программистов риски
-image: "lazernaya-korrekciya-dlya-programmista-smysl/programmer-eyes.webp"
 
 aliases:
   - /riski-i-posledstviya/lazernaya-korrekciya-dlya-programmista-smysl/

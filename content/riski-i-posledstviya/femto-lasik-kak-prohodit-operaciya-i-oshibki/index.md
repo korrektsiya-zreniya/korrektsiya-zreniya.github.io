@@ -3,7 +3,6 @@
 title: "Фемто-Ласик (Femto-LASIK): Вся правда о 'золотом стандарте'"
 description: "Разбор метода Femto-LASIK без прикрас. Почему лазерный нож не безопаснее обычного, скрытые осложнения и реальные ограничения жизни после операции."
 date: 2026-02-20T00:00:00
-image: "/img/articles/femto-lasik-kak-prohodit-operaciya.webp"
 tags:
   - metody-lecheniya
 keywords:

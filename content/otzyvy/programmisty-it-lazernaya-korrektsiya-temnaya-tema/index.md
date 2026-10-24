@@ -3,7 +3,6 @@
 title: "Почему программисты жалеют о лазерной коррекции: двоение (ghosting) белого кода на темном фоне"
 description: "Dark Mode и лазерная коррекция зрения: почему на черном фоне белые буквы разъезжаются, двоятся и висят 'призраками'. Специфика астигматизма программистов."
 date: 2026-02-20T00:00:00
-image: "/img/articles/gosting-temnaya-tema.webp"
 tags:
   - pobochnye-effekty
   - otzyvy-postradavshih

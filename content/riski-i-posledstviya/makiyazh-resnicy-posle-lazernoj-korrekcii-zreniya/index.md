@@ -3,7 +3,6 @@ title: "Макияж и ресницы после лазерной коррек�
 description: "Когда можно красить глаза и наращивать ресницы после ЛКЗ? Вся правда о том, может ли лазер спалить ресницы и почему осыпавшаяся тушь вызывает гнойное воспаление."
 date: 2026-02-20T00:00:00
 lastmod: 2026-08-29
-image: "/img/articles/makiyazh-posle-lazernoj-korrekcii-zreniya.webp"
 tags:
   - riski-i-posledstviya
   - kachestvo-zhizni

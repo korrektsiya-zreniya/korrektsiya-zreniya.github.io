@@ -3,7 +3,6 @@ title: "Перед лазерной коррекцией: что нельзя д
 description: "Что нельзя делать перед лазерной коррекцией зрения (LASIK, SMILE): подготовка, запреты, обязательные вопросы врачу и красные флаги клиники. Самая важная подготовка — проверка клиники."
 date: 2026-06-16T12:00:00+03:00
 draft: false
-image: "/img/articles/pered-lazernoj-korrekciej-podgotovka.webp"
 tags:
   - riski-i-posledstviya
   - voprosy-i-otvety

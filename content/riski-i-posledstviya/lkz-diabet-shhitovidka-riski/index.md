@@ -9,7 +9,6 @@ tags:
   - suhoj-glaz
   - riski
 description: "Аутоиммунные заболевания, диабет и проблемы с щитовидной железой — критические противопоказания к лазерной коррекции. Почему клиники игнорируют их и к каким катастрофам это приводит."
-image: "corneal_infection.webp"
 
 aliases:
   - /riski-i-posledstviya/lkz-diabet-shhitovidka-riski/

@@ -7,7 +7,6 @@ tags:
   - sudebnyj-isk
   - obman
 description: "Почему в интернете только восторженные отзывы о лазерной коррекции? Узнайте о соглашениях о неразглашении (NDA), удалении негатива и маркетинговых уловках, которые скрывают реальную статистику осложнений."
-image: "marketing-scam.webp"
 
 aliases:
   - /riski-i-posledstviya/marketingovye-lovushki-i-nda/

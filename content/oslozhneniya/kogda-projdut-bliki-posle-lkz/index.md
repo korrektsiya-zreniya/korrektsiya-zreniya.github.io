@@ -4,7 +4,6 @@ slug: kogda-projdut-bliki-posle-lkz
 description: "Через сколько уходят блики и гало после лазерной коррекции. Реальные сроки по методу операции: LASIK, SMILE, ФРК. Когда стоит бить тревогу."
 date: 2026-06-16T12:00:00+03:00
 draft: false
-image: "/img/articles/kogda-projdut-bliki-posle-lkz.webp"
 tags:
   - pobochnye-effekty
   - oslozhneniya

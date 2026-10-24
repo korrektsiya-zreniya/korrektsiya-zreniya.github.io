@@ -2,7 +2,6 @@
 title: "Аберрации высшего порядка (HOA): Почему зрение 100%, но всё двоится"
 description: "После лазерной коррекции зрения (ЛКЗ) врачи говорят, что у вас 100% зрение, но качество картинки ужасное? Разбираем аберрации высшего порядка: кома, трефойл, сферические искажения."
 date: 2026-02-20T00:00:00
-image: "/img/articles/aberraczii-vysshego-poryadka-posle-lazernoj-korrekczii.webp"
 tags:
   - pobochnye-effekty
   - kachestvo-zhizni

@@ -5,7 +5,6 @@ aliases:
   - /ochki-posle-lazernoj-korrekcii-zreniya/
   - /riski-i-posledstviya/ochki-posle-lazernoj-korrekcii-zreniya/
 description: "Почему после лазерной коррекции (LASIK, SMILE, ФРК) снова нужны очки: регресс миопии, эпителиальная гиперплазия, возрастная пресбиопия после 40 лет, ночные очки от гало и компьютерные фильтры при синдроме сухого глаза."
-thumbnail: "/ochki-posle-lazernoj-korrekcii-zreniya/ochki-posle-operacii.webp"
 date: 2026-02-23T21:35:00+02:00
 keywords:
   - очки после лазерной коррекции зрения

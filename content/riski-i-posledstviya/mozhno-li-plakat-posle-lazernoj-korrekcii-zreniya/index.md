@@ -20,7 +20,6 @@ tags:
   - reabilitaciya
   - riski
   - zazhivlenie
-thumbnail: "/mozhno-li-plakat-posle-lazernoj-korrekcii-zreniya/plach-posle-lkz.webp"
 type: post
 ---
 

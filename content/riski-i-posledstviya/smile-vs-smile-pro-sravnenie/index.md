@@ -4,7 +4,6 @@ slug: smile-vs-smile-pro-sravnenie
 description: "Полное сравнение SMILE (VisuMax 500), SMILE PRO (VisuMax 800) и Femto-LASIK по данным PubMed 2025–2026: мета-анализ систем, безопасность на 916 глазах, потери вакуума, остаточные лентикулы, качество зрения и осмысленность переплаты в 100–160 тысяч рублей."
 date: 2026-06-16T19:30:00+03:00
 draft: false
-image: "/nuzhno-li-pereplachivat-za-smile-pro/smile-pro-vs-relex.webp"
 tags:
   - smile
   - smile-pro

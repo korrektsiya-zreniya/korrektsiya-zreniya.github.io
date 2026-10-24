@@ -32,7 +32,6 @@ tags:
   - pomutnenie
   - lechenie-oslozhnenij
   - riski
-thumbnail: "/heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy/heyz-rogovicy.webp"
 type: post
 ---
 

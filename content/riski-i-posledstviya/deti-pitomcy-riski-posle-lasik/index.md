@@ -7,7 +7,6 @@ tags:
   - sport-i-aktivnost
   - obraz-zhizni
 description: "Почему случайный удар детской ручкой или царапина когтем питомца могут стать фатальными для пациента после лазерной коррекции. Рассказываем о риске смещения лоскута (флэпа)."
-image: "marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/deti-pitomcy-riski-posle-lasik/

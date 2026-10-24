@@ -2,7 +2,6 @@
 title: "Плюсы и минусы лазерной коррекции зрения: Вся правда (О чем молчат клиники)"
 description: "Честные отзывы о лазерной коррекции (LASIK, SMILE). Подробный разбор 1 плюса (жизнь без очков для дали) и 10 скрытых, но гарантированных минусов (сухость, гало, деградация роговицы)."
 date: 2026-02-20T00:00:00
-image: "/img/articles/plyusy-i-minusy-lazernoj-korrekcii-zreniya.webp"
 tags:
   - riski-i-posledstviya
   - metody-lecheniya

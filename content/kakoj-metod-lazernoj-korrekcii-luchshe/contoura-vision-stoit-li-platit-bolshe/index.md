@@ -15,7 +15,6 @@ tags:
   - lasik
   - oborudovanie
   - cena
-thumbnail: "/contoura-vision-stoit-li-platit-bolshe/contoura-vs-lasik.webp"
 type: post
 ---
 

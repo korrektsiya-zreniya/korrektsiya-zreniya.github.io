@@ -4,7 +4,6 @@ slug: zrenie-snova-upalo-posle-lkz
 description: "Сделал лазерную коррекцию, а зрение снова упало? Причины регресса, недокоррекции и эктазии после ЛКЗ. Ошибки врачей на этапе отбора и во время операции. Что делать."
 date: 2026-06-16T12:00:00+03:00
 draft: false
-image: "/img/articles/zrenie-snova-upalo.webp"
 tags:
   - regress
   - riski-i-posledstviya

@@ -8,7 +8,6 @@ tags:
   - oslozhneniya
   - kachestvo-zhizni
 description: "Даже «успешная» лазерная коррекция может закрыть путь в небо или спецназ. Узнайте, почему гало и блики делают профессионалов непригодными к службе."
-image: "konec-mechty-lkz-dlya-pilotov-i-specnaza/marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/konec-mechty-lkz-dlya-pilotov-i-specnaza/

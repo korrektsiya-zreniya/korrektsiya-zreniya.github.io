@@ -2,7 +2,6 @@
 title: "Врастание эпителия: Невидимая угроза после LASIK и докоррекции"
 description: "Что такое врастание эпителия под лоскут (Epithelial Ingrowth)? Почему чистый интерфейс может скрывать проблему, растущую до 13 часов, и в чем опасность лазера YAG."
 date: 2026-02-20T00:00:00
-image: "/img/articles/vrastanie-epiteliya-lasik.webp"
 tags:
   - oslozhneniya
   - dokorrekciya

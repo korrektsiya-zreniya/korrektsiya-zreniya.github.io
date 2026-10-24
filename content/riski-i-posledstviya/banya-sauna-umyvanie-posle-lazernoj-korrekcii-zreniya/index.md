@@ -2,7 +2,6 @@
 title: "Баня, сауна и умывание после лазерной коррекции: Гигиена без риска"
 description: "Почему нельзя ходить в баню и сауну после ЛКЗ? Правила умывания в первую неделю, риск акантамебного кератита и когда можно вернуться к привычной гигиене."
 date: 2026-02-20T00:00:00
-image: "/img/articles/banya-posle-lazernoj-korrekcii-zreniya.webp"
 tags:
   - riski-i-posledstviya
   - kachestvo-zhizni

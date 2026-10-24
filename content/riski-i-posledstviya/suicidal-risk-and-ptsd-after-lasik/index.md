@@ -9,7 +9,6 @@ tags:
   - psihologiya
   - oslozhneniya
 description: "Самая тяжелая тема лазерной коррекции: как хроническая боль и потеря качества зрения доводят людей до суицидальных мыслей и ПТСР. Почему это нельзя замалчивать."
-image: "suicidal-risk-and-ptsd-after-lasik/marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/suicidal-risk-and-ptsd-after-lasik/

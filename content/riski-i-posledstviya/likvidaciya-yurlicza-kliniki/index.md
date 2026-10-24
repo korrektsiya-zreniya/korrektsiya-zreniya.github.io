@@ -4,7 +4,6 @@ slug: likvidaciya-yurlicza-kliniki
 description: "Что происходит с договором, гарантиями и правом на компенсацию, если клиника лазерной коррекции ликвидировала юрлицо. Как проверить клинику в ЕГРЮЛ перед операцией."
 date: 2026-06-16T12:00:00+03:00
 draft: false
-image: "/img/articles/likvidaciya-yurlicza-kliniki.webp"
 tags:
   - riski-i-posledstviya
   - pravo

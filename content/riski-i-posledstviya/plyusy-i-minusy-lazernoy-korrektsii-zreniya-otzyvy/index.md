@@ -3,7 +3,6 @@
 title: "Плюсы и минусы лазерной коррекции зрения: Стоит ли рисковать здоровьем?"
 description: "Теневая сторона лазерной коррекции зрения. Почему 'плюсы' часто оказываются временными, а 'минусы' — необратимыми. Мнение независимых экспертов."
 date: 2026-02-20T00:00:00
-image: "/img/articles/plyusy-i-minusy-lazernoy-korrektsii-zreniya.webp"
 tags:
   - riski-i-posledstviya
 keywords:

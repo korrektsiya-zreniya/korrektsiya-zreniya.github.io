@@ -8,7 +8,6 @@ tags:
   - katarakta
   - riski
 description: "Лазерная коррекция зрения сегодня может обернуться катастрофой при лечении катаракты завтра. Почему расчет искусственного хрусталика (ИОЛ) после ЛКЗ превращается в лотерею, а риск ошибки достигает 50%."
-image: "age-of-cataract-extraction(625).webp"
 
 aliases:
   - /riski-i-posledstviya/katarakta-posle-lazernoj-korrekcii/

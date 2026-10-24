@@ -1,0 +1,5 @@
+{{- $dest := .Destination -}}
+{{- if not (or (hasPrefix $dest "/") (hasPrefix $dest "http") (hasPrefix $dest "data:")) -}}
+	{{- with .Page.Resources.GetMatch $dest -}}{{- $dest = .RelPermalink -}}{{- end -}}
+{{- end -}}
+<img src="{{ $dest }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ with .Attributes.loading }} loading="{{ . }}"{{ else }} loading="lazy"{{ end }}>

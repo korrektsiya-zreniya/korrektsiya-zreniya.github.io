@@ -3,7 +3,6 @@
 title: "Эктазия роговицы (Keratoconus) после LASIK: Как лазер разрушает биомеханику глаза"
 description: "Что такое эктазия (ятрогенный кератоконус) после лазерной коррекции зрения? Почему тонкая роговица выпячивается, зрение падает и требуется кросслинкинг или пересадка."
 date: 2026-02-20T00:00:00
-image: "/img/articles/ektaziya-rogovicy-posle-lasik.webp"
 tags:
   - oslozhneniya
   - metodi-diagnostiki

@@ -15,7 +15,6 @@ keywords:
   - категория годности после коррекции зрения
   - берут ли в армию после ласик
   - медкомиссия в военкомате после операции на глаза
-image: "lazernaya-korrekciya-i-armiya-priziv/military-exam.webp"
 
 aliases:
   - /riski-i-posledstviya/lazernaya-korrekciya-i-armiya-priziv/

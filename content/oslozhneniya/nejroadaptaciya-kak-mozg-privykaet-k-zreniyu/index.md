@@ -2,7 +2,6 @@
 title: "Нейроадаптация после лазерной коррекции: Почему мозг «не видит» новое зрение?"
 description: "Что такое нейроадаптация и как долго мозг привыкает к новому зрению после лазерной коррекции. Почему один глаз видит хуже и кружится голова."
 date: 2026-02-20T00:00:00
-image: "/img/articles/nejroadaptaciya-kak-mozg-privykaet-k-zreniyu.webp"
 tags:
   - oslozhneniya
 keywords:

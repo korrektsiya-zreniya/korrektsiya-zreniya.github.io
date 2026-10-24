@@ -20,7 +20,6 @@ tags:
   - giperplaziya
   - neudacha
   - riski
-thumbnail: "/regress-cherez-5-let-posle-lkz/regress-5-let.webp"
 type: post
 
 aliases:

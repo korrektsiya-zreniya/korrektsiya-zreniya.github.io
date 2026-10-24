@@ -8,7 +8,6 @@ tags:
   - riski
   - marketing
 description: "Клиники обещают «пожизненную гарантию» и бесплатную докоррекцию, если зрение снова упадет. Но они молчат о том, что роговица имеет предел толщины, а каждая новая вспышка лазера приближает вас к инвалидности или пересадке глаза."
-image: "thin_cornea.webp"
 
 aliases:
   - /riski-i-posledstviya/povtornaya-korrekciya-resursy-rogovicy/

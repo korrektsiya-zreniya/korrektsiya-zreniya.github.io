@@ -7,7 +7,6 @@ tags:
   - riski
   - tekhnologii
 description: "Разбираем, как лазерная коррекция может разрушить бинокулярное зрение и стереоскопическое восприятие (3D). Почему это критично для водителей, спортсменов и пилотов."
-image: "marketing-scam-100-percent.jpg"
 
 aliases:
   - /riski-i-posledstviya/poterya-stereozreniya-3d-posle-lkz/

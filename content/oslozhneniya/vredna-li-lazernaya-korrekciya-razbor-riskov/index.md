@@ -4,7 +4,6 @@ slug: vredna-li-lazernaya-korrekciya-razbor-riskov
 description: "Вредна ли лазерная коррекция зрения? Разбор рисков, осложнений и последствий ЛКЗ: эктазия, сухость глаз, необратимость, потеря лучшей остроты. FDA PROWL: 46% новых симптомов."
 date: 2026-06-16T12:00:00+03:00
 draft: false
-image: "/img/articles/vredna-li-lazernaya-korrekciya.webp"
 tags:
   - riski-i-posledstviya
   - oslozhneniya

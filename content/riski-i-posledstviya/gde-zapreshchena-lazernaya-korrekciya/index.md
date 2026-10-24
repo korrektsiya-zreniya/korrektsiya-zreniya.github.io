@@ -2,7 +2,6 @@
 title: "Где запрещена лазерная коррекция зрения? Почему LASIK ограничивают в Европе и США"
 description: "Где ограничена ЛКЗ: NICE и NHS в Британии, FDA-маркировка 2022 после PROWL (Eydelman JAMA 2017), политика армий США и Сингапура (McClellan, Ong, Gibson). Почему на Западе делают реже — регулирование, а не запрет."
 date: 2026-02-20T00:00:00
-image: "/img/articles/gde-zapreshchena-lazernaya-korrekciya.webp"
 tags:
   - fda
   - oficialnaya-poziciya

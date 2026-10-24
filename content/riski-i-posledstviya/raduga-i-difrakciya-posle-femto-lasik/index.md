@@ -8,7 +8,6 @@ tags:
   - oslozhneniya
   - riski
 description: "Rainbow glare по PubMed: первое описание Krueger (Ophthalmology 2008), частота после Intralase 60 kHz (Bamba 2009) и FS200 (Zhang BMC 2018), визуализация и PTK задней поверхности лоскута (Elahi-Gatinel 2020, Winter 2025), циркулярный вариант (Partouche-Gatinel 2026)."
-image: "rainbow-glare-ziemmer.jpg"
 
 aliases:
   - /riski-i-posledstviya/raduga-i-difrakciya-posle-femto-lasik/

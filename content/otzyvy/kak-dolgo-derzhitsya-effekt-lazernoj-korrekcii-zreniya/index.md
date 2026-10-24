@@ -3,7 +3,6 @@ title: "Как долго держится эффект лазерной кор�
 slug: kak-dolgo-derzhitsya-effekt-lazernoj-korrekcii-zreniya
 description: "Разбор того, сколько на самом деле держится результат лазерной коррекции (LASIK, SMILE). Анализ долгосрочных рисков и регрессии зрения."
 date: 2025-03-26T10:00:00+03:00
-image: "/images/long-term-vision.webp"
 keywords:
   - как долго держится эффект лазерной коррекции
   - сколько держится результат ласик

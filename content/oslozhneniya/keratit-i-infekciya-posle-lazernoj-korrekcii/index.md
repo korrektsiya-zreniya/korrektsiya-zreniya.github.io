@@ -2,7 +2,6 @@
 title: "Инфекции и кератиты после лазерной коррекции: Когда в глаз занесли грязь"
 description: "Серьезные инфекционные осложнения после LASIK и SMILE. Бактериальный кератит, грибковые инфекции под лоскутом и почему ВИЧ является противопоказанием."
 date: 2026-02-20T00:00:00
-image: "/img/articles/keratit-i-infekciya-posle-lazernoj-korrekcii.webp"
 tags:
   - oslozhneniya
 keywords:

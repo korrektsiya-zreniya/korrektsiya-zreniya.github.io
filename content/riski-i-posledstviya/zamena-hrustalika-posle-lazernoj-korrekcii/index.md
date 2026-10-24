@@ -2,7 +2,6 @@
 title: "Замена хрусталика (катаракта) после лазерной коррекции: В чем подвох?"
 description: "Можно ли менять хрусталик после ЛАСИК или СМАЙЛ? Почему расчет новой линзы (ИОЛ) превращается в лотерею и почему зрение может разочаровать."
 date: 2026-02-20T00:00:00
-image: "/img/articles/zamena-hrustalika-posle-lazernoj-korrekcii.webp"
 tags:
   - metody-lecheniya
   - oslozhneniya

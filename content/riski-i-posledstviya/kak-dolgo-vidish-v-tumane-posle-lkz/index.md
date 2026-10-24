@@ -15,7 +15,6 @@ keywords:
   - туман после фрк когда пройдет
   - плохое зрение после операции на глаза туман
   - отек роговицы после лазерной коррекции симптомы
-image: "kak-dolgo-vidish-v-tumane-posle-lkz/foggy-vision.webp"
 
 aliases:
   - /riski-i-posledstviya/kak-dolgo-vidish-v-tumane-posle-lkz/

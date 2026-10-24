@@ -110,15 +110,15 @@ layout: single
 
 Каждая ситуация разобрана подробно в отдельном материале:
 
-- [ФРК vs LASIK: что безопаснее — сравнение плюсов и минусов](/frk-vs-lasik-chto-bezopasnee/)
-- [LASIK vs FemtoLASIK: в чём разница и что лучше](/lasik-vs-femtolasik-raznica/)
-- [Тонкая роговица: какой метод выбрать и можно ли делать коррекцию](/tonkaya-rogovica-vybor-metoda/)
-- [Лазерная коррекция при высоком минусе (-8, -10, -12)](/vysokij-minus-korrekciya/)
-- [Лазерная коррекция при дальнозоркости: методы и отзывы](/lkz-pri-dalnozorkosti/)
-- [Коррекция пресбиопии (возрастной дальнозоркости) после 40 лет](/lkz-pri-presbiopii/)
-- [Contoura Vision — стоит ли платить больше?](/contoura-vision-stoit-li-platit-bolshe/)
-- [В чём разница между коррекцией за 50 и за 100 тысяч рублей?](/v-chem-raznica-korrekcii-zreniya-za-50-i-100-tysyach/)
-- [Клиника Корд и SMILE Pro: цены 2026](/klinika-kord-smile-pro-cena/)
+- [ФРК vs LASIK: что безопаснее — сравнение плюсов и минусов](/kakoj-metod-lazernoj-korrekcii-luchshe/frk-vs-lasik-chto-bezopasnee/)
+- [LASIK vs FemtoLASIK: в чём разница и что лучше](/kakoj-metod-lazernoj-korrekcii-luchshe/lasik-vs-femtolasik-raznica/)
+- [Тонкая роговица: какой метод выбрать и можно ли делать коррекцию](/kakoj-metod-lazernoj-korrekcii-luchshe/tonkaya-rogovica-vybor-metoda/)
+- [Лазерная коррекция при высоком минусе (-8, -10, -12)](/kakoj-metod-lazernoj-korrekcii-luchshe/vysokij-minus-korrekciya/)
+- [Лазерная коррекция при дальнозоркости: методы и отзывы](/kakoj-metod-lazernoj-korrekcii-luchshe/lkz-pri-dalnozorkosti/)
+- [Коррекция пресбиопии (возрастной дальнозоркости) после 40 лет](/kakoj-metod-lazernoj-korrekcii-luchshe/lkz-pri-presbiopii/)
+- [Contoura Vision — стоит ли платить больше?](/kakoj-metod-lazernoj-korrekcii-luchshe/contoura-vision-stoit-li-platit-bolshe/)
+- [В чём разница между коррекцией за 50 и за 100 тысяч рублей?](/kakoj-metod-lazernoj-korrekcii-luchshe/v-chem-raznica-korrekcii-zreniya-za-50-i-100-tysyach/)
+- [Клиника Корд и SMILE Pro: цены 2026](/kakoj-metod-lazernoj-korrekcii-luchshe/klinika-kord-smile-pro-cena/)
 
 ## Частые вопросы о выборе метода
 
@@ -128,10 +128,10 @@ layout: single
 По совокупности параметров прочности роговицы самой щадящей считается ФРК (TransPRK): она не формирует ни лоскута, ни глубокого кэпа. Однако у ФРК дольше и болезненнее восстановление. «Самый безопасный» метод для конкретного глаза зависит от толщины роговицы, степени минуса и образа жизни — считайте по калькулятору выше.
 
 **LASIK или SMILE: что лучше?**
-SMILE даёт меньше сухости глаз и исключает смещение лоскута при травме. Но по ослаблению роговицы SMILE не лучше LASIK: кэп толще флэпа (120 против 100 мкм), остаток стромы меньше. При тонкой роговице и высоком минусе оба метода дают высокий PTA — см. разбор [ФРК vs LASIK](/frk-vs-lasik-chto-bezopasnee/).
+SMILE даёт меньше сухости глаз и исключает смещение лоскута при травме. Но по ослаблению роговицы SMILE не лучше LASIK: кэп толще флэпа (120 против 100 мкм), остаток стромы меньше. При тонкой роговице и высоком минусе оба метода дают высокий PTA — см. разбор [ФРК vs LASIK](/kakoj-metod-lazernoj-korrekcii-luchshe/frk-vs-lasik-chto-bezopasnee/).
 
 **Можно ли делать лазерную коррекцию при тонкой роговице?**
-При толщине менее 500 мкм большинство консенсусов считают LASIK и SMILE противопоказанными. ФРК может быть допустима при некоторых параметрах, но решение принимает только хирург после топографии роговицы. Подробный разбор — [в статье о тонкой роговице](/tonkaya-rogovica-vybor-metoda/).
+При толщине менее 500 мкм большинство консенсусов считают LASIK и SMILE противопоказанными. ФРК может быть допустима при некоторых параметрах, но решение принимает только хирург после топографии роговицы. Подробный разбор — [в статье о тонкой роговице](/kakoj-metod-lazernoj-korrekcii-luchshe/tonkaya-rogovica-vybor-metoda/).
 
 **Какой метод коррекции выбирают сами хирурги?**
 По опубликованным опросам и открытым интервью — чаще всего не делают никакой коррекции либо выбирают поверхностные методики (ФРК/TransPRK). Полный разбор с цитатами — в материале [Почему офтальмологи не делают ЛКЗ](/pochemu-oftalmologi-ne-delayut-lkz/).

@@ -34,7 +34,7 @@ aliases:
 
 - Даже если вы видите 100% при ярком свете в кабинете врача, в реальном бою или небе вы становитесь балластом.
 
-![Искажения в небе](/riski-i-posledstviya/konec-mechty-lkz-dlya-pilotov-i-specnaza/marketing-scam-100-percent.jpg)
+![Искажения в небе](/images/marketing-scam-100-percent.jpg)
 
 ## Реальные случаи: Конец карьеры
 

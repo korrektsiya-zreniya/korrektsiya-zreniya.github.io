@@ -101,7 +101,7 @@ keywords:
 
 ## Связанные статьи
 
-- [Боль после лазерной коррекции](/bol-posle-lazernoj-korrekczii-zreniya/) — когда боль нормальна, а когда нужен врач
+- [Боль после лазерной коррекции](/oslozhneniya/bol-posle-lazernoj-korrekczii-zreniya/) — когда боль нормальна, а когда нужен врач
 - [Противопоказания к ЛКЗ](/protivopokazaniya-k-lazernoj-korrekcii-zreniya/) — кому нельзя делать операцию
 - [Очки после ЛКЗ](/ochki-posle-lazernoj-korrekczii-zreniya/) — как вернуться к очкам после неудачной операции
 - [Больно ли делать лазерную коррекцию](/bolno-li-delat-lazernuyu-korrekciyu-zreniya/) — честный ответ о боли во время и после

@@ -127,9 +127,9 @@ keywords:
 
 ## Что с этим делать читателю
 
-Если вы готовитесь к операции — прочитайте эти истории целиком. Не для страха, а для списка вопросов хирургу: [что спросить на консультации](/kak-vybrat-klinikub/), [какие противопоказания реально работают](/protivopokazaniya-k-lazernoj-korrekczii-zreniya/), [что показывает диагностика Pentacam](/pentacam-i-oculyzer-diagnostika/).
+Если вы готовитесь к операции — прочитайте эти истории целиком. Не для страха, а для списка вопросов хирургу: [что спросить на консультации](/kak-vybrat-luchshuyu-kliniku-dlya-korrekcii-zreniya/), [какие противопоказания реально работают](/protivopokazaniya-k-lazernoj-korrekczii-zreniya/), [что показывает диагностика Pentacam](/pentacam-i-oculyzer-diagnostika/).
 
-Если операция уже сделана и что-то пошло не так — [пошаговый план действий](/esli-posle-lkz-stalo-huzhe/), [судебная практика РФ](/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/) и [группы поддержки пострадавших](/gruppy-i-chaty-postradavshih-ot-lkz/).
+Если операция уже сделана и что-то пошло не так — [пошаговый план действий](/chto-delat-esli/esli-posle-lkz-stalo-huzhe/), [судебная практика РФ](/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/) и [группы поддержки пострадавших](/gruppy-i-chaty-postradavshih-ot-lkz/).
 
 Другие части сборника:
 
@@ -139,6 +139,6 @@ keywords:
 - [Часть 4: истории 31–37](/neudachnaya-lazernaya-korrekciya-otzyvy-chast-4/)
 - [Часть 5: истории 40–49](/neudachnaya-lazernaya-korrekciya-otzyvy-chast-5/)
 
-- [Отзывы: реальные истории пациентов — обзорная статья](/otzyvy-o-lazernoj-korrekcii-zreniya-realnye-istorii/)
+- [Отзывы: реальные истории пациентов — обзорная статья](/otzyvy-o-lazernoj-korrekczii-zreniya-realnye-istorii/)
 
 *Отзывы публикуются как цитирование первоисточников в образовательных целях. Материал носит информационный характер и не заменяет консультацию врача.*

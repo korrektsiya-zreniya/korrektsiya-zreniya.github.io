@@ -39,7 +39,7 @@ aliases:
 
 - **Последствие:** Лазерная коррекция на глазу с кератоконусом — это как попытка построить небоскреб на болоте. Роговица не выдерживает давления и начинает «выпячиваться», приводя к инвалидности.
 
-![Диагностика Pentacam](/riski-i-posledstviya/meditsinskiy-sabotazh-pentacam-riski/marketing-scam-100-percent.jpg)
+![Диагностика Pentacam](/images/marketing-scam-100-percent.jpg)
 
 ## Почему они это делают?
 

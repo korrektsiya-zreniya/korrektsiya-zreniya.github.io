@@ -10,7 +10,7 @@ description: "Список клиник лазерной коррекции зр
 ## Клиники лазерной коррекции зрения в Оренбург
 
 - [Оренбургский филиал МНТК «Микрохирургия глаза им. акад. С. Н. Федорова» Минздрава России](/orenburgskiy-filial-mntk-mikrohirurgiya-glaza-im-akad-s-n-fedorova-minzdrava-rossii/)
-- [МНТК «Микрохирургия глаза» им. Федорова](/mntk-mikrohirurgiya-glaza-im-fedorova/)
+- [МНТК «Микрохирургия глаза» им. Федорова](/kliniki/mntk-mikrohirurgiya-glaza-im-fedorova/)
 
 
 ## Обзоры клиник в Оренбург

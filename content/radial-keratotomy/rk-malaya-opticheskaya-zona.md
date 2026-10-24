@@ -323,8 +323,6 @@ Surgery
 
 ![Файл из архива RKSurvivors: small_optical_zone_rk_med.jpeg](/rk-media/small_optical_zone_rk_med.webp)
 
-![Файл из архива RKSurvivors: dr-karas-states-corneal.jpeg](/rk-media/dr-karas-states-corneal.jpeg)
-
 ![Файл из архива RKSurvivors: 0001n7-2_med.jpeg](/rk-media/0001n7-2_med.webp)
 
 ![Файл из архива RKSurvivors: 0002eg_med.jpeg](/rk-media/0002eg_med.webp)

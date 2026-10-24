@@ -125,7 +125,7 @@ A: Постепенное ухудшение зрения, появление н
 
 **Помните:** каждое повторное вмешательство на лоскуте повышает риск осложнений. Иногда лучше смириться с небольшим остаточным минусом, чем войти в замкнутый круг чисток и рецидивов.
 
-Читайте также: [Хейз после ФРК](/haze-posle-lazernoj-korrekczii) | [Осложнения LASIK](/femto-lasik-oslozhneniya) | [Повторная коррекция](/povtornaya-lazernaya-korrekcziya-dokorrekcziya)
+Читайте также: [Хейз после ФРК](/oslozhneniya/haze-posle-lazernoj-korrekczii/) | [Осложнения LASIK](/femto-lasik-oslozhneniya) | [Повторная коррекция](/povtornaya-lazernaya-korrekcziya-dokorrekcziya)
 
 ## Что показывают исследования
 

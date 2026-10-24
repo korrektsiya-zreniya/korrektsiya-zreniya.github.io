@@ -70,23 +70,3 @@ The Facts About Radial Keratotomy, 1985 г., Уильям Эллис, докто
 
 
 ## Материалы из архива RKSurvivors
-
-![Файл из архива RKSurvivors: 0001od_med_med.jpeg](/rk-media/0001od_med_med.jpeg)
-
-![Файл из архива RKSurvivors: 0002fu_med_med.jpeg](/rk-media/0002fu_med_med.jpeg)
-
-![Файл из архива RKSurvivors: 0003n8_med_med.jpeg](/rk-media/0003n8_med_med.jpeg)
-
-![Файл из архива RKSurvivors: 0001iq_med.jpeg](/rk-media/0001iq_med.jpeg)
-
-![Файл из архива RKSurvivors: pasted-file_med.png](/rk-media/pasted-file_med.png)
-
-![Файл из архива RKSurvivors: pasted-file-15_med.png](/rk-media/pasted-file-15_med.png)
-
-![Файл из архива RKSurvivors: pasted-file-17_med.png](/rk-media/pasted-file-17_med.png)
-
-![Файл из архива RKSurvivors: pasted-file-16_med.png](/rk-media/pasted-file-16_med.png)
-
-![Файл из архива RKSurvivors: pasted-file-2_med.png](/rk-media/pasted-file-2_med.png)
-
-![Файл из архива RKSurvivors: 00019l_med.jpeg](/rk-media/00019l_med.jpeg)

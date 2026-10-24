@@ -23,7 +23,7 @@ aliases:
 
 Фильм открывается сценой операции. Женский голос из-под лазера: «Не смотрите на луч. Облака coming in, сейчас всё поплывёт. Вы что-нибудь чувствуете? Конечно, никакой боли, правда?» Это не комментарий режиссёра — это то, как звучит LASIK изнутри: пациент слышит всё, но ему с порога объяснили, что боли не будет.
 
-«Broken Eyes» (2024) — документальный фильм режиссёра Даны Конрой, вышедший на PBS (Pioneer PBS, Миннесота) и получивший призы на фестивалях Soho International и Dubai Film Festival. В России он известен по русскоязычной версии «Сломанные глаза». На нашем сайте уже есть [страница фильма со всеми версиями для просмотра](/broken-eyes-2024-dokumentalnyj-film-o-posledstviyah-i-pobochnyh-effektah-lazernoj-korrekcii-zreniya/) — здесь же мы разбираем оригинал по полной транскрипции: 9 548 слов, которые складываются в структурированную картину того, что LASIK делает со здоровым глазом и с людьми.
+«Broken Eyes» (2024) — документальный фильм режиссёра Даны Конрой, вышедший на PBS (Pioneer PBS, Миннесота) и получивший призы на фестивалях Soho International и Dubai Film Festival. В России он известен по русскоязычной версии «Сломанные глаза». На нашем сайте уже есть [страница фильма со всеми версиями для просмотра](/broken-eyes-2024-dokumentalnyj-film-o-posledstviyah-i-pobochnyh-effektah-lazernoj-korrekczii-zreniya/) — здесь же мы разбираем оригинал по полной транскрипции: 9 548 слов, которые складываются в структурированную картину того, что LASIK делает со здоровым глазом и с людьми.
 
 ## Режиссёр — первая героиня фильма
 
@@ -113,7 +113,7 @@ aliases:
 
 ## Наш контекст
 
-- [Сломанные глаза: все версии фильма (рус./англ.)](/broken-eyes-2024-dokumentalnyj-film-o-posledstviyah-i-pobochnyh-effektah-lazernoj-korrekcii-zreniya/)
+- [Сломанные глаза: все версии фильма (рус./англ.)](/broken-eyes-2024-dokumentalnyj-film-o-posledstviyah-i-pobochnyh-effektah-lazernoj-korrekczii-zreniya/)
 - [Интервью Маккей: «LASIK — катастрофа, код молчания»](/intervyu-mkkej-lasik-katastrofa/)
 - [Подкаст Cynthia MacKay MD: разбор](/podkast-cynthia-mackay-md-odin-govorit/)
 - [Синдром сухого глаза после LASIK](/sindrom-suhogo-glaza-posle-lasik/)

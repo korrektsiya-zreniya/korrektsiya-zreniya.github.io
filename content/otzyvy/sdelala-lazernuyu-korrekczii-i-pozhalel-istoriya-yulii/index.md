@@ -80,9 +80,9 @@ aliases:
 У нас на сайте разобраны и другие истории сожаления и системный контекст:
 
 - [«Сделал лазерную коррекцию и пожалел» — истории и данные исследований](/sdelal-lazernuyu-korrekcziyu-i-pozhalel/)
-- [Кластер больничных и прав: что делать, если после ЛКЗ стало хуже](/esli-posle-lkz-stalo-huzhe/)
+- [Кластер больничных и прав: что делать, если после ЛКЗ стало хуже](/chto-delat-esli/esli-posle-lkz-stalo-huzhe/)
 - [Суды с клиниками: статистика и как взыскать](/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/)
-- [Врастание эпителия — риск, о котором предупреждала Майчук в кейсе Юлии](/vrastanie-epiteliya-posle-lazernoj-korrekcii/)
+- [Врастание эпителия — риск, о котором предупреждала Майчук в кейсе Юлии](/oslozhneniya/vrastanie-epiteliya-posle-lazernoj-korrekczii/)
 - [Книга Уэкслера «Неприглядная правда» — полный перевод](/kniga-pravda-o-lazernoj-korrekcii/)
 
 ## Источники

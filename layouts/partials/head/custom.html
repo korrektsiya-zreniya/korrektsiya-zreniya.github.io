@@ -17,12 +17,18 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Коррекция Зрения",
+  "@id": "{{ .Site.BaseURL }}#organization",
+  "name": "{{ .Site.Title }}",
+  "alternateName": "Коррекция Зрения",
   "url": "{{ .Site.BaseURL }}",
   "description": "{{ .Site.Params.description }}",
+  "sameAs": ["https://t.me/lasik_chat"],
+  "knowsAbout": ["Лазерная коррекция зрения", "LASIK", "SMILE", "ФРК", "Осложнения рефракционной хирургии", "Кератэктазия"],
   "logo": {
     "@type": "ImageObject",
-    "url": "{{ "favicon.svg" | absURL }}"
+    "url": "{{ "web-app-manifest-512x512.png" | absURL }}",
+    "width": 512,
+    "height": 512
   }
 }
 </script>
@@ -30,9 +36,11 @@
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "Коррекция Зрения",
+  "@id": "{{ .Site.BaseURL }}#website",
+  "name": "{{ .Site.Title }}",
   "url": "{{ .Site.BaseURL }}",
-  "inLanguage": "ru"
+  "inLanguage": "ru",
+  "publisher": {"@id": "{{ .Site.BaseURL }}#organization"}
 }
 </script>
 {{ end }}
@@ -66,6 +74,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
+  "@id": "{{ .Permalink }}#article",
   "headline": "{{ .Title }}",
   "name": "{{ .Title }}",
   "description": "{{ .Description }}",
@@ -73,22 +82,12 @@
   {{ with .Params.image }}"image": "{{ . | absURL }}",{{ end }}
   "datePublished": "{{ .Date.Format "2006-01-02T15:04:05-07:00" }}",
   {{ with .Lastmod }}"dateModified": "{{ .Format "2006-01-02T15:04:05-07:00" }}",{{ end }}
-  "author": {
-    "@type": "Organization",
-    "name": "Проект \"Коррекция Зрения\""
-  },
+  "author": {"@id": "{{ .Site.BaseURL }}#organization"},
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "{{ .Permalink }}"
   },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Коррекция Зрения",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "{{ "favicon.svg" | absURL }}"
-    }
-  }
+  "publisher": {"@id": "{{ .Site.BaseURL }}#organization"}
 }
 </script>
 {{- end }}

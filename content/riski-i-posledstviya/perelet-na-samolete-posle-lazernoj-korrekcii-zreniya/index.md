@@ -1,6 +1,6 @@
 ---
 title: "Перелет на самолете после лазерной коррекции: Почему это риск?"
-slug: perelet-na-samoleте-posle-lazernoj-korrekcii-zreniya
+slug: perelet-na-samolete-posle-lazernoj-korrekcii-zreniya
 description: "Можно ли лететь на самолете на следующий день после операции? Влияние сухого воздуха в салоне, перепадов давления и риск серьезных осложнений для роговицы."
 date: 2025-03-27T23:00:00+03:00
 image: "/images/perelet-samolot-posle-lkz.webp"
@@ -18,6 +18,7 @@ type: post
 weight: 95
 
 aliases:
+  - /perelet-na-samoleте-после-лазерной-коррекции-почему-это-риск/
   - /riski-i-posledstviya/perelet-na-samolete-posle-lazernoj-korrekcii-zreniya/
 ---
 

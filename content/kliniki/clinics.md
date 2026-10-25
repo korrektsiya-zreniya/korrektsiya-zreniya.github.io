@@ -1,8 +1,10 @@
 ---
 title: "Список клиник лазерной коррекции зрения"
+slug: spisok-klinik-lazernoj-korrekcii-zreniya
 description: "Список клиник, найденных на Prodoctorov и других источниках, сгруппированных по городам."
 
 aliases:
+  - /список-клиник-лазерной-коррекции-зрения/
   - /kliniki/clinics/
 ---
 

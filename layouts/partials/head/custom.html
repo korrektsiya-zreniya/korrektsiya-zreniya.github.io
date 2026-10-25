@@ -1,5 +1,8 @@
+{{- /* chat-related.css крошечный (0,6 КБ) — инлайним, чтобы убрать лишний блокирующий запрос */ -}}
 {{ $chatCSS := resources.Get "css/chat-related.css" | resources.Minify }}
-<link rel="stylesheet" href="{{ $chatCSS.RelPermalink }}">
+<style>{{ $chatCSS.Content | safeCSS }}</style>
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="dns-prefetch" href="https://www.googletagmanager.com">
 
 {{- $ogImage := .Site.Params.og_image | default "/images/unsightly_truth_lasik.webp" -}}
 {{- with .Params.image -}}

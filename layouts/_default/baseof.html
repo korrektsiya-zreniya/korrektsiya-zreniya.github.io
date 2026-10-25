@@ -19,8 +19,13 @@
 	<link rel="canonical" href="{{ $selfCanon }}">
 	{{- end }}
 	<script>(function (d, e) { d[e] = d[e].replace("no-js", "js"); })(document.documentElement, "className");</script>
-	<meta name="description"
-		content="{{ if .IsHome }}{{ .Site.Params.description }}{{ else }}{{ with .Params.Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 160 }}{{ end }}{{ end }}">
+	{{- $desc := "" -}}
+	{{- if .IsHome }}{{ $desc = .Site.Params.description }}
+	{{- else if .Params.Description }}{{ $desc = .Params.Description }}
+	{{- else if .Summary }}{{ $desc = .Summary | plainify }}
+	{{- else }}{{ $desc = printf "%s — материалы проекта о рисках и последствиях лазерной коррекции зрения" .Title }}{{ end }}
+	{{- $desc = $desc | plainify | replaceRE `\s+` " " | strings.TrimSpace | truncate 155 -}}
+	<meta name="description" content="{{ $desc }}">
 	{{- if .Site.Params.opengraph }}
 	{{ template "_internal/opengraph.html" . }}
 	{{- end }}

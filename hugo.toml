@@ -30,6 +30,15 @@ buildFuture = true
     mediaType = "video/webm"
     isPlainText = false
     notAlternative = true
+  [outputFormats.llms]
+    mediaType = "text/plain"
+    baseName = "llms"
+    isPlainText = true
+    notAlternative = true
+
+# llms.txt — курируемая карта сайта для AI-агентов (llmstxt.org)
+[outputs]
+  home = ["HTML", "RSS", "llms"]
 
 
 [services]

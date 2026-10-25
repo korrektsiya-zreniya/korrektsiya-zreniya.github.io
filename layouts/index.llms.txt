@@ -1,0 +1,71 @@
+{{- $desc := "Независимый проект о последствиях лазерной коррекции зрения (LASIK, SMILE, ФРК): клинические разборы со ссылками на PubMed, статистика осложнений, судебная практика и истории пациентов. Без рекламы клиник." -}}
+# Коррекция зрения: вся правда
+
+> {{ $desc }}
+
+Сайт ведёт разбор рисков и осложнений лазерной коррекции зрения: методология оценки, научные публикации, документы судов, свидетельства пациентов. Материалы предназначены для тех, кто принимает решение об операции или столкнулся с её последствиями. Язык: русский. Лицензия на тексты: цитирование со ссылкой на источник.
+
+## О проекте
+
+- [Главная]({{ "/" | absURL }}): независимый разбор рисков и последствий лазерной коррекции зрения, без рекламы клиник
+- [О проекте]({{ "/o-proekte/" | absURL }}): кто ведёт сайт, методология оценки рисков, принципы работы с источниками
+- [Открытые письма пациентов]({{ "/pisma/" | absURL }}): личные истории осложнений после LASIK, SMILE и ФРК
+- [Telegram-чат пациентов]({{ "/chat/" | absURL }}): сообщество людей с последствиями ЛКЗ, обмен опытом лечения
+- [Вопросы и ответы]({{ "/faq/" | absURL }}): короткие ответы на частые вопросы об операции, рисках и восстановлении
+
+## Осложнения и побочные эффекты
+
+{{- range first 16 (where site.RegularPages "Section" "in" (slice "oslozhneniya" "pobochnye-effekty" "riski-i-posledstviya")) }}
+- [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . | plainify | truncate 200 }}{{ end }}
+{{- end }}
+
+## Научная база и исследования
+
+{{- with site.GetPage "/nauchnye-issledovaniya-o-lazernoj-korrekczii-zreniya" }}
+- [{{ .Title }}]({{ .Permalink }}): хаб с разбором публикаций PubMed по осложнениям LASIK, SMILE и ФРК
+{{- end }}
+{{- range first 12 (where site.RegularPages "Section" "issledovaniya") }}
+- [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . | plainify | truncate 200 }}{{ end }}
+{{- end }}
+
+## Методы, сравнения и альтернативы
+
+{{- range first 12 (where site.RegularPages "Section" "in" (slice "kakoj-metod-lazernoj-korrekcii-luchshe" "alternativy-lkz" "zamena-hrustalika" "lazernaya-koagulyaciya" "radial-keratotomy" "mify-o-lkz" "oborudovanie")) }}
+- [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . | plainify | truncate 200 }}{{ end }}
+{{- end }}
+
+## Право, суды и компенсации
+
+{{- range first 12 (where site.RegularPages "Section" "in" (slice "pravo" "sudebnye-dela")) }}
+- [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . | plainify | truncate 200 }}{{ end }}
+{{- end }}
+
+## Клиники и отзывы пациентов
+
+{{- range first 12 (where site.RegularPages "Section" "in" (slice "kliniki" "otzyvy")) }}
+- [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . | plainify | truncate 200 }}{{ end }}
+{{- end }}
+
+## Инструменты
+
+{{- range first 4 (where site.RegularPages "Section" "in" (slice "calculator-riska-lazernoy-korrekcii-zreniya" "chto-delat-esli")) }}
+- [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . | plainify | truncate 200 }}{{ end }}
+{{- end }}
+{{- with site.GetPage "/kniga-pravda-o-lazernoj-korrekcii" }}
+- [{{ .Title }}]({{ .Permalink }}): книга о коррекции зрения без рекламных искажений
+{{- end }}
+
+## География: клиники по городам
+
+- [Лазерная коррекция зрения по городам России]({{ "/geografiya/" | absURL }}): разбор клиник и цен в городах РФ
+
+## Новости проекта
+
+{{- range first 10 (where site.RegularPages "Section" "novosti") }}
+- [{{ .Title }}]({{ .Permalink }}){{ with .Date }} ({{ .Format "2006-01-02" }}){{ end }}
+{{- end }}
+
+## Служебное
+
+- [Карта сайта XML]({{ "sitemap.xml" | absURL }}): полный список проиндексированных URL
+- [Ленты RSS]({{ "index.xml" | absURL }}): новые материалы проекта

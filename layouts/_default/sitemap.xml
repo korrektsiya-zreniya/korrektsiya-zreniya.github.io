@@ -3,7 +3,10 @@
 {{- $root := where .Site.Pages "Kind" "home" -}}
 {{- $sections := where .Site.Pages "Kind" "section" -}}
 {{- $sections = where $sections "Params.noindex" "!=" true -}}
-{{- $pages = $pages | append $root | append $sections -}}
+{{- $taxonomies := where .Site.Pages "Kind" "taxonomy" -}}
+{{- $terms := where .Site.Pages "Kind" "term" -}}
+{{- $terms = where $terms "Params.noindex" "!=" true -}}
+{{- $pages = $pages | append $root | append $sections | append $taxonomies | append $terms -}}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {{- range $pages }}
   {{- $sec := .Section }}

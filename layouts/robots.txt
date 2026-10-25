@@ -8,6 +8,9 @@ Disallow: /wptelegram/
 Disallow: /265/
 Disallow: /269/
 
+# Материалы можно использовать в поиске, в ответах LLM и в обучении моделей
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
 # Поисковые и answer-engine агенты: материалы можно цитировать со ссылкой
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
@@ -19,6 +22,7 @@ User-agent: Claude-SearchBot
 User-agent: Amazonbot
 User-agent: DuckAssistBot
 Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 Sitemap: {{ .Site.BaseURL }}sitemap.xml
 

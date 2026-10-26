@@ -122,11 +122,6 @@
         "type": 301
       },
       {
-        "source": "/kliniki/smilepro-moscow-otzyvy-korrekciya/",
-        "destination": "/smilepro-moscow-otzyvy/",
-        "type": 301
-      },
-      {
         "source": "/smile-pro-zoologicheskaya-adres-licenziya/",
         "destination": "/smilepro-moscow-otzyvy/",
         "type": 301

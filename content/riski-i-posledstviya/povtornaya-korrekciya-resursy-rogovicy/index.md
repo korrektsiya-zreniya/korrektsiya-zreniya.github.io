@@ -1,5 +1,6 @@
 ---
 title: "Повторная коррекция зрения: Почему ресурсы глаза не бесконечны?"
+noindex: true
 slug: "povtornaya-korrekciya-resursy-rogovicy"
 date: 2026-02-28T00:20:00+03:00
 draft: false

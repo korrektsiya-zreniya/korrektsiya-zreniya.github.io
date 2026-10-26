@@ -258,12 +258,12 @@
       },
       {
         "source": "/lazernaya-korrekciya-i-depressiya/",
-        "destination": "/oslozhneniya/lazernaya-korrekciya-i-depressiya/",
+        "destination": "/neestestvennaya-smert-posle-lazernoj-korrekczii-zreniya/",
         "type": 301
       },
       {
         "source": "/lazernaya-korrekciya-pri-malom-minuse-riski/",
-        "destination": "/riski-i-posledstviya/lazernaya-korrekciya-pri-malom-minuse-riski/",
+        "destination": "/minusy-i-posledstviya-lazernoj-korrekczii-zreniya-kotorye-skryvayut-vrachi/",
         "type": 301
       },
       {
@@ -323,7 +323,7 @@
       },
       {
         "source": "/bol-posle-lazernoj-korrekczii-zreniya/",
-        "destination": "/oslozhneniya/bol-posle-lazernoj-korrekczii-zreniya/",
+        "destination": "/minusy-i-posledstviya-lazernoj-korrekczii-zreniya-kotorye-skryvayut-vrachi/",
         "type": 301
       },
       {
@@ -433,7 +433,7 @@
       },
       {
         "source": "/skleralnye-linzy-posle-lazernoj-korrekczii/",
-        "destination": "/lechenie-oslozhnenij/skleralnye-linzy-posle-lazernoj-korrekczii/",
+        "destination": "/skleralnye-linzy-posle-lazernoj-korrekczii-zreniya/",
         "type": 301
       },
       {
@@ -463,7 +463,7 @@
       },
       {
         "source": "/otzyvy-posle-lazernoj-korrekcii-spustya-gody/",
-        "destination": "/riski-i-posledstviya/otzyvy-posle-lazernoj-korrekcii-spustya-gody/",
+        "destination": "/lazernaya-korrekcziya-zreniya-posledstviya-cherez-10-let/",
         "type": 301
       },
       {
@@ -473,7 +473,7 @@
       },
       {
         "source": "/mozhno-li-plakat-posle-lazernoj-korrekcii/",
-        "destination": "/riski-i-posledstviya/mozhno-li-plakat-posle-lazernoj-korrekcii/",
+        "destination": "/mozhno-li-plakat-posle-lazernoj-korrekcii-zreniya/",
         "type": 301
       },
       {
@@ -483,7 +483,7 @@
       },
       {
         "source": "/bolnichnyj-posle-lazernoj-korrekcii-zreniya/",
-        "destination": "/riski-i-posledstviya/bolnichnyj-posle-lazernoj-korrekcii-zreniya/",
+        "destination": "/faq/dayut-li-bolnichnyy-posle-lkz/",
         "type": 301
       },
       {
@@ -648,7 +648,7 @@
       },
       {
         "source": "/heyz-haze-posle-frk-prk/",
-        "destination": "/oslozhneniya/heyz-haze-posle-frk-prk/",
+        "destination": "/heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy/",
         "type": 301
       },
       {
@@ -658,7 +658,7 @@
       },
       {
         "source": "/haze-posle-lazernoj-korrekczii/",
-        "destination": "/oslozhneniya/haze-posle-lazernoj-korrekczii/",
+        "destination": "/heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy/",
         "type": 301
       },
       {
@@ -693,7 +693,7 @@
       },
       {
         "source": "/kakoj-metod-lazernoj-korrekcii-luchshe/kakoj-metod-lazernoj-korrekcii-vybrat/",
-        "destination": "/kakoj-metod-lazernoj-korrekcii-vybrat/",
+        "destination": "/kakoj-metod-lazernoj-korrekcii-luchshe/",
         "type": 301
       },
       {
@@ -763,7 +763,7 @@
       },
       {
         "source": "/riski-i-posledstviya/sindrom-suhogo-glaza-posle-lasik/",
-        "destination": "/oslozhneniya/sindrom-suhogo-glaza-posle-lasik/",
+        "destination": "/sindrom-suhogo-glaza-posle-lasik/",
         "type": 301
       },
       {
@@ -883,7 +883,7 @@
       },
       {
         "source": "/riski-i-posledstviya/presbiopiya-vozrastnaya-dalnozorkost-lazernaya-korrekciya-monovizhn/",
-        "destination": "/riski-i-posledstviya/frk-lazernaya-korrekciya-zreniya/",
+        "destination": "/frk-lazernaya-korrekciya-zreniya/",
         "type": 301
       },
       {
@@ -898,12 +898,12 @@
       },
       {
         "source": "/riski-i-posledstviya/depressiya-suicid-i-neprinyatie-sebya-posle-lazernoy-korrektsii/",
-        "destination": "/riski-i-posledstviya/depressiya-i-suicid-posle-lasik/",
+        "destination": "/neestestvennaya-smert-posle-lazernoj-korrekczii-zreniya/",
         "type": 301
       },
       {
         "source": "/riski-i-posledstviya/kak-vidyat-fonari-posle-lkz-foto-effektov/",
-        "destination": "/kak-vidyat-fonari-posle-lkz-foto-effektov/",
+        "destination": "/vozhdenie-posle-lkz-nochyu/",
         "type": 301
       },
       {
@@ -913,17 +913,17 @@
       },
       {
         "source": "/metody-lecheniya/skleralnye-linzy-posle-lazernoj-korrekcii/",
-        "destination": "/metody-lecheniya/fakichnye-linzy-alternativa-lazernoj-korrekcii/",
+        "destination": "/fakichnye-linzy-alternativa-lazernoj-korrekcii/",
         "type": 301
       },
       {
         "source": "/voprosy-i-otvety/gde-luchshe-delat-lazernuyu-korrekciyu-zreniya-v-mire/",
-        "destination": "/voprosy-i-otvety/do-kakogo-vozrasta-mozhno-delat-lazernuyu-korrekciyu/",
+        "destination": "/do-kakogo-vozrasta-mozhno-delat-lazernuyu-korrekciyu/",
         "type": 301
       },
       {
         "source": "/otzyvy/negativnie-otzivi-smile-pro/",
-        "destination": "/negativnie-otzivi-smile-pro/",
+        "destination": "/smile-posledstviya-i-oslozhneniya/",
         "type": 301
       },
       {
@@ -978,12 +978,12 @@
       },
       {
         "source": "/pochemu-vrachi-ne-provodjat-lasik-na-sobstvennyh-glazah/",
-        "destination": "/oslozhneniya/pochemu-vrachi-ne-provodjat-lasik-na-sobstvennyh-glazah/",
+        "destination": "/pochemu-oftalmologi-ne-delayut-lkz/",
         "type": 301
       },
       {
         "source": "/dvoenie-v-glazah-posle-lazernoj-korrekczii/",
-        "destination": "/oslozhneniya/dvoenie-v-glazah-posle-lazernoj-korrekczii/",
+        "destination": "/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii/",
         "type": 301
       },
       {
@@ -1003,7 +1003,7 @@
       },
       {
         "source": "/otzyvy/smile-ili-smile-pro/",
-        "destination": "/smile-ili-smile-pro/",
+        "destination": "/smile-vs-smile-pro-sravnenie/",
         "type": 301
       },
       {
@@ -1783,7 +1783,7 @@
       },
       {
         "source": "/lovushka-vvk-mvd-fsb-posle-lkz/",
-        "destination": "/riski-i-posledstviya/lovushka-vvk-mvd-fsb-posle-lkz/",
+        "destination": "/lovushka-vvk-mvd-fsb-posle-lkz/",
         "type": 301
       },
       {
@@ -1793,17 +1793,17 @@
       },
       {
         "source": "/infekczii-posle-lazernoj-korrekczii-zreniya/",
-        "destination": "/oslozhneniya/infekczii-posle-lazernoj-korrekczii-zreniya/",
+        "destination": "/keratit-i-infekciya-posle-lazernoj-korrekcii/",
         "type": 301
       },
       {
         "source": "/infekcii-posle-lasik/",
-        "destination": "/oslozhneniya/infekcii-posle-lasik/",
+        "destination": "/keratit-i-infekciya-posle-lazernoj-korrekcii/",
         "type": 301
       },
       {
         "source": "/dvoenie-v-glazah-posle-lazernoj-korrekcii-zreniya/",
-        "destination": "/oslozhneniya/dvoenie-v-glazah-posle-lazernoj-korrekcii-zreniya/",
+        "destination": "/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii/",
         "type": 301
       },
       {
@@ -2228,12 +2228,12 @@
       },
       {
         "source": "/metody-lecheniya/zamena-hrustalika-posле-lazernoj-korrekcii/",
-        "destination": "/metody-lecheniya/zamena-hrustalika-posle-lazernoj-korrekcii/",
+        "destination": "/zamena-hrustalika-posle-lazernoj-korrekcii/",
         "type": 301
       },
       {
         "source": "/metody-lecheniya/zamena-hrustalika-pos%D0%BB%D0%B5-lazernoj-korrekcii/",
-        "destination": "/metody-lecheniya/zamena-hrustalika-posle-lazernoj-korrekcii/",
+        "destination": "/zamena-hrustalika-posle-lazernoj-korrekcii/",
         "type": 301
       },
       {
@@ -6873,7 +6873,7 @@
       },
       {
         "source": "/riski-i-posledstviya/lovushka-vvk-mvd-fsb-posle-lkz/",
-        "destination": "/lovushka-vvk-mvd-fsb-posle-lkz/",
+        "destination": "/riski-i-posledstviya/lovushka-vvk-mvd-fsb-posle-lkz/",
         "type": 301
       },
       {
@@ -8638,7 +8638,7 @@
       },
       {
         "source": "/dokorrekciya-lazernoj-korrekcii-zreniya/",
-        "destination": "/povtornaya-lazernaya-korrekcziya-dokorrekcziya/",
+        "destination": "/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/",
         "type": 301
       },
       {
@@ -10368,12 +10368,12 @@
       },
       {
         "source": "/повторная-коррекция-зрения-ловушка-докоррекции-и-почему-это-опасно/",
-        "destination": "/povtornaya-lazernaya-korrekciya-zreniya-zachem/",
+        "destination": "/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/",
         "type": 301
       },
       {
         "source": "/%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BB%D0%BE%D0%B2%D1%83%D1%88%D0%BA%D0%B0-%D0%B4%D0%BE%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%B8-%D0%BF%D0%BE%D1%87%D0%B5%D0%BC%D1%83-%D1%8D%D1%82%D0%BE-%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE/",
-        "destination": "/povtornaya-lazernaya-korrekciya-zreniya-zachem/",
+        "destination": "/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/",
         "type": 301
       },
       {

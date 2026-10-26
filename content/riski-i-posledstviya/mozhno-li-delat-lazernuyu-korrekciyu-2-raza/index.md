@@ -1,5 +1,6 @@
 ---
 title: "Можно ли делать лазерную коррекцию зрения 2 раза?"
+noindex: true
 slug: mozhno-li-delat-lazernuyu-korrekciyu-2-raza
 aliases:
 description: "Можно ли делать лазерную коррекцию повторно? Докоррекция после LASIK и SMILE — показания, риски и почему это не всегда возможно."

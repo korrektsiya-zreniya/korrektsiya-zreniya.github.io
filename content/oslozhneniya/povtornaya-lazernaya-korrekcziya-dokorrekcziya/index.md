@@ -1,5 +1,6 @@
 ---
 title: "Повторная лазерная коррекция (докоррекция): риски и опасности"
+noindex: true
 slug: povtornaya-lazernaya-korrekcziya-dokorrekcziya
 type: post
 date: 2025-12-19

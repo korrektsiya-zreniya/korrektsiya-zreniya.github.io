@@ -25,6 +25,27 @@
             "value": "max-age=86400"
           }
         ]
+      },
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          }
+        ]
       }
     ],
     "redirects": [
@@ -201,6 +222,2021 @@
       {
         "source": "/alternativy-lkz/domashniy-lazer-glaznik-razvod/",
         "destination": "/mify-o-lkz/apparat-glaznik-razvod-ili-net-lohotron/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-371-2018-52539408/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-52-2023-78459540/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/пожарицкий-ликвидация-клиники/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%B8%D1%86%D0%BA%D0%B8%D0%B9-%D0%BB%D0%B8%D0%BA%D0%B2%D0%B8%D0%B4%D0%B0%D1%86%D0%B8%D1%8F-%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D0%B8/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/ssg/page/10/",
+        "destination": "/tags/ssg/",
+        "type": 301
+      },
+      {
+        "source": "/tags/smilepro-moscow-отзывы-2025/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/smilepro-moscow-%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%D1%8B-2025/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/lazernaya-korrekciya-i-depressiya/",
+        "destination": "/oslozhneniya/lazernaya-korrekciya-i-depressiya/",
+        "type": 301
+      },
+      {
+        "source": "/lazernaya-korrekciya-pri-malom-minuse-riski/",
+        "destination": "/riski-i-posledstviya/lazernaya-korrekciya-pri-malom-minuse-riski/",
+        "type": 301
+      },
+      {
+        "source": "/tags/pobochnye-effekty/page/4/",
+        "destination": "/tags/pobochnye-effekty/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-2-2020-52686823/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/pobochnye-effekty/page/2/",
+        "destination": "/pobochnye-effekty/",
+        "type": 301
+      },
+      {
+        "source": "/tags/zrenie/",
+        "destination": "/tags/dvoenie/",
+        "type": 301
+      },
+      {
+        "source": "/tags/galo/page/9/",
+        "destination": "/tags/galo/",
+        "type": 301
+      },
+      {
+        "source": "/categories/методы-коррекции/",
+        "destination": "/categories/",
+        "type": 301
+      },
+      {
+        "source": "/categories/%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B-%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%86%D0%B8%D0%B8/",
+        "destination": "/categories/",
+        "type": 301
+      },
+      {
+        "source": "/tags/voprosy-i-otvety/page/4/",
+        "destination": "/tags/voprosy-i-otvety/",
+        "type": 301
+      },
+      {
+        "source": "/otzyvy/page/3/",
+        "destination": "/otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-2112-2021-60189441/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/galo/page/8/",
+        "destination": "/tags/galo/",
+        "type": 301
+      },
+      {
+        "source": "/bol-posle-lazernoj-korrekczii-zreniya/",
+        "destination": "/oslozhneniya/bol-posle-lazernoj-korrekczii-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/клиника-smile-про-москва-адрес/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D0%B0-smile-%D0%BF%D1%80%D0%BE-%D0%BC%D0%BE%D1%81%D0%BA%D0%B2%D0%B0-%D0%B0%D0%B4%D1%80%D0%B5%D1%81/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/broken-eyes-2024-dokumentalnyj-film-o-posledstviyah-i-pobochnyh-effektah-lazernoj-korrekcii-zreniya/",
+        "destination": "/broken-eyes-2024-dokumentalnyj-film-o-posledstviyah-i-pobochnyh-effektah-lazernoj-korrekczii-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/oslozhneniya/page/7/",
+        "destination": "/oslozhneniya/",
+        "type": 301
+      },
+      {
+        "source": "/oslozhneniya/page/9/",
+        "destination": "/oslozhneniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/smilepro-moscow-зоологическая-22/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/smilepro-moscow-%D0%B7%D0%BE%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-22/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/marketing/page/3/",
+        "destination": "/tags/marketing/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-36-2022-60885305/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/riski-i-posledstviya/astigmatizm-posle-lazernoj-korrekczii-zreniya/",
+        "destination": "/astigmatizm-posle-lazernoj-korrekczii-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/riski-i-posledstviya/neobratimost-lazernoj-korrekczii-zreniya/",
+        "destination": "/neobratimost-lazernoj-korrekczii-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/kazan/",
+        "destination": "/geografiya/kazan/",
+        "type": 301
+      },
+      {
+        "source": "/tags/кокин-офтальмолог-клиника-зоологическая/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D0%BA%D0%BE%D0%BA%D0%B8%D0%BD-%D0%BE%D1%84%D1%82%D0%B0%D0%BB%D1%8C%D0%BC%D0%BE%D0%BB%D0%BE%D0%B3-%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D0%B0-%D0%B7%D0%BE%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-30-2025-86207267/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/ulyanovsk/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-654-2015-5356455/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-578-2015-9477812/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1861-2025-90333311/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-107-2023-72236159/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-3152-2018-33062234/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/skleralnye-linzy-posle-lazernoj-korrekczii/",
+        "destination": "/lechenie-oslozhnenij/skleralnye-linzy-posle-lazernoj-korrekczii/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1622-2024-84778648/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-469-2021-59628105/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/ssg/page/13/",
+        "destination": "/tags/ssg/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-45-2016-12674925/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-596-2015-6347973/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/otzyvy-posle-lazernoj-korrekcii-spustya-gody/",
+        "destination": "/riski-i-posledstviya/otzyvy-posle-lazernoj-korrekcii-spustya-gody/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-8g-20730-2024-86317517/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/mozhno-li-plakat-posle-lazernoj-korrekcii/",
+        "destination": "/riski-i-posledstviya/mozhno-li-plakat-posle-lazernoj-korrekcii/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1505-2024-83791953/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/bolnichnyj-posle-lazernoj-korrekcii-zreniya/",
+        "destination": "/riski-i-posledstviya/bolnichnyj-posle-lazernoj-korrekcii-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/пожарицкий-отзывы-2025/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%B8%D1%86%D0%BA%D0%B8%D0%B9-%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%D1%8B-2025/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-265-2017-24555886/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/смайл-про-москва-отзывы-2025/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D1%81%D0%BC%D0%B0%D0%B9%D0%BB-%D0%BF%D1%80%D0%BE-%D0%BC%D0%BE%D1%81%D0%BA%D0%B2%D0%B0-%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%D1%8B-2025/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/директор-клиники-глазных-болезней-кто/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80-%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D0%BA%D0%B8-%D0%B3%D0%BB%D0%B0%D0%B7%D0%BD%D1%8B%D1%85-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%B5%D0%B9-%D0%BA%D1%82%D0%BE/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33a-8853-2021-63053738/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1987-2015-8781951/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/кокин-youtube-отзывы/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D0%BA%D0%BE%D0%BA%D0%B8%D0%BD-youtube-%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%D1%8B/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-4110-2021-64450878/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-22-1235-2024-81012333/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-137-2015-5019187/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-3758-2019-42737899/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-5002-2017-28615908/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/ssg/page/14/",
+        "destination": "/tags/ssg/",
+        "type": 301
+      },
+      {
+        "source": "/децентрация-зоны-абляции-когда-лазер-промахнулся-мимо-центра/",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/%D0%B4%D0%B5%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B7%D0%BE%D0%BD%D1%8B-%D0%B0%D0%B1%D0%BB%D1%8F%D1%86%D0%B8%D0%B8-%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0-%D0%BB%D0%B0%D0%B7%D0%B5%D1%80-%D0%BF%D1%80%D0%BE%D0%BC%D0%B0%D1%85%D0%BD%D1%83%D0%BB%D1%81%D1%8F-%D0%BC%D0%B8%D0%BC%D0%BE-%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0/",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-7778-2019-46840995/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/saratov/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-tri-z-83780660/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-2672-2024-84524975/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/пожарицкий-угрозы-пациентам-отзывы/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%B8%D1%86%D0%BA%D0%B8%D0%B9-%D1%83%D0%B3%D1%80%D0%BE%D0%B7%D1%8B-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%D0%BC-%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%D1%8B/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-1460-2015-5852626/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/пожарицкий-отзывы-2026/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%B8%D1%86%D0%BA%D0%B8%D0%B9-%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%D1%8B-2026/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/пожарицкий-скандал/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%B8%D1%86%D0%BA%D0%B8%D0%B9-%D1%81%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%BB/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/кокин-отзывы-2026/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D0%BA%D0%BE%D0%BA%D0%B8%D0%BD-%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%D1%8B-2026/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/heyz-haze-posle-frk-prk/",
+        "destination": "/oslozhneniya/heyz-haze-posle-frk-prk/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-101-2018-32349184/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/haze-posle-lazernoj-korrekczii/",
+        "destination": "/oslozhneniya/haze-posle-lazernoj-korrekczii/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-1324-2024-80436938/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-2824-2019-45059866/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1129-2020-52332184/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-3629-2013-39521045/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-1487-2016-56517865/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/oslozhneniya/page/8/",
+        "destination": "/oslozhneniya/",
+        "type": 301
+      },
+      {
+        "source": "/kakoj-metod-lazernoj-korrekcii-luchshe/kakoj-metod-lazernoj-korrekcii-vybrat/",
+        "destination": "/kakoj-metod-lazernoj-korrekcii-vybrat/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-319-2024-86244731/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-3-2023-73330507/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-5-535-2019-46927565/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-101-2018-32484236/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-12-242-2024-81765403/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-360-2024-85655738/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-22-2417-2024-86162973/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-8g-10771-2025-94105860/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/sudebnye-dela/page/4/",
+        "destination": "/tags/sudebnye-dela/",
+        "type": 301
+      },
+      {
+        "source": "/tags/vyigrano/",
+        "destination": "/tags/proigrano/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-153-2022-64663694/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-2-2019-43099887/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1085-2020-53957692/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/riski-i-posledstviya/sindrom-suhogo-glaza-posle-lasik/",
+        "destination": "/oslozhneniya/sindrom-suhogo-glaza-posle-lasik/",
+        "type": 301
+      },
+      {
+        "source": "/shema-obmana-na-ekspertize/",
+        "destination": "/sudebnye-dela/shema-obmana-na-ekspertize/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-321-2016-14729127/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-gbuz-altajskaa-kraevaa-oftalymologiceskaa-bolynica-70887110/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/riski-i-posledstviya/skladki-loskuta-mesyac-ili-navsegda/",
+        "destination": "/skladki-loskuta-mesyac-ili-navsegda/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-5002-2017-oftalma-stavropol-vyigrano/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-oftalyma-73659461/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-12-2024-81673783/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/lasikcomplications/IntraLase.htm",
+        "destination": "/lasikcomplications/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-22081-2019-44452460/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1103-2016-19476308/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-917-2023-75356497/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1125-2022-66895339/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-4989-2021-58265992/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-klinika-lazernoj-mikrohirurgii-glaza-66018544/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-centr-lazernoj-lor-hirurgii-i-mediciny-71394030/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-gbuz-altajskaa-kraevaa-oftalymologiceskaa-bolynica-73210370/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-2545-2025-92260162/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ao-reso-garantia-84531715/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-oftalyma-86311953/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/lasikcomplications/fdatranscripts.htm",
+        "destination": "/lasikcomplications/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-reper-nn-79417650/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-zrenie-rostov-na-donu-92851274/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-2207-2020-53735342/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/riski-i-posledstviya/presbiopiya-vozrastnaya-dalnozorkost-lazernaya-korrekciya-monovizhn/",
+        "destination": "/riski-i-posledstviya/frk-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-17-2021-64413304/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/riski-i-posledstviya/lazernaya-korrekciya-zreniya-i-kompyuter/",
+        "destination": "/lazernaya-korrekciya-zreniya-i-kompyuter/",
+        "type": 301
+      },
+      {
+        "source": "/riski-i-posledstviya/depressiya-suicid-i-neprinyatie-sebya-posle-lazernoy-korrektsii/",
+        "destination": "/riski-i-posledstviya/depressiya-i-suicid-posle-lasik/",
+        "type": 301
+      },
+      {
+        "source": "/riski-i-posledstviya/kak-vidyat-fonari-posle-lkz-foto-effektov/",
+        "destination": "/kak-vidyat-fonari-posle-lkz-foto-effektov/",
+        "type": 301
+      },
+      {
+        "source": "/oslozhneniya/vrastanie-epiteliya-pod-loskut-posle-lasik/",
+        "destination": "/vrastanie-epiteliya-pod-loskut-posle-lasik/",
+        "type": 301
+      },
+      {
+        "source": "/metody-lecheniya/skleralnye-linzy-posle-lazernoj-korrekcii/",
+        "destination": "/metody-lecheniya/fakichnye-linzy-alternativa-lazernoj-korrekcii/",
+        "type": 301
+      },
+      {
+        "source": "/voprosy-i-otvety/gde-luchshe-delat-lazernuyu-korrekciyu-zreniya-v-mire/",
+        "destination": "/voprosy-i-otvety/do-kakogo-vozrasta-mozhno-delat-lazernuyu-korrekciyu/",
+        "type": 301
+      },
+      {
+        "source": "/otzyvy/negativnie-otzivi-smile-pro/",
+        "destination": "/negativnie-otzivi-smile-pro/",
+        "type": 301
+      },
+      {
+        "source": "/tags/smotri-klinika/",
+        "destination": "/tags/obzor-klinik/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-6906-2020-51295786/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/риски-i-posledstviya/",
+        "destination": "/tags/posledstviya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D1%80%D0%B8%D1%81%D0%BA%D0%B8-i-posledstviya/",
+        "destination": "/tags/posledstviya/",
+        "type": 301
+      },
+      {
+        "source": "/tags/лечение-осложнений/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D1%81%D0%BB%D0%BE%D0%B6%D0%BD%D0%B5%D0%BD%D0%B8%D0%B9/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/categories/общее/",
+        "destination": "/categories/",
+        "type": 301
+      },
+      {
+        "source": "/categories/%D0%BE%D0%B1%D1%89%D0%B5%D0%B5/",
+        "destination": "/categories/",
+        "type": 301
+      },
+      {
+        "source": "/tags/заблуждения/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D0%B7%D0%B0%D0%B1%D0%BB%D1%83%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/pochemu-vrachi-ne-provodjat-lasik-na-sobstvennyh-glazah/",
+        "destination": "/oslozhneniya/pochemu-vrachi-ne-provodjat-lasik-na-sobstvennyh-glazah/",
+        "type": 301
+      },
+      {
+        "source": "/dvoenie-v-glazah-posle-lazernoj-korrekczii/",
+        "destination": "/oslozhneniya/dvoenie-v-glazah-posle-lazernoj-korrekczii/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-932-2016-16315135/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/riski-i-posledstviya/sindrom-suhogo-glaza-glavnoe-posledstvie/",
+        "destination": "/riski-i-posledstviya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1-2014-87749552/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/otzyvy/smile-ili-smile-pro/",
+        "destination": "/smile-ili-smile-pro/",
+        "type": 301
+      },
+      {
+        "source": "/tags/стоит-ли-делать/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D1%81%D1%82%D0%BE%D0%B8%D1%82-%D0%BB%D0%B8-%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/кому-нельзя/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/tags/%D0%BA%D0%BE%D0%BC%D1%83-%D0%BD%D0%B5%D0%BB%D1%8C%D0%B7%D1%8F/",
+        "destination": "/tags/",
+        "type": 301
+      },
+      {
+        "source": "/forum/",
+        "destination": "/tags/forum/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-6324-2024-80544690/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/ugolovnoe-delo-za-otzyv-o-lazernoj-korrekcii/",
+        "destination": "/sudebnye-dela/ugolovnoe-delo-za-otzyv-o-lazernoj-korrekcii/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-2842-2025-93109860/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-zrenie-rostov-na-donu-95439394/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-8a-2397-2020-48403927/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-13465-2021-63758422/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-247-2024-84021884/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-4839-2018-34672788/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1580-2018-37400930/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-13467-2023-79785966/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-1-61-2024-80417387/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-5-3-2017-24047077/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-613-2023-74247583/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-911-2017-28428713/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-8g-28464-2025-93087882/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-2868-2020-49431496/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-11-103-2020-49819695/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-5931-2016-22409029/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-1728-2017-27000075/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-gruppa-kompanij-persona-94935240/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-13349-2015-9055092/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-6932-2025-91807299/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-4-2019-40477548/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-6326-2024-80544689/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-921-2024-85990948/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1694-2019-46889151/",
+        "destination": "/sudebnye-dela/delo-2-1694-2019-glaznoy-centr-lkz-krasnoyarsk-proigrano/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-325-2025-90804730/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-4180-2024-82302988/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-2388-2019-44618847/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-948-2023-71157463/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33a-16728-2025-92894296/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-1052-2017-26897730/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-neizvestnaa-klinika-52711933/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-10-2020-48830722/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-neizvestnaa-klinika-86275343/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-2868-2020-51464807/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-7571-2021-61108512/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1459-2014-5013610/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-471-2019-44109976/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-2278-2016-21843501/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-oftalymologiceskij-centr-konovalova-diagnosti-1935894/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33a-6074-2024-85066267/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-vizus-1-93979512/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-3179-2024-81695378/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-11-61-2025-91403049/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-11-2-2025-91163783/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-3202-2017-30121398/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-oftalyma-79674830/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-neizvestnaa-klinika-76244224/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-9-2397-2013-24568762/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-11-10-2024-85968558/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-123-2025-84055810/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-349-2024-84595919/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-3204-2023-77403162/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-8775-2022-69077806/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-12-42-2022-67470301/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1042-2017-25277337/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-4857-2019-44134556/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-13034-2015-39153492/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-3616-2016-18256268/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-136-2019-45286649/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-3134-2021-60525164/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-54-2026-92802032/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-32-2023-75385101/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-3081-2021-60713217/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-77-2024-82722741/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-3680-2025-94419692/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-5-12-2025-88949861/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-gbuz-krasnoarskaa-gorodskaa-poliklinika-12-76268126/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-doktor-arbitajlo-82957026/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-4493-2024-81823442/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-12-11-2025-89205031/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-5677-2014-20578994/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-zao-iris-93498911/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-85-2023-73154476/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-12-300-2016-17698149/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-krasmed-63836764/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-10265-2022-70522348/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-14071-2024-87106020/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33a-14022-2024-84169767/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-648-2022-66055492/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-19-2019-40273947/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-632-2016-21059495/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-tri-z-83696358/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-8g-26087-2020-54356120/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-22-2960-2024-86951216/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-neizvestnaa-klinika-43163435/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-728-2019-44370491/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-eksimer-nn-85185069/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-632-2016-13998087/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-10346-2019-45068449/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-tomografia-50561062/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1-1007-2021-61184135/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-2266-2025-88552586/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-578-2015-23425073/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-39893-2025-93628692/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-2451-2024-83946600/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-8g-1477-2019-46595258/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33a-4003-2023-74851761/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-5883-2024-83275559/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-604-2016-14885456/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-11-2018-33841204/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-46-2015-10178738/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-2024-2013-20084088/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1338-2024-81863665/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-313-2026-94466847/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-11-6-2025-87531826/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-5-102-2025-91494880/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-neizvestnaa-klinika-57577963/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1-2-2025-tochka-zreniya-plus-proigrano/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-1215-2021-61857540/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ao-mikrohirurgia-glaza-74958375/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-618-2025-92133809/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-neizvestnaa-klinika-58128017/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-1-156-2016-13844919/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-4912-2018-38526912/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-320-2017-24861200/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-3210-2013-20256707/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-2073-2013-4261752/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-178-2015-4550570/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-11-29-2021-61903897/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-14-2020-48317288/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-2-2021-58669966/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-7965-2013-20457601/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-1-203-2025-91263172/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-17890-2023-79525005/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1951-2019-tri-z-perm-proigrano/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-eksimer-nn-87195696/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-8g-13729-2024-83525930/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-4159-2019-49316727/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-407-2015-9266162/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-klinika-lazernoj-mikrohirurgii-glaza-52462617/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-fgau-nmic-61438959/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-26-2020-48319633/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1317-2019-40351441/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-8g-18363-2024-84204891/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1759-2022-66257656/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-5304-2018-37468849/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-11-12130-2024-85326959/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-8g-10792-2023-76108949/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-12847-2015-39162915/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-8a-19520-2022-69014063/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-4-2018-32827130/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-245-2017-25975146/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-primorskij-centr-mikrohirurgii-glaza-95037958/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-178-2020-48627551/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-2405-2016-21681172/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-gbuz-kirovskaa-detskaa-oblastnaa-kliniceskaa-bolyn-4117722/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33a-6418-2016-19579413/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-3837-2023-78331018/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/lovushka-vvk-mvd-fsb-posle-lkz/",
+        "destination": "/riski-i-posledstviya/lovushka-vvk-mvd-fsb-posle-lkz/",
+        "type": 301
+      },
+      {
+        "source": "/lechenie-oslozhnenij/",
+        "destination": "/tags/lechenie-oslozhnenij/",
+        "type": 301
+      },
+      {
+        "source": "/infekczii-posle-lazernoj-korrekczii-zreniya/",
+        "destination": "/oslozhneniya/infekczii-posle-lazernoj-korrekczii-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/infekcii-posle-lasik/",
+        "destination": "/oslozhneniya/infekcii-posle-lasik/",
+        "type": 301
+      },
+      {
+        "source": "/dvoenie-v-glazah-posle-lazernoj-korrekcii-zreniya/",
+        "destination": "/oslozhneniya/dvoenie-v-glazah-posle-lazernoj-korrekcii-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-332-2018-31834105/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-doktor-arbitajlo-81087924/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-3898-2020-53212778/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-545-2026-93023007/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1349-2024-prodeks-novosibirsk-proigrano/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-5629-2012-18651075/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-3-2023-77483982/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-oftalyma-70265440/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1344-2022-66663344/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-415-2024-82928467/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-8046-2022-70732101/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-14193-2022-73032241/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-12-2-27-2022-70525597/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-neizvestnaa-klinika-80309002/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-7734-2018-35482848/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-25081-2025-93837603/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-1916-2016-18600651/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-7804-2019-46859113/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-2771-2025-gkb-gralya-perm-proigrano/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-3210-2013-20211332/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-248-2023-75864174/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1951-2019-44851152/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-1919-2017-27647814/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-459-2018-35823248/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1618-2023-80394570/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-oftalymologiceskij-centr-79112614/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-5990-2024-86493078/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-3315-2025-92782527/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-12-282-2022-67679976/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-83-2023-64356904/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-5886-2023-smotri-klinika-vyigrano/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-oftalyma-52373891/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-8g-4050-2021-58368360/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-1598-2020-48130165/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-klinika-lazernoj-mikrohirurgii-glaza-90428582/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-8g-2780-2023-74279984/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-klinika-glaznyh-boleznej-81207546/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-glazcentr-76500470/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-8g-13983-2025-91081227/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-4113-2025-92056438/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-989-2019-39399378/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-14572-2024-87321786/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-oftalymologiceskij-centr-87323853/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-428-2018-38508248/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-8g-20658-2025-92165527/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-10446-2015-8027115/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1180-2017-29777572/",
+        "destination": "/sudebnye-dela/delo-2-1180-2017-kb50-proigrano/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-glazcentr-78550458/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-neizvestnaa-klinika-59632537/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-778-2019-38871761/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-5629-2012-20048726/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-350-2019-40762150/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-209-2023-73186364/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-910-2019-47465140/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-6325-2024-80544692/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-770-2018-32439185/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-2146-2014-4018419/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-5886-2023-79323234/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-14861-2025-92911478/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1221-2025-glazcentr-proigrano/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-741-2024-82411934/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-580-2026-94716123/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-ooo-medicinskij-centr-92385188/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-234-2016-12738134/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-48-2012-21667332/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1565-2024-83281504/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-6789-2023-74245076/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-1412-2024-80884708/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-7773-2023-75897556/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-51-2015-9594850/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-328-2012-21822701/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-16689-2022-76071247/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-385-2025-88795314/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-12270-2023-78615383/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33a-10396-2024-83046442/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-13702-2025-94137769/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-neizvestnaa-klinika-82216544/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2-3004-2024-81873099/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33-2947-2012-20085008/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33a-7298-2024-82041386/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-33a-15220-2023-78383457/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/rf-gbuz-buro-sudebno-medicinskoj-ekspertizy-69131462/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-12-682-2015-25532889/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/sudebnye-dela/delo-2a-279-2021-58750600/",
+        "destination": "/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/metody-lecheniya/zamena-hrustalika-posле-lazernoj-korrekcii/",
+        "destination": "/metody-lecheniya/zamena-hrustalika-posle-lazernoj-korrekcii/",
+        "type": 301
+      },
+      {
+        "source": "/metody-lecheniya/zamena-hrustalika-pos%D0%BB%D0%B5-lazernoj-korrekcii/",
+        "destination": "/metody-lecheniya/zamena-hrustalika-posle-lazernoj-korrekcii/",
         "type": 301
       }
     ]

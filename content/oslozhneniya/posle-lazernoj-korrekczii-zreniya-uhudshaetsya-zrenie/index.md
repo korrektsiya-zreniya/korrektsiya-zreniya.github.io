@@ -1,9 +1,7 @@
 ---
 title: "После лазерной коррекции зрения ухудшается зрение"
 slug: posle-lazernoj-korrekczii-zreniya-uhudshaetsya-zrenie
-canonical: "https://korrektsiya-zreniya.net/padenie-zreniya-posle-lazernoj-korrekcii-regress/"
 aliases:
-  - /oslozhneniya/posle-lazernoj-korrekczii-zreniya-uhudshaetsya-zrenie/
 description: "Почему ухудшается зрение после лазерной коррекции? Причины, когда это временно, а когда требует лечения."
 date: 2025-04-02
 tags:

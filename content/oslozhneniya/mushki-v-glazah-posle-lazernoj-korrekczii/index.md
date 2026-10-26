@@ -1,9 +1,7 @@
 ---
 title: "Мушки в глазах после лазерной коррекции: пройдут ли, когда бить тревогу (2 признака ЗОСТ)"
 slug: mushki-v-glazah-posle-lazernoj-korrekczii
-canonical: "https://korrektsiya-zreniya.net/oslozhneniya/mushki-v-glazah-i-povrezhdenie-steklovidnogo-tela/"
 aliases:
-  - /oslozhneniya/mushki-v-glazah-posle-lazernoj-korrekczii/
 type: post
 date: 2025-12-19
 lastmod: 2026-08-29

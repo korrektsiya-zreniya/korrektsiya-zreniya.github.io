@@ -18,10 +18,8 @@ keywords:
   - "откат зрения после коррекции"
   - "регрессия зрения после lasik"
 aliases:
-  - /riski-i-posledstviya/otkat-zreniya-posle-lazernoj-korrekcii/
   - "/может-ли-испортиться-зрение-после-лазерной-коррекции-откат-зрения-минус-и-астигматизм/"
 slug: otkat-zreniya-posle-lazernoj-korrekcii
-canonical: "https://korrektsiya-zreniya.net/regress-posle-lazernoj-korrekczii-zreniya/"
 ---
 
 Обещание "острота зрения 100% навсегда" — это маркетинговый миф. Организм человека — живая система, а роговица глаза обладает биологической памятью и способностью к регенерации.

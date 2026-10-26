@@ -1,7 +1,6 @@
 ---
 title: "Шанс ослепнуть после лазерной коррекции зрения: реальная статистика"
 slug: shans-oslepnut-posle-lkz
-canonical: "https://korrektsiya-zreniya.net/slepota-posle-lazernoj-korrekczii-zreniya/"
 date: 2026-03-05T10:20:00+03:00
 draft: false
 type: post
@@ -19,7 +18,6 @@ keywords:
 thumbnail: "blindness-fear.webp"
 
 aliases:
-  - /riski-i-posledstviya/shans-oslepnut-posle-lkz/
 ---
 
 Один из самых частых страхов перед операцией — проснуться после нее в полной темноте. Клиники уверяют, что «шанс ослепнуть равен нулю». Но правда в деталях: что именно считать слепотой?

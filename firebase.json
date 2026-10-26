@@ -47,6 +47,11 @@
     ],
     "redirects": [
       {
+        "source": "/riski-i-posledstviya/lovushka-vvk-mvd-fsb-posle-lkz/",
+        "destination": "/lovushka-vvk-mvd-fsb-posle-lkz/",
+        "type": 301
+      },
+      {
         "source": "/tags/smilepro-moscow-отзывы-2026/",
         "destination": "/smilepro-moscow-otzyvy/",
         "type": 301

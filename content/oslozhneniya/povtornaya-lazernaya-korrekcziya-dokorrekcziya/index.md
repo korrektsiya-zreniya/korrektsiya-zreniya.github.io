@@ -1,7 +1,6 @@
 ---
 title: "Повторная лазерная коррекция (докоррекция): риски и опасности"
 slug: povtornaya-lazernaya-korrekcziya-dokorrekcziya
-canonical: "https://korrektsiya-zreniya.net/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/"
 type: post
 date: 2025-12-19
 description: "Докоррекция по PubMed: ретутирование регрессии (Ang BMC 2026), биомеханика второго прохода (Reinstein), врастание эпителия после подъёмов фемто-лоскута (Gemae 2025). Когда оправдана и какие вопросы задавать."
@@ -16,7 +15,6 @@ tags:
   - povtornaya-operaciya
   - riski
 aliases:
-  - /oslozhneniya/povtornaya-lazernaya-korrekcziya-dokorrekcziya/
   - /dokorrekciya-lazernoj-korrekcii-zreniya/
 ---
 

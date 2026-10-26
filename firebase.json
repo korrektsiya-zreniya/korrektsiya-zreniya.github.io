@@ -1782,11 +1782,6 @@
         "type": 301
       },
       {
-        "source": "/lovushka-vvk-mvd-fsb-posle-lkz/",
-        "destination": "/lovushka-vvk-mvd-fsb-posle-lkz/",
-        "type": 301
-      },
-      {
         "source": "/lechenie-oslozhnenij/",
         "destination": "/tags/lechenie-oslozhnenij/",
         "type": 301
@@ -6869,11 +6864,6 @@
       {
         "source": "/riski-i-posledstviya/donosrstvo-lkz/",
         "destination": "/donosrstvo-lkz/",
-        "type": 301
-      },
-      {
-        "source": "/riski-i-posledstviya/lovushka-vvk-mvd-fsb-posle-lkz/",
-        "destination": "/riski-i-posledstviya/lovushka-vvk-mvd-fsb-posle-lkz/",
         "type": 301
       },
       {

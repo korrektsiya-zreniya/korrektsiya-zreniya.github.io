@@ -23,6 +23,8 @@ keywords:
 
 8 мая 2015 года на имя и.о. комиссара Управления по контролю за продуктами и лекарствами США (FDA) Стивена Остроффа пришло письмо с заголовком «Re: Citizen Petition FDA-2011-P-0022» [^1]. В нём 1 073 человека просили FDA вернуться к рассмотрению петиции о выводе с рынка всех лазеров для LASIK.
 
+> **Оригинал документа:** [письмо в FDA, PDF, 132 страницы, 1,9 МБ](/docs/pismo-v-fda-1073-podpisi-2015.pdf) — полный текст с подписями и приложением № 1. Копия файла хранится у нас, исходная публикация — на [LASIKComplications.com](https://lasikcomplications.com/letter-to-fda-commissioner_Redacted.pdf).
+
 Письмо занимает 132 страницы. Первые три — аргументы. Четвёртая — титул «Attachment A». Дальше 94 страницы таблицы «Name / From / Comments»: фамилии скрыты, остались порядковые номера и то, что люди написали своими словами. Последние 32 страницы — приложение «Exhibit 1»: та самая петиция от 6 января 2011 года, с которой всё началось [^2].
 
 Этот текст — не научная статья и не обзор литературы. Это единственный в своём роде срез: почти тысяча человек потратила время, чтобы письменно объяснить регулятору, что с ними произошло после операции. Ниже — что в письме сказано, сколько там показаний, о чём они и что из этого можно вынести пациенту.
@@ -276,7 +278,7 @@ keywords:
 
 ## Источники
 
-[^1]: Cofer P. *Letter to the Food and Drug Administration Commissioner: request to reopen Citizen Petition FDA-2011-P-0022.* LASIKComplications.com, 8 May 2015. 132 p. Включает Attachment A (1 073 подписи) и Exhibit 1. [PDF](https://lasikcomplications.com/letter-to-fda-commissioner_Redacted.pdf).
+[^1]: Cofer P. *Letter to the Food and Drug Administration Commissioner: request to reopen Citizen Petition FDA-2011-P-0022.* LASIKComplications.com, 8 May 2015. 132 p. Включает Attachment A (1 073 подписи) и Exhibit 1. [PDF, копия на сайте](/docs/pismo-v-fda-1073-podpisi-2015.pdf) · [исходная публикация](https://lasikcomplications.com/letter-to-fda-commissioner_Redacted.pdf).
 
 [^2]: Waxler M. *Citizen Petition: request to withdraw FDA approval (PMA) for all LASIK devices and issue a Public Health Advisory with voluntary recall.* Waxler Regulatory Consultancy LLC, 6 January 2011, поданa по 21 CFR § 10.30; 32 p. Exhibit 1 в [^1], pp. 100–132.
 

@@ -114,6 +114,10 @@ type: post
 - [Газлайтинг в офтальмологии](/riski-i-posledstviya/gazlajting-v-oftalmologii/)
 </div>
 
+### Свежие данные по теме
+
+По опроснику OSDI у 439 человек после PRK, LASIK и SMILE симптомы сухого глаза выявлены у 89,1%, из них 69,5% — тяжёлая форма, а на сроке более 5 лет симптомы сохранялись у 84,6%. Разбор нового исследования PLOS ONE (октябрь 2026) — [89,1% сухости после ЛКЗ](/issledovaniya/suhost-posle-lkz-89-procentov-plos-one-2026/).
+
 ## Источники
 
 [^1]: Eydelman M., et al. *Symptoms and Satisfaction of Patients in the Patient-Reported Outcomes With Laser In Situ Keratomileusis (PROWL) Studies.* **JAMA Ophthalmology**, 2017;135(1):13–22. [PMID: 27893066](https://pubmed.ncbi.nlm.nih.gov/27893066/).

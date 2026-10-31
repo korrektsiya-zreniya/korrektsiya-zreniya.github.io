@@ -169,5 +169,6 @@ keywords:
 * [FDA PROWL: качество жизни после лазерной коррекции](/issledovaniya/fda-prowl-issledovanie-kachestva-zhizni/)
 * [VisuMax vs Intralase: сравнение фемтосекундных лазеров](/oborudovanie/femtolazery-visumax-vs-intralase/)
 * [1 073 подписи в FDA: что пациенты написали регулятору о LASIK](/pravo/peticiya-v-fda-1073-podpisi-o-lasik/)
+* [89,1% сухости после ЛКЗ: разбор исследования PLOS ONE 2026](/issledovaniya/suhost-posle-lkz-89-procentov-plos-one-2026/)
 
 </div>

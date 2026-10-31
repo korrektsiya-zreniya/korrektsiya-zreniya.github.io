@@ -201,5 +201,6 @@ aliases:
 - [Почему Минздрав не вводит клинические рекомендации по ЛКЗ: Экономика цинизма](/pravo/pochemu-minzdrav-ne-vvodit-klinicheskie-rekomendacii-lkz/)
 - [Медэкспертиза по ЛКЗ — почему это ловушка](/pravo/medekspertiza-po-lkz-fikciya/)
 - [Лазерная коррекция зрения по ОМС — шанс на восстановление здоровья](/pravo/lazernaya-korrekciya-zreniya-po-oms/)
+- [1 073 подписи в FDA: что пациенты написали регулятору о LASIK](/pravo/peticiya-v-fda-1073-podpisi-o-lasik/)
 
 👉 **[Вступить в чат пострадавших от ЛКЗ в Telegram](https://t.me/lasik_chat)**

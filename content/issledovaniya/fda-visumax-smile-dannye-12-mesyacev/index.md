@@ -168,5 +168,6 @@ keywords:
 * [Почему осложнения ЛКЗ считают «по-другому»: разбор 1%](/pochemu-oslozhneniya-lkz-schitayut-po-drugomu-1-procent/)
 * [FDA PROWL: качество жизни после лазерной коррекции](/issledovaniya/fda-prowl-issledovanie-kachestva-zhizni/)
 * [VisuMax vs Intralase: сравнение фемтосекундных лазеров](/oborudovanie/femtolazery-visumax-vs-intralase/)
+* [1 073 подписи в FDA: что пациенты написали регулятору о LASIK](/pravo/peticiya-v-fda-1073-podpisi-o-lasik/)
 
 </div>

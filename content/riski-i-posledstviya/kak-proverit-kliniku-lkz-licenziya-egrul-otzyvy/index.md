@@ -167,6 +167,7 @@ aliases:
 - [Информированное согласие: что обязаны рассказать](/informirovannoe-soglasie-na-lazernuyu-korrekciyu/)
 - [Суд с клиникой: инструкция](/sud-s-klinikoj-instrukciya/)
 - [Страховка от осложнений ЛКЗ](/strahovka-ot-oslozhnenij-lkz/)
+- [Особые случаи ЛКЗ: договор на операцию, иридэктомия, трабекулопластика](/special/)
 
 ## FAQ
 

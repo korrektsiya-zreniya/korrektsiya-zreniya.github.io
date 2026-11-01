@@ -202,5 +202,6 @@ aliases:
 - [Медэкспертиза по ЛКЗ — почему это ловушка](/pravo/medekspertiza-po-lkz-fikciya/)
 - [Лазерная коррекция зрения по ОМС — шанс на восстановление здоровья](/pravo/lazernaya-korrekciya-zreniya-po-oms/)
 - [1 073 подписи в FDA: что пациенты написали регулятору о LASIK](/pravo/peticiya-v-fda-1073-podpisi-o-lasik/)
+- [Optical Express против пациентов: 12 лет войны и решение Nominet](/pravo/oerml-optical-express-12-let-voyny/)
 
 👉 **[Вступить в чат пострадавших от ЛКЗ в Telegram](https://t.me/lasik_chat)**

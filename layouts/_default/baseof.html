@@ -9,12 +9,18 @@
 	{{- if eq .Kind "404" }}
 	<meta name="robots" content="noindex, nofollow">
 	{{- else if .Params.noindex }}
-	<meta name="robots" content="noindex">
+	<meta name="robots" content="noindex, follow">
+	<link rel="canonical" href="{{ $selfCanon }}">
 	{{- else if .Params.canonical }}
 	{{- /* canonical на другую страницу — БЕЗ noindex: noindex + canonical противоречат
 	       друг другу, Google такой canonical игнорирует и пишет «канонический вариант
 	       не выбран пользователем». */}}
 	<link rel="canonical" href="{{ .Params.canonical }}">
+	{{- else if eq .Kind "term" }}
+	{{- $tagSlug := path.Base .RelPermalink }}
+	{{- if not (in site.Params.allowed_tags $tagSlug) }}<meta name="robots" content="noindex, follow">
+	{{- end }}
+	<link rel="canonical" href="{{ $selfCanon }}">
 	{{- else if and (or (eq .Kind "section") (eq .Kind "term")) (gt .Paginator.PageNumber 1) }}
 	<link rel="canonical" href="{{ $selfCanon }}">
 	{{- else }}

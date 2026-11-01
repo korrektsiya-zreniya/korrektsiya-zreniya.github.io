@@ -85,6 +85,8 @@ buildFuture = true
   schema = true # Enable Schema
   twitter_cards = true
   mainSections = ["riski-i-posledstviya", "oslozhneniya", "kliniki", "otzyvy", "novosti", "sudebnye-dela", "faq", "pobochnye-effekty", "oborudovanie", "mify-o-lkz", "pravo", "chat"]
+  # Теги, остающиеся в индексе и sitemap; остальные получают noindex,follow
+  allowed_tags = ["loskut", "haze", "obman", "mify-o-lkz", "zabluzhdeniya", "sudebnaya-praktika", "sudebnye-dela", "kliniki", "otzyvy-spustya-mnogo-let", "depressiya"]
   # customCSS removed - now bundled via Hugo asset pipeline in baseof.html
   post_meta = []
   dateformat = "02.01.2006" # Change the format of dates

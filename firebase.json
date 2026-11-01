@@ -63,6 +63,51 @@
     ],
     "redirects": [
       {
+        "source": "/faq/dayut-li-bolnichnyy-posle-lkz/",
+        "destination": "/bolnichnyj-posle-lazernoj-korrekcii-v-chastnoj-klinike/",
+        "type": 301
+      },
+      {
+        "source": "/faq/dayut-li-bolnichnyy-posle-lkz-v-tri-z/",
+        "destination": "/bolnichnyj-posle-lazernoj-korrekcii-v-chastnoj-klinike/",
+        "type": 301
+      },
+      {
+        "source": "/faq/dayut-li-bolnichnyy-posle-lkz-v-spektr/",
+        "destination": "/bolnichnyj-posle-lazernoj-korrekcii-v-chastnoj-klinike/",
+        "type": 301
+      },
+      {
+        "source": "/faq/dayut-li-bolnichnyy-posle-lkz-v-omikron/",
+        "destination": "/bolnichnyj-posle-lazernoj-korrekcii-v-chastnoj-klinike/",
+        "type": 301
+      },
+      {
+        "source": "/faq/dayut-li-bolnichnyy-posle-lkz-v-oftalmic/",
+        "destination": "/bolnichnyj-posle-lazernoj-korrekcii-v-chastnoj-klinike/",
+        "type": 301
+      },
+      {
+        "source": "/faq/dayut-li-bolnichnyy-posle-lkz-v-mntk-im-fedorova/",
+        "destination": "/bolnichnyj-posle-lazernoj-korrekcii-v-chastnoj-klinike/",
+        "type": 301
+      },
+      {
+        "source": "/faq/dayut-li-bolnichnyy-posle-lkz-v-klinika-branchevskogo/",
+        "destination": "/bolnichnyj-posle-lazernoj-korrekcii-v-chastnoj-klinike/",
+        "type": 301
+      },
+      {
+        "source": "/faq/dayut-li-bolnichnyy-posle-lkz-v-eksimer/",
+        "destination": "/bolnichnyj-posle-lazernoj-korrekcii-v-chastnoj-klinike/",
+        "type": 301
+      },
+      {
+        "source": "/faq/dayut-li-bolnichnyy-posle-lkz-v-cvz/",
+        "destination": "/bolnichnyj-posle-lazernoj-korrekcii-v-chastnoj-klinike/",
+        "type": 301
+      },
+      {
         "source": "/perelet-na-samole%D1%82%D0%B5-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5-%D0%BB%D0%B0%D0%B7%D0%B5%D1%80%D0%BD%D0%BE%D0%B9-%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%86%D0%B8%D0%B8-%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F/",
         "destination": "/perelet-na-samolete-posle-lazernoj-korrekcii-zreniya/",
         "type": 301

@@ -73,6 +73,7 @@ FDA исследование было **ограничено по дизайну
 - [Мета-анализом Bailey & Zadnik](/issledovaniya/metaanaliz-oslozhneniy-bailey-zadnik/), который показал ещё более высокие цифры осложнений
 - [Долгосрочными данными Moorfields](/issledovaniya/dolgosrochnye-posledstviya-lkz-moorfields/), где хроническая сухость сохраняется у 15–20% через 10 лет
 - Реальными историями в [чате пострадавших](https://t.me/lasik_chat)
+- [Разбором позиции офтальмолога Cynthia MacKay](/sintiya-makkej-o-oslozhneniyah-lasik/), где объясняется, почему часть «сухости» после операции — это нейропатическая боль роговицы, и разбирается вопрос о слабости лоскута
 
 ## Вывод
 

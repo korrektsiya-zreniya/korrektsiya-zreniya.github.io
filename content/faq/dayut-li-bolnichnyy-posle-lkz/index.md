@@ -1,5 +1,6 @@
 ---
 title: "Больничный после коррекции зрения: на сколько дней дают лист нетрудоспособности в 2026 году"
+noindex: true
 slug: dayut-li-bolnichnyy-posle-lkz
 aliases:
   - /riski-i-posledstviya/bolnichnyj-posle-lazernoj-korrekcii-zreniya/

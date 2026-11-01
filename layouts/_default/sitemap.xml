@@ -6,6 +6,9 @@
 {{- $taxonomies := where .Site.Pages "Kind" "taxonomy" -}}
 {{- $terms := where .Site.Pages "Kind" "term" -}}
 {{- $terms = where $terms "Params.noindex" "!=" true -}}
+{{- $allowed := slice -}}
+{{- range site.Params.allowed_tags }}{{ $allowed = $allowed | append (printf "/tags/%s/" .) }}{{ end -}}
+{{- $terms = where $terms "RelPermalink" "in" $allowed -}}
 {{- $pages = $pages | append $root | append $sections | append $taxonomies | append $terms -}}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {{- range $pages }}

@@ -1,5 +1,5 @@
 ---
-title: "Астигматизм после лазерной коррекции зрения: причины, симптомы и лечение"
+title: "Астигматизм после коррекции зрения: причины и лечение"
 slug: astigmatizm-posle-lazernoj-korrekczii-zreniya
 aliases:
   - /riski-i-posledstviya/astigmatizm-posle-lazernoj-korrekcii-zreniya/
@@ -8,7 +8,7 @@ aliases:
 type: post
 date: 2025-01-01
 lastmod: 2026-08-29
-description: "Индуцированный астигматизм после LASIK, SMILE и ФРК по PubMed: контроль циклоторсии (Topcu Current Eye Research 2026), векторный анализ KLEx vs FS-LASIK (Phan JOVR 2026), лечение топо-гайдед ПРК (Spadea 2021, Motwani 2025). Причины искажения зрения после операции."
+description: "Индуцированный астигматизм после LASIK, SMILE и ФРК: почему возникает, как его измеряют и что реально исправляют."
 keywords:
   - астигматизм после лазерной коррекции
   - индуцированный астигматизм после ласик

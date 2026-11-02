@@ -147,5 +147,6 @@ keywords:
 * [Сухой глаз после лазерной коррекции: механизм и лечение](/sindrom-suhogo-glaza-posle-lasik/)
 * [Данные FDA по VisuMax SMILE: 12 месяцев наблюдения](/issledovaniya/fda-visumax-smile-dannye-12-mesyacev/)
 * [Фильм «Broken Eyes»: разбор](/broken-eyes-film-razbor/)
+* [Катаракта после ЛКЗ: оперируют на 7–9 лет раньше — данные двух исследований](/katarakta-posle-lkz-na-7-9-let-ranshe/)
 
 </div>

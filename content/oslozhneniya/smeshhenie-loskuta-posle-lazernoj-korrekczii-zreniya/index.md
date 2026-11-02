@@ -204,3 +204,12 @@ _Если вы испытываете проблемы после лазерно
 
 
 Механику вакуума (ВГД 70–80 мм рт. ст. при присоске) и адгезию лоскута 2–3% разбирает д-р Маккей в [лекции о роговице и LASIK](/lekcziya-mkkej-rogovica-lasik/).
+
+### Читайте также
+
+- [Отслоение сетчатки после коррекции: риски и симптомы](/oslozhneniya/otsloenie-setchatki-posle-lazernoj-korrekczii/)
+- [Лазерная коагуляция сетчатки: что это и когда нужна](/oslozhneniya/lazernaya-koagulyaciya-setchatki-chto-eto-takoe/)
+- [Лечение глаукомы лазером: плюсы и минусы](/riski-i-posledstviya/lechenie-glaukomy-lazerom-plyusy-i-minusy/)
+- [ФРК и PRK: последствия и осложнения](/oslozhneniya/frk-prk-posledstviya-i-oslozhneniya/)
+- [SmartSight и CLEAR: что это и какие риски](/riski-i-posledstviya/smartsight-clear-korrekciya-zreniya-otzyvy/)
+- [Можно ли делать ЛКЗ второй раз: докоррекция](/oslozhneniya/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/)

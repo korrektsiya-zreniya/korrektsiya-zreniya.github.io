@@ -134,4 +134,5 @@ keywords:
 * [Почему капли не помогают после ЛКЗ: роговичная нейропатия](/oslozhneniya/kapli-posle-lazernoj-korrekcii-ne-pomogayut-toksicheskij-keratit-bak/)
 * [Официальная позиция FDA о рисках лазерной коррекции](/riski-i-posledstviya/oficialnaya-poziciya-fda-o-riskah-lazernoj-korrekczii/)
 
+* [Вся правда о лазерной коррекции зрения: сводный разбор](/vsya-pravda-o-lazernoj-korrekczii-zreniya/)
 </div>

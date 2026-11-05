@@ -144,4 +144,5 @@ keywords:
 * [Долгосрочные последствия ЛКЗ: данные Moorfields](/issledovaniya/dolgosrochnye-posledstviya-lkz-moorfields/)
 * [Дисфункция мейбомиевых желёз и блефарит после лазерной коррекции](/oslozhneniya/disfunkciya-mejbomievyh-zhelez-blefarit-posle-lazernoj-korrekcii/)
 
+* [Вся правда о лазерной коррекции зрения: сводка по всем данным](/vsya-pravda-o-lazernoj-korrekczii-zreniya/)
 </div>

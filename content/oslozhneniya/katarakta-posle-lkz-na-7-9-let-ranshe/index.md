@@ -143,4 +143,5 @@ keywords:
 * [Откуда берётся «1% осложнений»](/pochemu-oslozhneniya-lkz-schitayut-po-drugomu-1-procent/)
 * [Замена хрусталика после лазерной коррекции](/metody-lecheniya/zamena-hrustalika-posle-lazernoj-korrekcii/)
 
+* [Вся правда о лазерной коррекции зрения: все данные в одном месте](/vsya-pravda-o-lazernoj-korrekczii-zreniya/)
 </div>

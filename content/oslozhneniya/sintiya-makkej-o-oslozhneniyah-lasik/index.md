@@ -149,4 +149,5 @@ keywords:
 * [Фильм «Broken Eyes»: разбор](/broken-eyes-film-razbor/)
 * [Катаракта после ЛКЗ: оперируют на 7–9 лет раньше — данные двух исследований](/katarakta-posle-lkz-na-7-9-let-ranshe/)
 
+* [Вся правда о лазерной коррекции зрения: сводный разбор с PMID](/vsya-pravda-o-lazernoj-korrekczii-zreniya/)
 </div>

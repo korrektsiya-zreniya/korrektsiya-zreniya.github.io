@@ -213,3 +213,11 @@ _Если вы испытываете проблемы после лазерно
 - [ФРК и PRK: последствия и осложнения](/oslozhneniya/frk-prk-posledstviya-i-oslozhneniya/)
 - [SmartSight и CLEAR: что это и какие риски](/riski-i-posledstviya/smartsight-clear-korrekciya-zreniya-otzyvy/)
 - [Можно ли делать ЛКЗ второй раз: докоррекция](/oslozhneniya/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/)
+
+<div class="related-block">
+
+### Связанные материалы
+
+* [Вся правда о лазерной коррекции: сводный разбор](/vsya-pravda-o-lazernoj-korrekczii-zreniya/)
+
+</div>

@@ -69,3 +69,11 @@ keywords:
 ---
 
 **Источник:** [Канал ЛАЗЕРНАЯ КОРРЕКЦИЯ ЗРЕНИЯ | ВСЯ ПРАВДА](https://www.youtube.com/channel/UCgMUUqCAtH_fX1v7dyM-Dbw)
+
+<div class="related-block">
+
+### Связанные материалы
+
+* [Sellock против LASIK: все 7 видео Алины Селак](/kanal-sellock-protiv-lasik/)
+
+</div>

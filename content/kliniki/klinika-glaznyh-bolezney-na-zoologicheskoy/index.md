@@ -228,3 +228,11 @@ aliases:
 - [SmilePro.Moscow — отзывы](/kliniki/smilepro-moscow-otzyvy/)
 - [Директор клиники Пожарицкий М.Д.](/pozharitsky-md-otzyvy/)
 - [Smile Pro Москва — наш обзор](/kliniki/smilepro-moscow-otzyvy/)
+
+<div class="related-block">
+
+### Связанные материалы
+
+* [«Чаты только пугают»: разбор поста офтальмолога этой сети](/mify-o-lkz/chaty-pugayut-pacientov-razbor-posta/)
+
+</div>

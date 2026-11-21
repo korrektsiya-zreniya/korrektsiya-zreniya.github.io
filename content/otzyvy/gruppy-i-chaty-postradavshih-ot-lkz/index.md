@@ -72,4 +72,5 @@ slug: gruppy-i-chaty-postradavshih-ot-lkz
 
 * [Sellock против LASIK — видеоканал пострадавшей с расшифровкой всех видео](/kanal-sellock-protiv-lasik/)
 
+* [«Чаты только пугают пациентов»: разбор поста офтальмолога против чатов](/mify-o-lkz/chaty-pugayut-pacientov-razbor-posta/)
 </div>

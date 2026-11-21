@@ -193,4 +193,5 @@ keywords:
 * [Чаты и группы пострадавших: как найти своих](/gruppy-i-chaty-postradavshih-ot-lkz/)
 
 * [«Чаты только пугают»: разбор поста офтальмолога о чатах пострадавших](/mify-o-lkz/chaty-pugayut-pacientov-razbor-posta/)
+* [Инна Швайликова: офтальмолог, ругающая чаты пострадавших](/inna-shvajlikova-oftalmolog-razbor/)
 </div>

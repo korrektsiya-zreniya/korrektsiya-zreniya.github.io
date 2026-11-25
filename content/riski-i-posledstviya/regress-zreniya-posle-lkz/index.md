@@ -108,3 +108,13 @@ weight: 14
 
 [^1]: Zhang Z., Xiang L.X., Wu Y., et al. *Factors affecting long-term myopic regression after corneal refractive surgery for civilian pilots in southwest China.* **BMC Ophthalmology**, 2024;24(1):145. [PMID: 38561680](https://pubmed.ncbi.nlm.nih.gov/38561680/).
 [^2]: Taneri S., Knepper J., Rost A. *Long-term outcomes of PRK, LASIK and SMILE.* **Der Ophthalmologe**, 2022;119(2):163–169. [PMID: 34241701](https://pubmed.ncbi.nlm.nih.gov/34241701/).
+
+<div class="related-block">
+
+### Что делать при вернувшемся минусе
+
+* [История пациентки: ФРК после ЛАСИК вместо SMILE](/povtornaya-korrekciya-posle-lasika-frk/)
+* [Повторная лазерная коррекция (докоррекция): риски](/povtornaya-lazernaya-korrekcziya-dokorrekcziya/)
+* [Может ли лоскут оторваться](/mozhet-li-flep-otorvatsya/)
+
+</div>

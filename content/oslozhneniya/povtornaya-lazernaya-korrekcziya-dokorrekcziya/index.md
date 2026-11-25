@@ -120,7 +120,6 @@ aliases:
 - [Складки и микрострии](/skladki-flepa-mikrostrii-lasik-smile/)
 - [Эктазия роговицы после ЛКЗ](/ektaziya-rogovicy-posle-lasik/)
 - [Склеральные линзы при нерегулярности](/skleralnye-linzy-edinstvennyj-vyhod/)
-- [История пациентки: ФРК после ЛАСИК вместо SMILE](/povtornaya-korrekciya-posle-lasika-frk/)
 </div>
 
 ## Источники

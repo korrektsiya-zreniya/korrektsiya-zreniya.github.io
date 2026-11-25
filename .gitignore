@@ -23,3 +23,5 @@ static/lasikcomplications/
 *.db-journal
 __pycache__/
 graph/
+data/
+

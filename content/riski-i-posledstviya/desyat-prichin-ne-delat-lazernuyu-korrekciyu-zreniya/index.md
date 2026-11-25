@@ -152,3 +152,11 @@ keywords:
     </p>
   </li>
 </ol>
+
+<div class="related-block">
+
+### Связанные материалы
+
+* [В какое время года лучше делать лазерную коррекцию](/v-kakoe-vremya-goda-delat-lkz/)
+
+</div>

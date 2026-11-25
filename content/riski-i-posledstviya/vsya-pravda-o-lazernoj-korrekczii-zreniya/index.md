@@ -201,6 +201,7 @@ keywords:
 * [Британская кампания против Optical Express](/pravo/oerml-optical-express-12-let-voyny/)
 * [Лазерная коррекция по ОМС: кому дают квоту](/alternativy-lkz/lazernaya-korrekciya-po-oms/)
 * [Больничный после коррекции](/bolnichnyj-posle-lazernoj-korrekcii-v-chastnoj-klinike/)
+* [В какое время года лучше делать коррекцию](/v-kakoe-vremya-goda-delat-lkz/)
 * [10 причин не делать лазерную коррекцию](/desyat-prichin-ne-delat-lazernuyu-korrekciyu-zreniya/)
 
 </div>

@@ -1,5 +1,5 @@
 ---
-title: "Ночное зрение после коррекции: гало у 46% — FDA"
+title: "Ночное зрение после лазерной коррекции: гало у 46% — FDA"
 slug: nochnoe-zrenie-posle-lazernoj-korrekczii
 aliases:
   - /halo-effect/

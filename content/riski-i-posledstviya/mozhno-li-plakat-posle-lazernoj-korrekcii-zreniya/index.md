@@ -1,11 +1,11 @@
 ---
-title: "Можно ли плакать после лазерной коррекции: вредны ли слёзы и на сколько дней запрет"
+title: "Можно ли плакать после лазерной коррекции зрения?"
 slug: mozhno-li-plakat-posle-lazernoj-korrekcii-zreniya
 aliases:
   - /riski-i-posledstviya/mozhno-li-plakat-posle-lazernoj-korrekcii/
   - /mozhno-li-plakat-posle-lazernoj-korrekcii-zreniya/
   - /riski-i-posledstviya/mozhno-li-plakat-posle-lazernoj-korrekcii-zreniya/
-description: "Можно ли плакать после LASIK, SMILE или ФРК? Вредят ли слёзы заживлению роговицы и может ли плач сместить лоскут? Ответы и рекомендации."
+description: "Да, плакать после лазерной коррекции можно: слёзы не сместят лоскут. Но в первую неделю нельзя тереть глаза. Почему плач безопасен и когда есть оговорки."
 date: 2026-05-21T11:00:00+03:00
 keywords:
   - можно ли плакать после лазерной коррекции зрения

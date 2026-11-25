@@ -255,6 +255,7 @@ aliases:
 - [Сколько раз можно делать лазерную коррекцию зрения](/skolko-raz-mozhno-delat-lazernuyu-korrekciyu/) — ресурс роговицы в цифрах
 - [Повторная лазерная коррекция (докоррекция): риски и опасности](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/) — краткая версия для быстрого чтения
 - [Flap Lift при докоррекции после LASIK: скрытые риски](/flap-lift-dokorrekciya-lasik-riski/) — детальный разбор поднятия лоскута
+- [История пациентки: ФРК после ЛАСИК вместо SMILE — 10 лет спустя](/povtornaya-korrekciya-posle-lasika-frk/) — выбор между подъёмом лоскута и ФРК
 - [Врастание эпителия под лоскут после LASIK](/vrastanie-epiteliya-pod-loskut-posle-lasik/) и [симптомы врастания](/vrastanie-epiteliya-pod-loskut-simptomy/)
 - [Повторная коррекция: ресурсы роговицы](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/), [докоррекция через 10 лет](/povtornaya-korrekciya-cherez-10-let/), [зачем назначают повторную коррекцию](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/)
 - [Откат зрения после лазерной коррекции](/otkat-zreniya-posle-lazernoj-korrekcii/) и [почему после ЛКЗ падает зрение: регресс](/pochemu-posle-lkz-padaet-zrenie-regress/)

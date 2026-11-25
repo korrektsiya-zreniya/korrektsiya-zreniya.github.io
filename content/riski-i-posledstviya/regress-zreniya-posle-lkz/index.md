@@ -114,7 +114,7 @@ weight: 14
 ### Что делать при вернувшемся минусе
 
 * [История пациентки: ФРК после ЛАСИК вместо SMILE](/povtornaya-korrekciya-posle-lasika-frk/)
-* [Повторная лазерная коррекция (докоррекция): риски](/povtornaya-lazernaya-korrekcziya-dokorrekcziya/)
+* [Повторная лазерная коррекция (докоррекция): риски](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/)
 * [Может ли лоскут оторваться](/mozhet-li-flep-otorvatsya/)
 
 </div>

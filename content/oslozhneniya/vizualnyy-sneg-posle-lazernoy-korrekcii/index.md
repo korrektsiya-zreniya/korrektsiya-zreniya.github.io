@@ -101,7 +101,7 @@ slug: vizualnyy-sneg-posle-lazernoy-korrekcii
 - [Роговичная невралгия](/rogovichnaya-nevralgiya-posle-lazernoj-korrekczii-zreniya/)
 - [Мушки после коррекции](/mushki-v-glazah-i-povrezhdenie-steklovidnogo-tela/)
 - [Гало вокруг света](/galo-effekt-posle-lazernoy-korrekcii-zreniya/)
-- [Двоение (ghosting)](/pobochnye-effekty/ghosting-dvoenie-posle-lasik/)
+- [Двоение (ghosting)](/ghosting-dvoenie-posle-lasik/)
 - [Депрессия после коррекции](/depressiya-posle-lazernoj-korrekczii-zreniya/)
 </div>
 

@@ -397,7 +397,7 @@ article table td {
   cursor: pointer;
   font-size: .9rem;
   font-weight: 600;
-  color: var(--highlightColor, #e22d30);
+  color: var(--highlightColor, #cc2124);
 }
 .sources-block__list {
   margin: .8rem 0 0;
@@ -432,7 +432,7 @@ article table td {
 .faq-item summary::-webkit-details-marker { display: none; }
 .faq-item summary::before {
   content: "+";
-  color: var(--highlightColor, #e22d30);
+  color: var(--highlightColor, #cc2124);
   font-weight: 700;
   flex: 0 0 auto;
 }

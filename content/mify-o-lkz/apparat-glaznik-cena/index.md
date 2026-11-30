@@ -78,7 +78,7 @@ keywords:
 ### По теме
 
 * [Аппарат Глазник — развод или нет: полный разбор прибора](/apparat-glaznik-razvod-ili-net-lohotron/)
-* [Глазник: противопоказания и побочные эффекты](/apparat-glaznik-protivopokazaniya/)
+* [Глазник: противопоказания и побочные эффекты](/mify-o-lkz/apparat-glaznik-protivopokazaniya/)
 * [Почему офтальмологи сами не делают лазерную коррекцию](/pochemu-oftalmologi-ne-delayut-lkz/)
 * [Мифы о лазерной коррекции зрения](/mify-o-lkz/)
 * [Вся правда о лазерной коррекции зрения](/vsya-pravda-o-lazernoj-korrekczii-zreniya/)

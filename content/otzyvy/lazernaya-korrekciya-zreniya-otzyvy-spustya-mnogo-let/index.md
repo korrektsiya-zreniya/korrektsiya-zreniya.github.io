@@ -353,4 +353,5 @@ tags:
 
 * [Канал Sellock против LASIK: все видео о последствиях](/kanal-sellock-protiv-lasik/)
 
+* [Отзывы спустя 10 лет после коррекции](/lazernaya-korrekciya-zreniya-otzyvy-spustya-10-let/)
 </div>

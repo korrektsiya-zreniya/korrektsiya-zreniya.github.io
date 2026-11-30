@@ -204,4 +204,5 @@ keywords:
 * [В какое время года лучше делать коррекцию](/v-kakoe-vremya-goda-delat-lkz/)
 * [10 причин не делать лазерную коррекцию](/desyat-prichin-ne-delat-lazernuyu-korrekciyu-zreniya/)
 
+* [Отзывы спустя 10 лет: что меняется к десятилетию](/lazernaya-korrekciya-zreniya-otzyvy-spustya-10-let/)
 </div>

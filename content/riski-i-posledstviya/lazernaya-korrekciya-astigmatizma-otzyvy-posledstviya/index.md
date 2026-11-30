@@ -93,6 +93,7 @@ slug: lazernaya-korrekciya-astigmatizma-otzyvy-posledstviya
 - [Ghosting и двоение](/ghosting-dvoenie-posle-lasik/)
 - [Подготовка перед коррекцией](/pered-lazernoj-korrekciej-podgotovka/)
 - [Разные глаза после операции](/posle-lazernoj-korrekcii-odin-glaz-vidit-huzhe-drugogo/)
+* [Можно ли делать лазерную коррекцию при астигматизме](/faq/mozhno-li-delat-lkz-pri-astigmatizme/)
 </div>
 
 ## Источники

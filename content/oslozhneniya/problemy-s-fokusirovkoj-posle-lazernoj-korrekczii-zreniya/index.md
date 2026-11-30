@@ -254,7 +254,7 @@ keywords:
 - **[Синдром сухого глаза после LASIK](/sindrom-suhogo-glaza-posle-lasik/)** — главная причина нестабильности зрения после ЛКЗ
 - **[Долгосрочные последствия LASIK (5–10–20 лет)](/dolgosrochnye-posledstviya-lasik-5-10-20-let/)** — как проблемы с фокусировкой усиливаются со временем
 - **[Склеральные линзы после ЛКЗ](/skleralnye-linzy-posle-lazernoj-korrekczii-zreniya/)** — один из немногих методов восстановления качества зрения при осложнениях
-- **[Лазерная коррекция после 40 лет](/lazernaya-korrekcziya-zreniya-posle-40-let/)** — почему возраст делает операцию рискованной
+- **[Лазерная коррекция после 40 лет](/lazernaya-korrekciya-zreniya-posle-40-45-let/)** — почему возраст делает операцию рискованной
 - **[Нестабильное зрение после ЛКЗ](/nestabilnoe-zrenie-posle-lazernoj-korrekczii-zreniya/)** — «прыгающее» зрение как следствие нарушений аккомодации
 - **[Усталость глаз после ЛКЗ](/ustalost-glaz-posle-lazernoj-korrekczii-zreniya/)** — почему глаза устаевают быстрее, чем до операции
 - **[Трудности с чтением после ЛКЗ](/trudnosti-pri-chtenii-posle-lazernoj-korrekczii-zreniya/)** — ближнее зрение как проблемная зона

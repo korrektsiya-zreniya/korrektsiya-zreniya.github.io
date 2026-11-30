@@ -4,7 +4,6 @@ slug: sindrom-vizualnogo-snega-posle-lazernoj-korrekcii-zreniya
 aliases:
   - /sindrom-vizualnogo-snega-posle-lazernoj-korrekcii-zreniya/
   - /oslozhneniya/sindrom-vizualnogo-snega-posle-lazernoj-korrekcii-zreniya/
-  - /sindrom-vizualnogo-snega-posle-lazernoj-korrekczii-zreniya/
   - /oslozhneniya/sindrom-vizualnogo-snega-posle-lazernoj-korrekczii-zreniya/
 type: post
 date: 2025-01-01

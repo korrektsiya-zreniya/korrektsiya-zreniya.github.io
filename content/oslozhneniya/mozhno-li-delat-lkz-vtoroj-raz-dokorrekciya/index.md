@@ -30,13 +30,9 @@ weight: 35
 
 aliases:
   - /oslozhneniya/mozhno-li-delat-lkz-vtoroj-raz/
-  - /povtornaya-lazernaya-korrekcziya-dokorrekcziya/
   - /oslozhneniya/povtornaya-lazernaya-korrekcziya-dokorrekcziya/
-  - /povtornaya-lazernaya-korrekciya-zreniya-zachem/
   - /oslozhneniya/povtornaya-lazernaya-korrekciya-zreniya-zachem/
-  - /povtornaya-korrekciya-resursy-rogovicy/
   - /riski-i-posledstviya/povtornaya-korrekciya-resursy-rogovicy/
-  - /mozhno-li-delat-lazernuyu-korrekciyu-2-raza/
   - /riski-i-posledstviya/mozhno-li-delat-lazernuyu-korrekciyu-2-raza/
   - /mozhno-li-delat-lkz-vtoroj-raz/
   - /oslozhneniya/mozhno-li-delat-lkz-vtoroj-raz/

@@ -25,7 +25,6 @@ aliases:
   - /riski-i-posledstviya/mozhno-li-morgnut-ili-poshevelit-glazom-vo-vremya-lasik/
   - /chto-budet-esli-dernut-glazom-vo-vremya-lasik/
   - /chto-budet-esli-dernut-glazom-vo-vremya-operacii/
-  - /chto-budet-esli-poshevelit-glazom-vo-vremya-lazernoj-korrekcii/
   - /что-будет-если-дернуть-глазом-во-время-лазерной-коррекции-lasik-миф-об-eye-tracker/
   - /что-будет-если-дернуть-глазом-во-время-коррекции-ошибки-лазера/
 ---

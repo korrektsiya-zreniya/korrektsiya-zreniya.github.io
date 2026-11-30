@@ -5,7 +5,6 @@ aliases:
   - /ektaziya-rogovicy-posle-lazernoj-korrekczii-zreniya/
   - /oslozhneniya/ektaziya-rogovicy-posle-lazernoj-korrekczii-zreniya/
   - /oslozhneniya/ektaziya-rogovicy-posle-lasik/
-  - /ektaziya-rogovicy-posle-lasik/
 type: post
 date: 2025-01-01
 description: "Ятрогенная кератэктазия (вторичный кератоконус) после LASIK, SMILE и ФРК: биомеханика разрушения стромы, пороги RSB и PTA, ранняя диагностика на Pentacam и протоколы спасения роговицы."

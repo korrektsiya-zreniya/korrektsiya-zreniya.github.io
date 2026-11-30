@@ -3,7 +3,6 @@ title: "Астигматизм после коррекции зрения: пр�
 slug: astigmatizm-posle-lazernoj-korrekczii-zreniya
 aliases:
   - /riski-i-posledstviya/astigmatizm-posle-lazernoj-korrekcii-zreniya/
-  - /inducirovannyj-astigmatizm-posle-lazernoy-korrekcii/
   - /riski-i-posledstviya/inducirovannyj-astigmatizm-posle-lazernoy-korrekcii/
 type: post
 date: 2025-01-01

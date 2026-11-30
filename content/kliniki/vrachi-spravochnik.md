@@ -47,13 +47,9 @@ type: post
 
 ### Екатеринбург (12)
 
-* [Врач Минздрава России — отзывы](/vrach-minzdrava-otzyvy/)
-* [Врач Профессорская Плюс — отзывы](/vrach-professorskaya-otzyvy/)
 * [Врач Шамкин Алексей Сергеевич — отзывы](/vrach-shamkin-otzyvy/)
 * [Врач Куницкий Константин Владиславович — отзывы](/vrach-kunitskiy-otzyvy/)
 * [Врач Чиченкова Анна Васильевна — отзывы](/vrach-chichenkova-otzyvy/)
-* [Врач Владимира Высоцкого — отзывы](/vrach-vladimira-otzyvy/)
-* [Врач Кыргызской Республики — отзывы](/vrach-kyrgyzskoy-otzyvy/)
 * [Врач Доктор Линза — отзывы](/vrach-doktor-otzyvy/)
 * [Врач Карякин Михаил Александрович — отзывы](/vrach-karyakin-otzyvy/)
 * [Врач Кислицын Василий Владимирович — отзывы](/vrach-kislitsyn-otzyvy/)
@@ -62,40 +58,26 @@ type: post
 
 ### Ижевск (10)
 
-* [Врач Ижевск Удмуртия — отзывы](/vrach-izhevsk-otzyvy/)
-* [Врач Ласик Ижевск — отзывы](/vrach-lasik-otzyvy/)
 * [Врач Супер Ласик — отзывы](/vrach-super-otzyvy/)
-* [Врач Удмуртской Республики — отзывы](/vrach-udmurtskoy-otzyvy/)
-* [Врач Удмуртской Республ — отзывы](/vrach-udmurtskoy-izhevsk-otzyvy/)
-* [Врач Андрей Алексеевич — отзывы](/vrach-andrey-otzyvy/)
-* [Врач Мария Васильевна — отзывы](/vrach-mariya-otzyvy/)
-* [Врач Татьяна Сергеевна — отзывы](/vrach-tatyana-izhevsk-otzyvy/)
 * [Врач Билалова Лейла Мансуровна — отзывы](/vrach-bilalova-otzyvy/)
 * [Врач Каримов Айнур Ильдарович — отзывы](/vrach-karimov-otzyvy/)
 
 ### Казань (8)
 
-* [Врач Релекс Смайл — отзывы](/vrach-releks-otzyvy/)
 * [Врач Ногманова Лилия Рамисовна — отзывы](/vrach-nogmanova-otzyvy/)
 * [Врач Мухаметов Руслан Геннадьевич — отзывы](/vrach-mukhametov-otzyvy/)
 * [Врач Хусаинова Ильзира Равилевна — отзывы](/vrach-khusainova-otzyvy/)
 * [Врач Нафикова Зульфия Габднуровна — отзывы](/vrach-nafikova-otzyvy/)
-* [Врач Республики Татарстан — отзывы](/vrach-respubliki-otzyvy/)
 * [Врач Ризван Юсупов — отзывы](/vrach-rizvan-otzyvy/)
 * [Врач Фемто Лэсик — отзывы](/vrach-femto-otzyvy/)
 
 ### Калининград (14)
 
 * [Врач Космонавта Леонова — отзывы](/vrach-kosmonavta-otzyvy/)
-* [Врач Генерала Челнокова — отзывы](/vrach-generala-otzyvy/)
 * [Врач Спасибо Вам — отзывы](/vrach-spasibo-otzyvy/)
 * [Врач Наталье Андреевне — отзывы](/vrach-natale-otzyvy/)
 * [Врач Клёвин Евгений Константинович — отзывы](/vrach-klyovin-otzyvy/)
-* [Врач Екатерину Игоревну — отзывы](/vrach-ekaterinu-otzyvy/)
-* [Врач Екатерина Игоревна — отзывы](/vrach-ekaterina-kaliningrad-otzyvy/)
-* [Врач Красных Партизан — отзывы](/vrach-krasnykh-kaliningrad-otzyvy/)
 * [Врач Мухаметжанов Антон Альбертович — отзывы](/vrach-mukhametzhanov-kaliningrad-otzyvy/)
-* [Врач Бориса Галушкина — отзывы](/vrach-borisa-kaliningrad-otzyvy/)
 * [Врач Кузнецова Оксана Юрьевна — отзывы](/vrach-kuznetsova-kaliningrad-otzyvy/)
 * [Врач Отхозория Дамири Джемалиевич — отзывы](/vrach-otkhozoriya-kaliningrad-otzyvy/)
 * [Врач Кокова Анна Александровна — отзывы](/vrach-kokova-kaliningrad-otzyvy/)
@@ -107,12 +89,10 @@ type: post
 * [Врач Баталина Лариса Владимировна — отзывы](/vrach-batalina-kemerovo-otzyvy/)
 * [Врач Кокова Анна Александровна — отзывы](/vrach-kokova-kemerovo-otzyvy/)
 * [Врач Глуханков Евгений Вячеславович — отзывы](/vrach-glukhankov-kemerovo-otzyvy/)
-* [Врач Профессорская Плюс — отзывы](/vrach-professorskaya-kemerovo-otzyvy/)
 * [Врач Шамкин Алексей Сергеевич — отзывы](/vrach-shamkin-kemerovo-otzyvy/)
 
 ### Краснодар (18)
 
-* [Врач Красных Партизан — отзывы](/vrach-krasnykh-otzyvy/)
 * [Врач Мухаметжанов Антон Альбертович — отзывы](/vrach-mukhametzhanov-otzyvy/)
 * [Врач Стоногин Павел Андреевич — отзывы](/vrach-stonogin-otzyvy/)
 * [Врач Клокова Ольга Александровна — отзывы](/vrach-klokova-otzyvy/)
@@ -128,13 +108,10 @@ type: post
 * [Врач Роменская Виктория Витальевна — отзывы](/vrach-romenskaya-otzyvy/)
 * [Врач Хабаху Асиет Азметовна — отзывы](/vrach-khabakhu-otzyvy/)
 * [Врач Крень Сергей Владимирович — отзывы](/vrach-kren-otzyvy/)
-* [Врач Яна Александровна — отзывы](/vrach-yana-otzyvy/)
-* [Врач Екатерина Владимировна — отзывы](/vrach-ekaterina-otzyvy/)
 
 ### Красноярск (15)
 
 * [Врач Давыдова Ирина Васильевна — отзывы](/vrach-davydova-otzyvy/)
-* [Врач Российской Федерации — отзывы](/vrach-rossiyskoy-krasnoyarsk-otzyvy/)
 * [Врач Олюнина Наталья Николаевна — отзывы](/vrach-olyunina-otzyvy/)
 * [Врач Рефракционных Хирургов — отзывы](/vrach-refraktsionnykh-otzyvy/)
 * [Врач Саттаров Алишер Рустамович — отзывы](/vrach-sattarov-otzyvy/)
@@ -145,7 +122,6 @@ type: post
 * [Врач Курачинова Зарина Арсеновна — отзывы](/vrach-kurachinova-otzyvy/)
 * [Врач Науменко Виктория Александровна — отзывы](/vrach-naumenko-otzyvy/)
 * [Врач Кирилюк Юлия Дмитриевна — отзывы](/vrach-kirilyuk-otzyvy/)
-* [Врач Алексей Георгиевич — отзывы](/vrach-aleksey-otzyvy/)
 * [Врач Кутасина Вероника Владимировна — отзывы](/vrach-kutasina-otzyvy/)
 * [Врач Саяпина Ольга Викторовна — отзывы](/vrach-sayapina-otzyvy/)
 
@@ -156,9 +132,7 @@ type: post
 
 ### Липецк (5)
 
-* [Врач Красных Партизан — отзывы](/vrach-krasnykh-lipetsk-otzyvy/)
 * [Врач Мухаметжанов Антон Альбертович — отзывы](/vrach-mukhametzhanov-lipetsk-otzyvy/)
-* [Врач Бориса Галушкина — отзывы](/vrach-borisa-otzyvy/)
 * [Врач Кузнецова Оксана Юрьевна — отзывы](/vrach-kuznetsova-otzyvy/)
 * [Врач Отхозория Дамири Джемалиевич — отзывы](/vrach-otkhozoriya-otzyvy/)
 
@@ -166,7 +140,6 @@ type: post
 
 * [Врач Имама Шамиля — отзывы](/vrach-imama-otzyvy/)
 * [Врач Османова Айнар Назимовна — отзывы](/vrach-osmanova-otzyvy/)
-* [Врач Красных Партизан — отзывы](/vrach-krasnykh-makhachkala-otzyvy/)
 * [Врач Мухаметжанов Антон Альбертович — отзывы](/vrach-mukhametzhanov-makhachkala-otzyvy/)
 
 ### Москва (25)
@@ -195,36 +168,26 @@ type: post
 * [Врач Панкрушова Татьяна Григорьевна — отзывы](/vrach-pankrushova-otzyvy/)
 * [Врач Кокин Сергей Андреевич — отзывы](/vrach-kokin-otzyvy/)
 * [Врач Швайликова Инна Евгеньевна — отзывы](/vrach-shvaylikova-otzyvy/)
-* [Врач Смайл Про — отзывы](/vrach-smayl-otzyvy/)
 
 ### Набережные Челны (16)
 
-* [Врач Набережные Челны — отзывы](/vrach-naberezhnye-otzyvy/)
-* [Врач Набережных Челнах — отзывы](/vrach-naberezhnykh-naberezhnye-chelny-otzyvy/)
 * [Врач Казакбаев Ренат Амирович — отзывы](/vrach-kazakbaev-naberezhnye-chelny-otzyvy/)
 * [Врач Казакбаев Артур Амирович — отзывы](/vrach-kazakbaev-naberezhnye-chelny-otzyvy/)
 * [Врач Главный Врач — отзывы](/vrach-glavnyy-otzyvy/)
 * [Врач Закиров Булат Флитович — отзывы](/vrach-zakirov-otzyvy/)
 * [Врач Гилязев Азат Рустамович — отзывы](/vrach-gilyazev-otzyvy/)
-* [Врач Республики Татарстан — отзывы](/vrach-respubliki-naberezhnye-chelny-otzyvy/)
-* [Врач Российской Федерации — отзывы](/vrach-rossiyskoy-naberezhnye-chelny-otzyvy/)
 * [Врач Искандаров Рашит Хусаинович — отзывы](/vrach-iskandarov-otzyvy/)
-* [Врач Республики Башкортостан — отзывы](/vrach-respubliki-naberezhnye-chelny-otzyvy/)
 * [Врач Саяпова Ляля Анваровна — отзывы](/vrach-sayapova-naberezhnye-chelny-otzyvy/)
 * [Врач Мирошкин Семен Николаевич — отзывы](/vrach-miroshkin-otzyvy/)
 * [Врач Хайдаршина Светлана Ахатовна — отзывы](/vrach-khaydarshina-otzyvy/)
-* [Врач Профессорская Плюс — отзывы](/vrach-professorskaya-naberezhnye-chelny-otzyvy/)
 * [Врач Шамкин Алексей Сергеевич — отзывы](/vrach-shamkin-naberezhnye-chelny-otzyvy/)
 
 ### Нижний Новгород (15)
 
 * [Врач Арутюнян Давид Арменович — отзывы](/vrach-arutyunyan-otzyvy/)
-* [Врач Нижний Новгород — отзывы](/vrach-nizhniy-otzyvy/)
 * [Врач Карауловская Елена Александровна — отзывы](/vrach-karaulovskaya-otzyvy/)
-* [Врач Татьяна Евгеньевна — отзывы](/vrach-tatyana-otzyvy/)
 * [Врач Лихачева Аделина Александровна — отзывы](/vrach-likhacheva-otzyvy/)
 * [Врач Ефимова Ирина Александровна — отзывы](/vrach-efimova-nizhniy-novgorod-otzyvy/)
-* [Врач Евгения Александровна — отзывы](/vrach-evgeniya-nizhniy-novgorod-otzyvy/)
 * [Врач Кудрявцев Юрий Михайлович — отзывы](/vrach-kudryavtsev-otzyvy/)
 * [Врач Шахалова Анна Павловна — отзывы](/vrach-shakhalova-otzyvy/)
 * [Врач Шибаева Ирина Владимировна — отзывы](/vrach-shibaeva-otzyvy/)
@@ -237,7 +200,6 @@ type: post
 ### Новосибирск (2)
 
 * [Врач Ефимова Ирина Александровна — отзывы](/vrach-efimova-otzyvy/)
-* [Врач Евгения Александровна — отзывы](/vrach-evgeniya-otzyvy/)
 
 ### Омск (4)
 
@@ -262,12 +224,10 @@ type: post
 ### Ростов-на-Дону (26)
 
 * [Врач Ефимова Ирина Александровна — отзывы](/vrach-efimova-rostov-na-donu-otzyvy/)
-* [Врач Евгения Александровна — отзывы](/vrach-evgeniya-rostov-na-donu-otzyvy/)
 * [Врач Першин Кирилл Борисович — отзывы](/vrach-pershin-otzyvy/)
 * [Врач Пашинова Надежда Федоровна — отзывы](/vrach-pashinova-otzyvy/)
 * [Врач Гурмизов Евгений Петрович — отзывы](/vrach-gurmizov-otzyvy/)
 * [Врач Лих Иван Александрович — отзывы](/vrach-likh-otzyvy/)
-* [Врач Нижний Новгород — отзывы](/vrach-nizhniy-rostov-na-donu-otzyvy/)
 * [Врач Кудрявцева Юлия Сергеевна — отзывы](/vrach-kudryavtseva-otzyvy/)
 * [Врач Нижнем Новгороде — отзывы](/vrach-nizhnem-rostov-na-donu-otzyvy/)
 * [Врач Малютина Инна Сергеевна — отзывы](/vrach-malyutina-otzyvy/)
@@ -290,8 +250,6 @@ type: post
 
 ### Самара (8)
 
-* [Врач Российской Федерации — отзывы](/vrach-rossiyskoy-otzyvy/)
-* [Врач Максима Горького — отзывы](/vrach-maksima-otzyvy/)
 * [Врач Хусаинова Ильзира — отзывы](/vrach-khusainova-samara-otzyvy/)
 * [Врач Турдубеков Эрмек — отзывы](/vrach-turdubekov-otzyvy/)
 * [Врач Нафикова Зульфия — отзывы](/vrach-nafikova-samara-otzyvy/)
@@ -313,15 +271,11 @@ type: post
 * [Врач Меркушов Алексей Витальевич — отзывы](/vrach-merkushov-otzyvy/)
 * [Врач Хафизова Гузель Фаритовна — отзывы](/vrach-khafizova-otzyvy/)
 * [Врач Фридриха Энгельса — отзывы](/vrach-fridrikha-otzyvy/)
-* [Врач Контура Вижн — отзывы](/vrach-kontura-otzyvy/)
-* [Врач Красных Партизан — отзывы](/vrach-krasnykh-saratov-otzyvy/)
 * [Врач Мухаметжанов Антон Альбертович — отзывы](/vrach-mukhametzhanov-saratov-otzyvy/)
-* [Врач Релекс Смайл — отзывы](/vrach-releks-saratov-otzyvy/)
 * [Врач Ногманова Лилия Рамисовна — отзывы](/vrach-nogmanova-saratov-otzyvy/)
 * [Врач Мухаметов Руслан Геннадьевич — отзывы](/vrach-mukhametov-saratov-otzyvy/)
 * [Врач Хусаинова Ильзира Равилевна — отзывы](/vrach-khusainova-saratov-otzyvy/)
 * [Врач Нафикова Зульфия Габднуровна — отзывы](/vrach-nafikova-saratov-otzyvy/)
-* [Врач Республики Татарстан — отзывы](/vrach-respubliki-saratov-otzyvy/)
 
 ### Тольятти (2)
 
@@ -341,7 +295,6 @@ type: post
 
 * [Врач Куницкий Константин Владиславович — отзывы](/vrach-kunitskiy-tyumen-otzyvy/)
 * [Врач Чиченкова Анна Васильевна — отзывы](/vrach-chichenkova-tyumen-otzyvy/)
-* [Врач Кыргызской Республики — отзывы](/vrach-kyrgyzskoy-tyumen-otzyvy/)
 * [Врач Кислицын Василий Владимирович — отзывы](/vrach-kislitsyn-tyumen-otzyvy/)
 * [Врач Эйзеншмидт Виктор Александрович — отзывы](/vrach-eyzenshmidt-tyumen-otzyvy/)
 * [Врач Пономарёва Ирина Владимировна — отзывы](/vrach-ponomaryova-tyumen-otzyvy/)
@@ -349,8 +302,6 @@ type: post
 ### Уфа (6)
 
 * [Врач Алтынбаева Лиана Римовна — отзывы](/vrach-altynbaeva-otzyvy/)
-* [Врач Лилия Радиковна — отзывы](/vrach-liliya-otzyvy/)
-* [Врач Набережных Челнах — отзывы](/vrach-naberezhnykh-otzyvy/)
 * [Врач Казакбаев Ренат Амирович — отзывы](/vrach-kazakbaev-otzyvy/)
 * [Врач Казакбаев Артур Амирович — отзывы](/vrach-kazakbaev-ufa-otzyvy/)
 * [Врач Саяпова Ляля Анваровна — отзывы](/vrach-sayapova-otzyvy/)
@@ -358,7 +309,6 @@ type: post
 ### Хабаровск (2)
 
 * [Врач Петрушенко Иван Владимирович — отзывы](/vrach-petrushenko-otzyvy/)
-* [Врач Дальнего Востока — отзывы](/vrach-dalnego-otzyvy/)
 
 ### Чебоксары (3)
 
@@ -370,7 +320,6 @@ type: post
 
 * [Врач Александра Тихова — отзывы](/vrach-aleksandra-otzyvy/)
 * [Врач Дорофеев Александр Алексеевич — отзывы](/vrach-dorofeev-otzyvy/)
-* [Врач Российской Федерации — отзывы](/vrach-rossiyskoy-yaroslavl-otzyvy/)
 * [Врач Алексеев Виктор Вадимович — отзывы](/vrach-alekseev-otzyvy/)
 * [Врач Белокопытова Инесса Алексеевна — отзывы](/vrach-belokopytova-otzyvy/)
 * [Врач Белокопытов Андрей Олегович — отзывы](/vrach-belokopytov-otzyvy/)
@@ -388,9 +337,7 @@ type: post
 * [Врач Куртиш Екатерина Николаевна — отзывы](/vrach-kurtish-yaroslavl-otzyvy/)
 * [Врач Протасова Кристина Андреевна — отзывы](/vrach-protasova-yaroslavl-otzyvy/)
 * [Врач Баталина Лариса Владимировна — отзывы](/vrach-batalina-yaroslavl-otzyvy/)
-* [Врач Профессорская Плюс — отзывы](/vrach-professorskaya-yaroslavl-otzyvy/)
 * [Врач Шамкин Алексей Сергеевич — отзывы](/vrach-shamkin-yaroslavl-otzyvy/)
-* [Врач Красных Партизан — отзывы](/vrach-krasnykh-yaroslavl-otzyvy/)
 * [Врач Мухаметжанов Антон Альбертович — отзывы](/vrach-mukhametzhanov-yaroslavl-otzyvy/)
 
 ## Как читать отзывы о враче

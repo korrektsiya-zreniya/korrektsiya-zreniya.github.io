@@ -10591,6 +10591,16 @@
         "source": "/kogda-proydut-bliki-posle-lkz/",
         "destination": "/kogda-projdut-bliki-posle-lkz/",
         "type": 301
+      },
+      {
+        "source": "/apparat-glaznik-cena/",
+        "destination": "/mify-o-lkz/apparat-glaznik-cena/",
+        "type": 301
+      },
+      {
+        "source": "/apparat-glaznik-protivopokazaniya/",
+        "destination": "/mify-o-lkz/apparat-glaznik-protivopokazaniya/",
+        "type": 301
       }
     ]
   }

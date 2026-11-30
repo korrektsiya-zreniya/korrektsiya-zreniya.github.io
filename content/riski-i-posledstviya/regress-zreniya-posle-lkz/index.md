@@ -114,6 +114,7 @@ weight: 14
 ### Что делать при вернувшемся минусе
 
 * [История пациентки: ФРК после ЛАСИК вместо SMILE](/povtornaya-korrekciya-posle-lasika-frk/)
+* [Форум: единица через день и 0,2 через восемь лет — разбор цифр](/lasik-edinica-cherez-den-i-nol-dva-cherez-8-let/)
 * [Повторная лазерная коррекция (докоррекция): риски](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/)
 * [Может ли лоскут оторваться](/mozhet-li-flep-otorvatsya/)
 

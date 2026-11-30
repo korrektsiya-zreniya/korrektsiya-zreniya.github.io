@@ -84,4 +84,5 @@ slug: na-skolko-let-hvataet-lazernoj-korrekcii-zreniya
 **Важно по теме:**
 
 - [Лазерная коррекция зрения: последствия через 10 лет](/lazernaya-korrekcziya-zreniya-posledstviya-cherez-10-let/) — верифицированные исследования долгосрочного наблюдения
+- [Единица через день и 0,2 через восемь лет: разбор истории с форума](/lasik-edinica-cherez-den-i-nol-dva-cherez-8-let/) — динамика рефракции и толщины роговицы по годам
 </div>

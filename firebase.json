@@ -10601,6 +10601,11 @@
         "source": "/apparat-glaznik-protivopokazaniya/",
         "destination": "/mify-o-lkz/apparat-glaznik-protivopokazaniya/",
         "type": 301
+      },
+      {
+        "source": "/lazernaya-korrekcziya-zreniya-posle-40-let/",
+        "destination": "/lazernaya-korrekciya-zreniya-posle-40-45-let/",
+        "type": 301
       }
     ]
   }

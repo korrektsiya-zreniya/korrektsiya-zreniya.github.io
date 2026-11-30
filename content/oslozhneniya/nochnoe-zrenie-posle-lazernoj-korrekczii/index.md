@@ -3,7 +3,6 @@ title: "Ночное зрение после лазерной коррекции
 slug: nochnoe-zrenie-posle-lazernoj-korrekczii
 aliases:
   - /halo-effect/
-  - /galo-effekt-posle-lazernoy-korrekcii-zreniya/
   - /oreoly-i-galo/
   - /oslozhneniya/nochnoe-zrenie-posle-lazernoj-korrekczii/
 type: post

@@ -4,7 +4,6 @@ slug: smeshhenie-loskuta-posle-mesyaca-simptomy
 aliases:
   - /smeshhenie-loskuta-posle-mesyaca-simptomy/
   - /oslozhneniya/smeshhenie-loskuta-posle-mesyaca-simptomy/
-  - /mozhet-li-smestitsya-loskut-cherez-mesyac/
 description: "Как понять, что лоскут сместился после лазерной коррекции: боль, складки, двоение, слёзность. Что делать при травме глаза в первые дни и через годы. Восстановление лоскута без операции возможно ли."
 date: 2026-02-23T21:25:00+02:00
 keywords:

@@ -2,8 +2,6 @@
 title: "Минусы и последствия лазерной коррекции зрения, которые скрывают врачи — реальные риски и осложнения"
 slug: minusy-i-posledstviya-lazernoj-korrekczii-zreniya-kotorye-skryvayut-vrachi
 aliases:
-  - /chto-delat-esli/esli-posle-lkz-stalo-huzhe/
-  - /faq/
   - /faq/rasshifrovka-oftalmologicheskih-terminov/
   - /oslozhneniya/2024-10-16-lasik-i-bolshie-zrachki-istoriya-bolezni-1/
   - /oslozhneniya/2024-10-16-lasik-i-bolshie-zrachki-istoriya-bolezni-2/

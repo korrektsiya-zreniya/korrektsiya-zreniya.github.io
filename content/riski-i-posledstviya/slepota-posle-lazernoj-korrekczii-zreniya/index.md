@@ -2,7 +2,6 @@
 title: Слепота после лазерной коррекции зрения
 slug: slepota-posle-lazernoj-korrekczii-zreniya
 aliases:
-  - /shans-oslepnut-posle-lkz/
   - /riski-i-posledstviya/shans-oslepnut-posle-lkz/
   - /slepota-posle-lazernoj-korrekczii-zreniya/
   - /riski-i-posledstviya/slepota-posle-lazernoj-korrekczii-zreniya/

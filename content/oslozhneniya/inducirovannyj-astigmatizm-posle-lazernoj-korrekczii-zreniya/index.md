@@ -255,4 +255,5 @@ keywords:
 ## Источники
 
 [^1]: Wu H.K. *Astigmatism and LASIK.* **Current Opinion in Ophthalmology**, 2002;13(4):250–255. [PMID: 12165710](https://pubmed.ncbi.nlm.nih.gov/12165710/).
-[^2]: Liu Y., Chen T., et al. *Astigmatic vector outcomes after FS-LASIK versus SMILE for high myopic astigmatism: a comparative study.* **International Ophthalmology**, 2026. [PMID: 42678560](https://pubmed.ncbi.nlm.nih.gov/42678560/).
+[^2]: Liu Y., Chen T., et al. *Astigmatic vector outcomes after FS-LASIK versus SMILE for high myopic astigmatism: a comparative study.* **International Ophthalmology**, 2026. [PMID: 42678560](https://pubmed.ncbi.nlm.nih.gov/42678560/).* [Можно ли делать лазерную коррекцию при астигматизме](/faq/mozhno-li-delat-lkz-pri-astigmatizme/)
+

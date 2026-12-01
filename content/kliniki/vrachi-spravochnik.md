@@ -270,7 +270,6 @@ type: post
 
 * [Врач Меркушов Алексей Витальевич — отзывы](/vrach-merkushov-otzyvy/)
 * [Врач Хафизова Гузель Фаритовна — отзывы](/vrach-khafizova-otzyvy/)
-* [Врач Фридриха Энгельса — отзывы](/vrach-fridrikha-otzyvy/)
 * [Врач Мухаметжанов Антон Альбертович — отзывы](/vrach-mukhametzhanov-saratov-otzyvy/)
 * [Врач Ногманова Лилия Рамисовна — отзывы](/vrach-nogmanova-saratov-otzyvy/)
 * [Врач Мухаметов Руслан Геннадьевич — отзывы](/vrach-mukhametov-saratov-otzyvy/)
@@ -279,7 +278,6 @@ type: post
 
 ### Тольятти (2)
 
-* [Врач Карла Маркса — отзывы](/vrach-karla-otzyvy/)
 * [Врач Чин Владимир Алексеевич — отзывы](/vrach-chin-otzyvy/)
 
 ### Томск (2)

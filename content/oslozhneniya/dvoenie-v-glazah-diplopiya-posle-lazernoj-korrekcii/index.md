@@ -196,3 +196,12 @@ _Читайте также: [Почему после операции расши
 
 [^1]: Wu H.K. *Astigmatism and LASIK.* **Current Opinion in Ophthalmology**, 2002;13(4):250–255. [PMID: 12165710](https://pubmed.ncbi.nlm.nih.gov/12165710/).
 [^2]: Porcar E., España E., Montalt J.C. *Post-LASIK Visual Quality With a Corneoscleral Contact Lens to Treat Irregular Corneas.* **Eye and Contact Lens**, 2017;43(1):46–50. [PMID: 26709983](https://pubmed.ncbi.nlm.nih.gov/26709983/).
+
+<div class="related-block">
+
+**По теме:**
+
+- [ФРК: зрение 20/10, а разрушенные железы века остались — история пациента](/prk-idealnaya-ostrota-i-razrushennye-zhelezy-veka/)
+- [Двоение после лазерной коррекции: механизмы и прогноз](/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii/)
+
+</div>

@@ -144,6 +144,6 @@ aliases:
 **По теме:**
 
 - [ФРК: зрение 20/10, а сухость и двоение остались — история пациента](/prk-idealnaya-ostrota-i-razrushennye-zhelezy-veka/)
-- [Сухость глаз после лазерной коррекции: почему это не «пройдёт само»](/suhost-glaz-posle-lazernoj-korrekcii-eto-navsegda/)
+- [После Ласика — год капель: история пациентки из Петербурга](/posle-lasika-god-kapli-ssg-istoriya-peterburg/)
 
 </div>

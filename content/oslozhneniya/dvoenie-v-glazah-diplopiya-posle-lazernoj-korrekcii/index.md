@@ -202,6 +202,8 @@ _Читайте также: [Почему после операции расши
 **По теме:**
 
 - [ФРК: зрение 20/10, а разрушенные железы века остались — история пациента](/prk-idealnaya-ostrota-i-razrushennye-zhelezy-veka/)
-- [Двоение после лазерной коррекции: механизмы и прогноз](/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii/)
+- [Дальнозоркость +4,5 и астигматизм: двоение после коррекции — история с форума](/dalnozorkost-astigmatizm-dvoenie-posle-korrekcii/)
+- [Лазерная коррекция дальнозоркости: почему возвращается плюс](/lazernaya-korrekciya-dalnozorkosti-gipermetropii-riski-regress/)
+- [Аберрации высшего порядка после лазерной коррекции](/aberraczii-vysshego-poryadka-posle-lazernoj-korrekczii/)
 
 </div>

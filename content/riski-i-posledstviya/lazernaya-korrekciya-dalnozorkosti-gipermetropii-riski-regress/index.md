@@ -164,6 +164,7 @@ tags:
 <div class="related-block">
 **Читайте также:**
 
+- [Дальнозоркость +4,5 и астигматизм: двоение после коррекции — история с форума](/dalnozorkost-astigmatizm-dvoenie-posle-korrekcii/)
 - [Лазерная коррекция при высокой миопии: риски](/lazernaya-korrekciya-pri-vysokoj-miopii-riski/)
 - [Ошибка оси астигматизма и циклоторсия](/oshibka-osi-astigmatizma-ciklotorsiya-posle-korrekcii/)
 - [Рецидивирующая эрозия роговицы после лазерной коррекции](/recidiviruyushchaya-eroziya-rogovicy-posle-lazernoy-korrekcii/)

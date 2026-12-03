@@ -72,3 +72,7 @@ jobs:
           projectId: korrektsiya-zreniya
           channelId: live
           firebaseToolsVersion: 13.22.0
+      - name: Ping IndexNow (Yandex/Bing) for new URLs
+        run: |
+          sleep 120
+          bash scripts/indexnow_ping.sh || true

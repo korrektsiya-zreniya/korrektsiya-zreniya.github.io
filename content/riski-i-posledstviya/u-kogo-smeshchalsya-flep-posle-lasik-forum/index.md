@@ -169,6 +169,7 @@ aliases:
 - [Может ли лоскут оторваться полностью после LASIK?](/mozhet-li-flep-otorvatsya/)
 - [Можно ли самому определить, что лоскут сдвинулся: 5 признаков](/mozhno-li-samomu-opredelit-chto-loskut-sdvinulsya/)
 - [Сон лицом в подушку после LASIK — чем это опасно](/mozhno-li-spat-licom-v-podushku-posle-lasik/)
+- [Складки на лоскуте через час после операции: расправили, началась эрозия](/skladki-loskuta-cherez-chas-posle-lasik-eroziya/)
 
 Присоединяйтесь к обсуждению в нашем чате [@lasik_chat](https://t.me/lasik_chat) — делитесь своим опытом, задавайте вопросы и получайте поддержку от тех, кто уже прошёл через LASIK со всеми его рисками.
 

@@ -120,6 +120,7 @@ type: post
 - [Потеря 3D-зрения после ЛКЗ](/poterya-stereozreniya-3d-posle-lkz/)
 - [Синдром сухого глаза после LASIK](/sindrom-suhogo-glaza-posle-lasik/)
 - [Отзывы: реальные истории пациентов](/otzyvy-o-lazernoj-korrekczii-zreniya-realnye-istorii/)
+- [Отзыв: минус 0,3 по прибору и три строки в таблице](/posle-lasik-vizhu-huzhe-chem-v-ochkah-otzyv/)
 </div>
 
 ## Источники

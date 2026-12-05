@@ -104,6 +104,7 @@ type: post
 
 - 🔗 **[Почему после 40 лет лазерная коррекция теряет смысл](/oslozhneniya/pochemu-posle-korrekczii-zreniya-vblizi-ploho-vidno/)**
 - 🔗 **[Отдаленные последствия лазерной коррекции через 10–20 лет](/oslozhneniya/lazernaya-korrekcziya-zreniya-posledstviya-cherez-10-let/)**
+- 🔗 **[Очки после коррекции при остаточном астигматизме: история пациентки](/posle-lasik-vizhu-huzhe-chem-v-ochkah-otzyv/)**
 - 🔗 **[Аберрации высшего порядка и ночные оптические дефекты](/aberraczii-vysshego-poryadka-posle-lazernoj-korrekczii/)**
 - 🔗 **[10 причин отказаться от лазерной коррекции зрения](/10-prichin-ne-delat-lasik/)**
 

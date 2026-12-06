@@ -10616,6 +10616,16 @@
         "source": "/cena-lazernoj-korrekcii-chem-otlichaetsya/",
         "destination": "/mify-o-lkz/cena-lazernoj-korrekcii-chem-otlichaetsya/",
         "type": 301
+      },
+      {
+        "source": "/inna-shvajlikova-oftalmolog-razbor/",
+        "destination": "/vrach-inna-shvajlikova-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/kliniki/inna-shvajlikova-oftalmolog-razbor/",
+        "destination": "/vrach-inna-shvajlikova-otzyvy/",
+        "type": 301
       }
     ]
   }

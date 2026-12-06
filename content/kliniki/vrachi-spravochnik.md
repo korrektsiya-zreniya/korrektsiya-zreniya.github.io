@@ -23,7 +23,7 @@ type: post
 Персоналии, разобранные отдельными материалами проекта:
 
 * [Врач Кокин (SmilePro, Москва) — отзывы](/vrach-kokin-otzyvy/)
-* [Инна Швайликова (офтальмолог, SmilePro) — разбор](/inna-shvajlikova-oftalmolog-razbor/)
+* [Инна Швайликова (офтальмолог, SmilePro) — разбор](/vrach-inna-shvajlikova-otzyvy/)
 * [Врач Пожарицкий (SmilePro, Москва) — отзывы](/vrach-pozharitskiy-otzyvy/)
 * [Врач Байбородов (EyeWorld, Москва) — отзывы](/vrach-bayborodov-otzyvy/)
 

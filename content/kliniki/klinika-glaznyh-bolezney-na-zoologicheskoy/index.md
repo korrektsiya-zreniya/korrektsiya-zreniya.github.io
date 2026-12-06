@@ -235,5 +235,5 @@ aliases:
 
 * [«Чаты только пугают»: разбор поста офтальмолога этой сети](/mify-o-lkz/chaty-pugayut-pacientov-razbor-posta/)
 
-* [Инна Швайликова: офтальмолог этой клиники против чатов пострадавших](/inna-shvajlikova-oftalmolog-razbor/)
+* [Инна Швайликова: офтальмолог этой клиники против чатов пострадавших](/vrach-inna-shvajlikova-otzyvy/)
 </div>

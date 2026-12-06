@@ -169,6 +169,9 @@ type: post
 * [Врач Кокин Сергей Андреевич — отзывы](/vrach-kokin-otzyvy/)
 * [Врач Швайликова Инна Евгеньевна — отзывы](/vrach-shvaylikova-otzyvy/)
 
+
+* [Врач Багиров Азер Мамедович (МОК, Москва) — отзывы](/vrach-bagirov-otzyvy/)
+* [Врач Куницкий Константин (Визус-1, Тюмень) — отзывы](/vrach-kunickij-otzyvy/)
 ### Набережные Челны (16)
 
 * [Врач Казакбаев Ренат Амирович — отзывы](/vrach-kazakbaev-naberezhnye-chelny-otzyvy/)

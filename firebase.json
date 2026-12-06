@@ -10606,6 +10606,16 @@
         "source": "/lazernaya-korrekcziya-zreniya-posle-40-let/",
         "destination": "/lazernaya-korrekciya-zreniya-posle-40-45-let/",
         "type": 301
+      },
+      {
+        "source": "/zapreshhen-li-lasik-v-kakih-stranah/",
+        "destination": "/mify-o-lkz/zapreshhen-li-lasik-v-kakih-stranah/",
+        "type": 301
+      },
+      {
+        "source": "/cena-lazernoj-korrekcii-chem-otlichaetsya/",
+        "destination": "/mify-o-lkz/cena-lazernoj-korrekcii-chem-otlichaetsya/",
+        "type": 301
       }
     ]
   }

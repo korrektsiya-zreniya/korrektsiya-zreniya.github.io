@@ -1,10 +1,14 @@
 ---
-title: "SMILE Pro — что это такое: как проходит операция, отличия от SMILE и LASIK, риски и цены"
+title: "SMILE Pro (Смайл Про): отзывы, плюсы и минусы, риски"
 slug: smile-pro-chto-eto-takoe
-description: "SMILE Pro — что это за операция: лентикулярная экстракция на VisuMax 800, этапы, отличия от SMILE и Femto-LASIK, реальные сроки, цены и риски по данным PubMed 2025–2026."
+description: "SMILE Pro (Смайл Про): отзывы пациентов и плюсы и минусы технологии на VisuMax 800, отличия от SMILE и Femto-LASIK, риски, цены и вопросы хирургу."
 date: 2026-09-29T22:00:00+03:00
 type: post
 keywords:
+  - смайл про отзывы
+  - smile pro отзывы
+  - smile pro плюсы и минусы
+  - минусы smile pro
   - что такое smile pro
   - smile pro коррекция зрения что это
   - смайл про что это за операция

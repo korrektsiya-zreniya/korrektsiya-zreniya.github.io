@@ -1,5 +1,5 @@
 ---
-title: "Синдром визуального снега (Visual Snow Syndrome) после лазерной коррекции зрения"
+title: "Синдром визуального снега («шум» в глазах) после коррекции"
 slug: sindrom-vizualnogo-snega-posle-lazernoj-korrekcii-zreniya
 aliases:
   - /sindrom-vizualnogo-snega-posle-lazernoj-korrekcii-zreniya/

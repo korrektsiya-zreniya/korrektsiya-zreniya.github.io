@@ -56,7 +56,7 @@ keywords:
 - **нестабильная острота** — утром хуже, днём лучше (или наоборот), зрение «плавает»;
 - при выраженном хейзе — **падение остроты**, не полностью корректируемое очками.
 
-Отличие от высших аберраций (HOA): хейз «мутит» всё изображение равномерно, тогда как децентрация и HOA искажают — двоят, растягивают, лучат ([гало и ореолы](/pobochnye-effekty/galo-effekt-posle-lazernoy-korrekcii-zreniya/), [децентрация](/decentracziya-posle-lazernoj-korrekcii/)). Совмещаться они тоже могут.
+Отличие от высших аберраций (HOA): хейз «мутит» всё изображение равномерно, тогда как децентрация и HOA искажают — двоят, растягивают, лучат ([гало и ореолы](/pobochnye-effekty/galo-effekt-posle-lazernoy-korrekcii-zreniya/), [децентрация](/decentraciya-opticheskoj-zony/)). Совмещаться они тоже могут.
 
 ## Профилактика и лечение
 
@@ -96,7 +96,7 @@ keywords:
 ### По теме
 
 * [Гало, ореолы и старберсты после коррекции](/pobochnye-effekty/galo-effekt-posle-lazernoy-korrekcii-zreniya/)
-* [Децентрация зоны лечения: смещение и его последствия](/decentracziya-posle-lazernoj-korrekcii/)
+* [Децентрация зоны лечения: смещение и его последствия](/decentraciya-opticheskoj-zony/)
 * [Заживление роговицы после ЛКЗ: сроки по дням](/zazhivlenie-rogovicy-posle-lkz/)
 * [Склеральные линзы: как они помогают при осложнениях](/oslozhneniya/skleralnye-linzy-posle-lasik-reshenie-pri-suzhenii-zony/)
 * [ФРК и TransPRK: методики без лоскута](/kakoj-metod-lazernoj-korrekcii-luchshe/)

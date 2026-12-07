@@ -10626,6 +10626,26 @@
         "source": "/kliniki/inna-shvajlikova-oftalmolog-razbor/",
         "destination": "/vrach-inna-shvajlikova-otzyvy/",
         "type": 301
+      },
+      {
+        "source": "/decentracziya-posle-lazernoj-korrekcii/",
+        "destination": "/decentraciya-opticheskoj-zony/",
+        "type": 301
+      },
+      {
+        "source": "/oslozhneniya/decentracziya-posle-lazernoj-korrekcii/",
+        "destination": "/decentraciya-opticheskoj-zony/",
+        "type": 301
+      },
+      {
+        "source": "/protivopokazaniya-k-lkz/",
+        "destination": "/protivopokazaniya-k-lazernoj-korrekczii-zreniya/",
+        "type": 301
+      },
+      {
+        "source": "/protivopokazaniya-k-lazernoj-korrekcii-zreniya/",
+        "destination": "/protivopokazaniya-k-lazernoj-korrekczii-zreniya/",
+        "type": 301
       }
     ]
   }

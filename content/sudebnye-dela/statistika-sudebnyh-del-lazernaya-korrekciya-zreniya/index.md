@@ -124,5 +124,6 @@ type: post
 
 - [Врастание эпителия в интерфейс после SMILE: суд и 100 000 ₽](/sudebnye-dela/epitelij-pod-loskutom-posle-smile-sud-kaluga/) — падение корригированного зрения с 1,0 до 0,2 и отказ в 358 933 ₽ расходов, отменённый кассацией
 - [Схема защиты на экспертизе: почему врач всегда прав](/sudebnye-dela/shema-obmana-na-ekspertize/)
+- [Отслойка сетчатки после Femto LASIK: иск к Московской Глазной Клинике отклонён](/otslojka-setchatki-posle-lkz-sud-s-klinikoj/) — четыре операции, отвод эксперта и отказное решение
 
 </div>

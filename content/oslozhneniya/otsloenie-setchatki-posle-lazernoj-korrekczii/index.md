@@ -125,6 +125,7 @@ tags:
 - [Коррекция при высокой миопии: риски](/lazernaya-korrekciya-pri-vysokoj-miopii-riski/)
 - [ФРК vs LASIK](/riski-i-posledstviya/frk-lazernaya-korrekciya-zreniya/) — техника без вакуумного кольца
 - [Глаукома и зрительный нерв](/glaukoma-i-povrezhdenie-zritelnogo-nerva/) — второй «тихий» риск
+- [Отслойка после Femto LASIK: восемь лет суда с клиникой](/otslojka-setchatki-posle-lkz-sud-s-klinikoj/) — что суд признал и чего не признал
 </div>
 
 ## Из книги Уэкслера

@@ -10646,6 +10646,11 @@
         "source": "/protivopokazaniya-k-lazernoj-korrekcii-zreniya/",
         "destination": "/protivopokazaniya-k-lazernoj-korrekczii-zreniya/",
         "type": 301
+      },
+      {
+        "source": "/lazernaya-korrekciya-astigmatizma-otzyvy-posledstviya/",
+        "destination": "/laser-i-astigmatizm-opasnosti/",
+        "type": 301
       }
     ]
   }

@@ -75,6 +75,6 @@ aliases:
 * [Лазер и астигматизм: чем это опасно](/laser-i-astigmatizm-opasnosti/)
 * [Децентрация зоны лечения](/decentraciya-opticheskoj-zony/)
 * [SMILE: последствия и осложнения](/oslozhneniya/smile-posledstviya-i-oslozhneniya/)
-* [Отзывы о коррекции астигматизма](/lazernaya-korrekciya-astigmatizma-otzyvy-posledstviya/)
+* [Отзывы о коррекции астигматизма](/oslozhneniya/laser-i-astigmatizm-opasnosti/)
 
 </div>

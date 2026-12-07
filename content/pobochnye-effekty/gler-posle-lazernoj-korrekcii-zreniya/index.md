@@ -1,5 +1,5 @@
 ---
-title: "Глэр-эффект (Glare), светорассеяние и ослепление после лазерной коррекции зрения"
+title: "Глэр (Glare) после лазерной коррекции: засветы и ослепление"
 slug: gler-posle-lazernoj-korrekcii-zreniya
 aliases:
   - /gler-posle-lazernoj-korrekcii-zreniya/

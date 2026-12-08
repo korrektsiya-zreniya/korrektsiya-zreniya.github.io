@@ -133,6 +133,7 @@ tags:
 - [Двоение и засветы днём после ЛКЗ](/dvoenie-i-zasvety-dnem-posle-lkz/)
 - [Децентрация оптической зоны](/decentraciya-opticheskoj-zony/)
 - [SMILE vs SMILE PRO: сравнение методов](/smile-vs-smile-pro-sravnenie/)
+- [SmartSight при тонкой роговице: −1,75 вместо обещанных −0,5](/smartsight-tonkaya-rogovica-minus-175-otzyv/)
 </div>
 
 ## Источники

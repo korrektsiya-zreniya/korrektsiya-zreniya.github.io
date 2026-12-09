@@ -205,5 +205,6 @@ _Читайте также: [Почему после операции расши
 - [Дальнозоркость +4,5 и астигматизм: двоение после коррекции — история с форума](/dalnozorkost-astigmatizm-dvoenie-posle-korrekcii/)
 - [Лазерная коррекция дальнозоркости: почему возвращается плюс](/lazernaya-korrekciya-dalnozorkosti-gipermetropii-riski-regress/)
 - [Аберрации высшего порядка после лазерной коррекции](/aberraczii-vysshego-poryadka-posle-lazernoj-korrekczii/)
+- [CLEAR: помутнение роговицы по всей зоне и «плюс» вместо минуса](/clear-keratopatia-pomutnenie-rogovicy-otzyv/)
 
 </div>

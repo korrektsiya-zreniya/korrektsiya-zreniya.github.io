@@ -286,6 +286,17 @@ type: post
 
 ---
 
+<div class="related-block">
+
+**По теме:**
+
+- [CLEAR: помутнение роговицы по всей зоне и «плюс» вместо минуса](/clear-keratopatia-pomutnenie-rogovicy-otzyv/)
+- [Поздний haze после ФРК](/pozdnij-heyz-pomutnenie-rogovicy-posle-frk/)
+- [Двоение и диплопия после лазерной коррекции](/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii/)
+- [Острота зрения не гарантирует качества зрения](/ostrota-zreniya-100-protsentov-posle-lazernoj-korrekcii-mif/)
+
+</div>
+
 ## Источники
 
 [^1]: Netto MV, Mohan RR, Sinha S, Sharma A, Dupps W, Wilson SE. *Stromal haze, myofibroblasts, and surface irregularity after PRK.* **Experimental Eye Research**, 2006;82(5):788–797. [PMID: 16303127](https://pubmed.ncbi.nlm.nih.gov/16303127/).

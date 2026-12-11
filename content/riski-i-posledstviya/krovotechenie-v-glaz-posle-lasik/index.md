@@ -115,6 +115,7 @@ keywords:
 
 - [Коагуляция сетчатки перед ЛКЗ](/lazernaya-koagulyaciya-setchatki-pered-korrekciej-zreniya-pplk/)
 - [Мушки после коррекции](/mushki-v-glazah-i-povrezhdenie-steklovidnogo-tela/)
+- [Отменили операцию: вакуумное кольцо не село](/vakuumnoe-kolco-ne-selo-operaciyu-otmenili/)
 - [Отслойка сетчатки](/otsloenie-setchatki-posle-lazernoj-korrekczii/)
 </div>
 

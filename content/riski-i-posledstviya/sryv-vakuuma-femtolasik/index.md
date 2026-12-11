@@ -72,7 +72,16 @@ aliases:
 
 ## Что показывают исследования
 
-Клинический обзор Wan (Journal of Cataract and Refractive Surgery) систематизировал варианты ведения потери вакуума при фемтосекундной хирургии — от немедленного повторного_app до конверсии методики[^1]. Частота интраоперационных осложнений лоскута при FemtoLASIK, включая проблемы вакуума, отражена в проспективном клиническом исследовании Tăbăcaru (Experimental and Therapeutic Medicine)[^2] и в систематическом обзоре Butt (Journal of Cataract and Refractive Surgery)[^3].
+Клинический обзор Wan (Journal of Cataract and Refractive Surgery) систематизировал варианты ведения потери вакуума при фемтосекундной хирургии — от немедленного повторного наложения кольца до конверсии методики[^1]. Частота интраоперационных осложнений лоскута при FemtoLASIK, включая проблемы вакуума, отражена в проспективном клиническом исследовании Tăbăcaru (Experimental and Therapeutic Medicine)[^2] и в систематическом обзоре Butt (Journal of Cataract and Refractive Surgery)[^3].
+
+<div class="related-block">
+**Важно по теме:**
+
+- [Отменили операцию: вакуумное кольцо не село](/vakuumnoe-kolco-ne-selo-operaciyu-otmenili/)
+- [Кровотечение в глазу после коррекции](/krovotechenie-v-glaz-posle-lasik/)
+- [Лазеры VisuMax: чем отличаются платформы](/zeiss-visumax/)
+- [Двигать глазом во время операции: что будет](/dvigatsya-vo-vremya-lazernoj-korrekczii-znachit-poteryat-zrenie/)
+</div>
 
 ## Источники
 

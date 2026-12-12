@@ -18,6 +18,13 @@ keywords:
   - пожарицкий клиника зоологическая
   - smilepro moscow отзывы пациентов
   - программист сбербанка лазерная коррекция зоологическая
+  - программист сбербанка smilepro
+  - клиника глазных болезней отзывы
+  - зоологическая 22 отзывы
+  - smilepro отзывы
+  - smilepro.moscow отзывы
+  - клиника eyeworld отзывы
+  - eyeworld.ru отзывы
   - ооо клиника глазные болезни инн 9703024259
   - смайл про зоологическая 22
   - smayl pro moskva
@@ -29,6 +36,9 @@ tags:
   - obzor-klinik
   - negativnyj-opyt
 aliases:
+  - /smilepro-moscow-otzyvy/
+  - /eyeworld-otzyvy/
+  - /eyeworld.ru-otzyvy/
   - /kliniki/smilepro-moscow-otzyvy-korrekciya/
   - /smilepro-moscow-otzyvy/
   - /kliniki/smilepro-moscow-otzyvy/

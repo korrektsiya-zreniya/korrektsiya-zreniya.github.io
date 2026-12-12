@@ -201,6 +201,8 @@ _Читайте также: [Почему после операции расши
 
 **По теме:**
 
+- [«Плюс» и двоение после FemtoLASIK в 40 лет: история из Чебоксар](/plus-i-dvoenie-posle-femtolasik-v-40-let/)
+
 - [ФРК: зрение 20/10, а разрушенные железы века остались — история пациента](/prk-idealnaya-ostrota-i-razrushennye-zhelezy-veka/)
 - [Дальнозоркость +4,5 и астигматизм: двоение после коррекции — история с форума](/dalnozorkost-astigmatizm-dvoenie-posle-korrekcii/)
 - [Лазерная коррекция дальнозоркости: почему возвращается плюс](/lazernaya-korrekciya-dalnozorkosti-gipermetropii-riski-regress/)

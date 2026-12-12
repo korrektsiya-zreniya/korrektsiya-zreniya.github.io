@@ -246,6 +246,7 @@ keywords:
 - [Может ли упасть зрение после лазерной коррекции](/mozhet-li-uhudshitsya-zrenie-posle-lazernoj-korrekczii/)
 - [Зрение упало через месяц после ЛКЗ](/zrenie-upalo-cherez-mesyac-posle-lkz/)
 - [Сделал коррекцию — зрение снова упало: в чём ошиблись врачи](/zrenie-snova-upalo-posle-lkz/)
+- [«Плюс» и двоение после FemtoLASIK в 40 лет: история из Чебоксар](/plus-i-dvoenie-posle-femtolasik-v-40-let/)
 
 ## Источники
 

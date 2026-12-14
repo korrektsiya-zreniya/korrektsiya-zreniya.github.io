@@ -187,6 +187,7 @@ keywords:
 **По теме:**
 
 - [Срыв вакуума во время Фемто-Ласик: причины и последствия](/sryv-vakuuma-femtolasik/)
+- [«Лазер настроить не можем»: операцию начали и не закончили](/operaciyu-nachali-i-ne-zakonchili-femtolasik/)
 - [Кровотечение в глазу после коррекции: когда это норма](/krovotechenie-v-glaz-posle-lasik/)
 - [Ставят ли укол в глаз при лазерной коррекции](/stavyat-li-ukol-v-glaz-pri-korrekcii-zreniya/)
 - [Что будет, если двинуть глазом во время операции](/dvigatsya-vo-vremya-lazernoj-korrekczii-znachit-poteryat-zrenie/)

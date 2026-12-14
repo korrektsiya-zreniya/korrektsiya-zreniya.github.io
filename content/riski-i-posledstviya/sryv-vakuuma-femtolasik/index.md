@@ -78,6 +78,7 @@ aliases:
 **Важно по теме:**
 
 - [Отменили операцию: вакуумное кольцо не село](/vakuumnoe-kolco-ne-selo-operaciyu-otmenili/)
+- [«Лазер настроить не можем»: операцию начали и не закончили](/operaciyu-nachali-i-ne-zakonchili-femtolasik/)
 - [Кровотечение в глазу после коррекции](/krovotechenie-v-glaz-posle-lasik/)
 - [Лазеры VisuMax: чем отличаются платформы](/zeiss-visumax/)
 - [Двигать глазом во время операции: что будет](/dvigatsya-vo-vremya-lazernoj-korrekczii-znachit-poteryat-zrenie/)

@@ -98,6 +98,7 @@ keywords:
 - [Хейз после коррекции](/heyz-posle-lazernoj-korrekcii-pomutnenie-rogovicy/)
 - [Поздний хейз после ФРК](/pozdnij-heyz-pomutnenie-rogovicy-posle-frk/)
 - [Противопоказания](/protivopokazaniya-k-lazernoj-korrekczii-zreniya/)
+- [ФРК при −8,5 и тонкой роговице: двоение и фиброз через полтора месяца](/frk-pri-tonkoj-rogovice-dvoenie-fibroz/)
 </div>
 
 ## Источники

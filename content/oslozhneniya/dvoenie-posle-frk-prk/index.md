@@ -135,6 +135,7 @@ slug: dvoenie-posle-frk-prk
 - [Двоение после SMILE / SMILE PRO](/smile-posledstviya-i-oslozhneniya/)
 - [Двоение и засветы днём после ЛКЗ](/dvoenie-i-zasvety-dnem-posle-lkz/)
 - [Гостинг и двоение после LASIK](/ghosting-dvoenie-posle-lasik/)
+- [ФРК при тонкой роговице: двоение, фиброз и 0,7 вместо 1,0 — история пациента](/frk-pri-tonkoj-rogovice-dvoenie-fibroz/)
 
 ## Что показывают исследования
 

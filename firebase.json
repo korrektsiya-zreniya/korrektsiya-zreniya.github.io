@@ -63,6 +63,16 @@
     ],
     "redirects": [
       {
+        "source": "/pozharickij-m-d-otzyvy-paczientov-i-otvety-klinik/",
+        "destination": "/pozharitsky-md-otzyvy/",
+        "type": 301
+      },
+      {
+        "source": "/pozharickij-m-d-otzyvy-paczientov-i-otvety-klinik",
+        "destination": "/pozharitsky-md-otzyvy/",
+        "type": 301
+      },
+      {
         "source": "/faq/dayut-li-bolnichnyy-posle-lkz/",
         "destination": "/bolnichnyj-posle-lazernoj-korrekcii-v-chastnoj-klinike/",
         "type": 301

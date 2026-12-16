@@ -193,5 +193,6 @@ keywords:
 - [Что будет, если двинуть глазом во время операции](/dvigatsya-vo-vremya-lazernoj-korrekczii-znachit-poteryat-zrenie/)
 - [Как проверить клинику ЛКЗ: лицензия, юрлицо, суды](/kak-proverit-kliniku-lkz-licenziya-egrul-otzyvy/)
 - [Лазерная коррекция в Алматы: где делают SMILE PRO](/geografiya/smile-pro-kliniki-v-minske-i-almaty-gde-delayut/)
+- [Офтальмотур в Екатеринбург: лоскут не прижился, врачи спасают глаз](/oftalmotur-v-ekaterinburg-loskut-ne-prizhilsya/)
 
 </div>

@@ -101,6 +101,7 @@ keywords:
 
 ### По теме
 
+* [LASIK без описания глазного дна: суд взыскал 40 000 ₽](/sudebnye-dela/lasik-bez-opisaniya-glaznogo-dna-sud-ulyanovsk/)
 * [Архив судебных дел по ЛКЗ](/sudebnye-dela/)
 * [Дело Протопова: 4 года суда и ослепший глаз](/sudebnye-dela/delo-protopova-osleplennyj-glaz-i-sud/)
 * [8 согласий клиник: что пациенты подписывают](/chto-podpisyvayut-pered-operacionnoj-soglasieniya/)

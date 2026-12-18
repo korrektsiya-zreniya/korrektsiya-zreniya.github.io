@@ -151,6 +151,7 @@ keywords:
 - [Лазерная коагуляция сетчатки (ППЛК): отзывы пациентов](/lazernaya-koagulyacziya-setchatki-pplk-otzyvy/)
 - [Статистика судебных дел по лазерной коррекции](/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/)
 - [Почему осложнения считают «по другому» — 1%](/pochemu-oslozhneniya-lkz-schitayut-po-drugomu-1-procent/)
+- [Дистрофия сетчатки не распознана: Femto-LASIK, суд Москвы](/sudebnye-dela/femto-lasik-pvhdr-otslojka-setchatki-sud-moskva/) — противоположный исход: суд взыскал плату за операцию
 - [Как проверить клинику ЛКЗ: лицензия, ЕГРЮЛ, отзывы](/kak-proverit-kliniku-lkz-licenziya-egrul-otzyvy/)
 
 </div>

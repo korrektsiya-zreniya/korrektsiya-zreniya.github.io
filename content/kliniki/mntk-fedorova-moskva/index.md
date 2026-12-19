@@ -37,6 +37,7 @@ aliases:
 
 - [«Рефракционная экстракция лентикулы»: SMILE или CLEAR в договоре](/refrakcionnaya-ekstrakciya-lentikuly-smile-ili-clear/) — пациент просил SMILE, в договоре метод не назван; децентрация, +0,75 и докоррекция CIRCLE
 - [История пациента МНТК в канале Lazerstop](/kanal-lazerstop-paczient-mntk-mikrohirurgiya-glaza-im-fedorova/)
+- [Суд: децентрация после лазерной коррекции в МНТК им. Федорова](/sudebnye-dela/decentraciya-posle-lkz-mntk-fedorova-sud-moskva/) — дело № 8Г-2700/2026: взыскано 50 000 ₽, кассация отменила
 
 ## Ищете честные отзывы пациентов об этой клинике?
 

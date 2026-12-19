@@ -150,6 +150,7 @@ keywords:
 - [Кератоконус после ЛКЗ](/keratokonus-posle-lazernoj-korrekczii-zreniya/) — когда нерегулярность прогрессирует
 - [Медицинский саботаж: как скрывают «красные зоны»](/meditsinskiy-sabotazh-pentacam-riski/)
 - [«Рефракционная экстракция лентикулы»: SMILE или CLEAR в договоре](/refrakcionnaya-ekstrakciya-lentikuly-smile-ili-clear/) — история пациента с децентрацией после операции в МНТК
+- [Суд: децентрация после лазерной коррекции в МНТК им. Федорова](/sudebnye-dela/decentraciya-posle-lkz-mntk-fedorova-sud-moskva/) — дело № 8Г-2700/2026, решение отменено кассацией
 </div>
 
 ## Источники

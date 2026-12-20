@@ -18,8 +18,8 @@ slug: smartsight-clear-korrekciya-zreniya-otzyvy
 
 aliases:
   - /riski-i-posledstviya/smartsight-clear-korrekciya-zreniya-otzyvy/
+weight: -60
 ---
-
 Пациенты, изучающие лентикулярную коррекцию, натыкаются на аббревиатуры: **SMILE**, **SmartSight** («смарт сайт»), **CLEAR**. Клиники продают их как три разных технологии с разным ценником. Разбираем, что за брендами — по верифицированным публикациям 2025–2026 годов.
 
 ## Лентикулярная экстракция: общий принцип

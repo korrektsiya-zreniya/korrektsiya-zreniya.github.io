@@ -22,10 +22,10 @@ type: post
 
 Типовой словарь жалоб, которые звучат в чате пострадавших и в кабинетах врачей:
 
-- **«Аквариумное зрение»** — мир как через толстое стекло или воду;
-- **«Вазелиновое зрение»** — тонкая пелена поверх всего;
-- **Смазывание/ghosting** — контуры двоятся в одну сторону, буквы «наезжают» друг на друга;
-- **Потеря объёма картинки** — всё видно, но изображение «плоское», без деталей в тенях и полутонах.
+- **«Аквариумное зрение»**: мир как через толстое стекло или воду;
+- **«Вазелиновое зрение»**: тонкая пелена поверх всего;
+- **Смазывание/ghosting**: контуры двоятся в одну сторону, буквы «наезжают» друг на друга;
+- **Потеря объёма картинки**: всё видно, но изображение «плоское», без деталей в тенях и полутонах.
 
 Ключевая особенность: эти жалобы не видны в стандартной проверке остроты. Пациент читает десятую строку — и врач разводит руками, а пациент возвращается к жизни с «плохой фотографией»: вроде всё в фокусе, но шумно и нерезко.
 
@@ -52,7 +52,7 @@ type: post
 
 Именно поэтому «вазелиновое зрение» невозможно протереть очками: источник помехи находится в самой роговице, и очковая линза лишь добавляет свой, чистый сигнал к грязному.
 
-## Механизм №3: зрачок против зоны абляции — ночная цена операции
+## Механизм №3: зрачок против зоны абляции: ночная цена операции
 
 Оптическая зона абляции обычно 6–6,5 мм. Зрачок в сумерках расширяется до 6–8 мм и больше. Всё, что свет проходит через периферию роговицы вне оптической зоны, участвует в формировании изображения с искажениями — отсюда гало вокруг фонарей, засветки от фар, «звёзды» вокруг точечных источников.
 
@@ -72,10 +72,10 @@ type: post
 
 Не всякая размытость «безобидна». Четыре состояния требуют активного поиска:
 
-1. **Нерегулярный астигматизм / ранняя эктазия** — прогрессирующая деформация роговицы; диагностируется томографией (Pentacam), описаны успешные попытки лечения топографически-направленной абляцией,[^15] но ключ — поймать до выраженной стадии.
-2. **Децентрация оптической зоны** — клинически значимая смещённая абляция;[^7][^8] в тяжёлых случаях обсуждается повторное вмешательство.
-3. **Складки лоскута, interface-патология** — видны на щелевой лампе и ОКТ.
-4. **Нейропатический компонент** — когда «размытость» на деле болевой спазм и дискомфорт поверхности; лечится неврологически, а не оптически.
+1. **Нерегулярный астигматизм / ранняя эктазия**: прогрессирующая деформация роговицы; диагностируется томографией (Pentacam), описаны успешные попытки лечения топографически-направленной абляцией,[^15] но ключ — поймать до выраженной стадии.
+2. **Децентрация оптической зоны**: клинически значимая смещённая абляция;[^7][^8] в тяжёлых случаях обсуждается повторное вмешательство.
+3. **Складки лоскута, interface-патология**: видны на щелевой лампе и ОКТ.
+4. **Нейропатический компонент**: когда «размытость» на деле болевой спазм и дискомфорт поверхности; лечится неврологически, а не оптически.
 
 Поэтому алгоритм обследования хронической размытости всегда один: томография роговицы → аберрометрия → тесты слёзной плёнки → только потом выводы.
 
@@ -84,7 +84,7 @@ type: post
 | Уровень | Что даёт | Ограничения |
 |---|---|---|
 | Слезозаместители, гигиена век | Убирает плёночный компонент, стабилизирует картину | На HOA не влияет |
-| Ночные/склеральные линзы | Склера создаёт новую гладкую оптическую поверхность — маскирует нерегулярность | Индивидуальный подбор, привыкание |
+| Ночные/склеральные линзы | Склера создаёт новую гладкую оптическую поверхность: маскирует нерегулярность | Индивидуальный подбор, привыкание |
 | Аберрационные очковые линзы | Частичная компенсация HOA у части пациентов | Технологически сложно, не универсально |
 | Топографически-направленная абляция | Перепрошивка роговицы при нерегулярном астигматизме[^15] | Тратит остаточный ресурс роговицы |
 | Интростромальные кольца | Коррекция нерегулярности при эктазии[^16] | Узкие показания |
@@ -93,11 +93,11 @@ type: post
 
 ## Резюме
 
-- «Размытость при единице» — не психосоматика, а документируемый феномен: потеря контрастной чувствительности и рост аберраций высших порядков не видны в таблице остроты.[^1][^2][^5]
+- «Размытость при единице»: не психосоматика, а документируемый феномен: потеря контрастной чувствительности и рост аберраций высших порядков не видны в таблице остроты.[^1][^2][^5]
 - Контрастная чувствительность страдает зависимо от глубины абляции и сильнее всего в сумерках.[^1][^3][^4]
 - HOA индуцируют все методы корнеальной рефракционной хирургии; очками они не корригируются.[^5][^6]
-- Соотношение зрачка и оптической зоны определяет ночную цену операции — замерять зрачок до операции обязательно.[^6][^9][^10]
-- Флуктуация зрения от сухости — отдельный, частично управляемый компонент.[^12][^13][^14]
+- Соотношение зрачка и оптической зоны определяет ночную цену операции: замерять зрачок до операции обязательно.[^6][^9][^10]
+- Флуктуация зрения от сухости: отдельный, частично управляемый компонент.[^12][^13][^14]
 - Хроническая размытость требует томографии и аберрометрии: за ней могут скрываться эктазия и децентрация.[^15][^16]
 
 *Материал носит информационный характер. Диагностику снижения качества зрения (аберрометрия, томография, контрастные тесты) проводит офтальмолог.*
@@ -129,15 +129,15 @@ type: post
 <div class="related-block">
 **Важно по теме:**
 
-- [Гало и засветки: как уменьшить](/kak-umenshit-galo-i-glare-posle-korrekcii/) — практические меры
+- [Гало и засветки: как уменьшить](/kak-umenshit-galo-i-glare-posle-korrekcii/): практические меры
 - [Ночное зрение после лазерной коррекции](/nochnoe-zrenie-posle-lazernoj-korrekczii/)
 - [Звёздные лучи (Starbursts) от источников света](/starbursts-luchi-ot-sveta-posle-lazernoy-korrekcii/)
 - [Размер зрачка и ЛКЗ: скрытый фактор риска](/razmer-zrachka-i-lazernaya-korrekcziya-zreniya/)
-- [Децентрация оптической зоны](/decentraciya-opticheskoj-zony/) — почти неисправимая причина
+- [Децентрация оптической зоны](/decentraciya-opticheskoj-zony/): почти неисправимая причина
 - [Индуцированный астигматизм](/inducirovannyj-astigmatizm-posle-lazernoy-korrekcii/)
 - [Текст наезжает на текст: причины](/tekst-naezzhaet-na-tekst-posle-korrekcii/)
-- [Синдром сухого глаза после LASIK](/sindrom-suhogo-glaza-posle-lasik/) — плёночный компонент размытости
-- [Миф о 100% зрении (20/20)](/mif-o-zrenii-100-procentov-20-20/) — почему острота ≠ качество
+- [Синдром сухого глаза после LASIK](/sindrom-suhogo-glaza-posle-lasik/): плёночный компонент размытости
+- [Миф о 100% зрении (20/20)](/mif-o-zrenii-100-procentov-20-20/): почему острота ≠ качество
 </div>
 
 ## Источники
@@ -145,10 +145,10 @@ type: post
 [^1]: Heralgi M.M., et al. *Study of change in contrast sensitivity in relation to depth of ablation after wavefront optimized myopic laser-assisted in situ keratomileusis.* **Indian Journal of Ophthalmology**, 2020;68(12):2975–2980. [PMID: 33229680](https://pubmed.ncbi.nlm.nih.gov/33229680/).
 [^2]: Hieda O., et al. *Long-term course of contrast sensitivity in eyes after laser-assisted in-situ keratomileusis for myopia.* **Indian Journal of Ophthalmology**, 2020;68(12):2981–2984. [PMID: 33229681](https://pubmed.ncbi.nlm.nih.gov/33229681/).
 [^3]: Yue P., et al. *The effect of femtosecond laser-assisted in situ keratomileusis on contrast sensitivity.* **Frontiers in Neuroscience**, 2024;18:1326572. [PMID: 39268033](https://pubmed.ncbi.nlm.nih.gov/39268033/).
-[^4]: Lin H.T., et al. *Impact of hypoxic and mesopic environments on visual acuity, contrast sensitivity and accommodation in subjects with LASIK surgery and non-LASIK controls.* **Journal of the Chinese Medical Association**, 2018;81(11):998–1007. [PMID: 30228078](https://pubmed.ncbi.nlm.nih.gov/30228078/).
+[^4]: Lin H.T., et al. *Impact of hypoxic and mesopic environments on visual acuity, contrast sensitivity and accommodation in subjects with LASIK surgery and non-LASIK controls.* Journal of the Chinese Medical Association, 2018;81(11):998–1007. [PMID: 30228078](https://pubmed.ncbi.nlm.nih.gov/30228078/).
 [^5]: Sadek K., et al. *Induced Ocular Higher-Order Aberrations After Photorefractive Keratectomy versus Laser-Assisted In Situ Keratomileusis for Myopia: A Systematic Review and Meta-analysis.* **Journal of Cataract & Refractive Surgery**, 2026. [PMID: 42622059](https://pubmed.ncbi.nlm.nih.gov/42622059/).
 [^6]: Lin E.T., et al. *Correlation between effective optical zone and higher-order aberrations in keratorefractive lenticule extraction and wavefront-guided LASIK.* **Scientific Reports**, 2025;16(1):529. [PMID: 41345440](https://pubmed.ncbi.nlm.nih.gov/41345440/).
-[^7]: Chan T.C.Y., et al. *Effect of corneal curvature on optical zone decentration and its impact on astigmatism and higher-order aberrations in SMILE and LASIK.* **Graefe's Archive for Clinical and Experimental Ophthalmology**, 2019;257(1):233–240. [PMID: 30368563](https://pubmed.ncbi.nlm.nih.gov/30368563/).
+[^7]: Chan T.C.Y., et al. *Effect of corneal curvature on optical zone decentration and its impact on astigmatism and higher-order aberrations in SMILE and LASIK.* Graefe's Archive for Clinical and Experimental Ophthalmology, 2019;257(1):233–240. [PMID: 30368563](https://pubmed.ncbi.nlm.nih.gov/30368563/).
 [^8]: Bühren J., et al. *Contribution of optical zone decentration and pupil dilation on the change of optical quality after myopic photorefractive keratectomy in a cat model.* **Journal of Refractive Surgery**, 2010;26(3):183–190. [PMID: 20229950](https://pubmed.ncbi.nlm.nih.gov/20229950/).
 [^9]: Chan A., et al. *Effect of preoperative pupil size on quality of vision after wavefront-guided LASIK.* **Ophthalmology**, 2011;118(4):736–741. [PMID: 21093922](https://pubmed.ncbi.nlm.nih.gov/21093922/).
 [^10]: Schallhorn S., et al. *The role of the mesopic pupil on patient-reported outcomes in young patients with myopia 1 month after wavefront-guided LASIK.* **Journal of Refractive Surgery**, 2014;30(3):159–165. [PMID: 24763720](https://pubmed.ncbi.nlm.nih.gov/24763720/).

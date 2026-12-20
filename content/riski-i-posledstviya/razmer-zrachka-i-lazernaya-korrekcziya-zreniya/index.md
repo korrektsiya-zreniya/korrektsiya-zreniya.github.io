@@ -70,13 +70,13 @@ keywords:
 
 ## Что считается «большим» зрачком
 
-- **Менее 6 мм** — обычно безопасно
-- **6-7 мм** — повышенный риск
-- **Более 7 мм** — высокий риск ночных нарушений
+- **Менее 6 мм**: обычно безопасно
+- **6-7 мм**: повышенный риск
+- **Более 7 мм**: высокий риск ночных нарушений
 
 ## Проблема: клиники игнорируют
 
-Оптики измеряют зрачок при обычном свете. Хирурги — часто тоже. Но для LASIK критически важен **размер зрачка в полной темноте (скотопический зрачок)**.
+Оптики измеряют зрачок при обычном свете. Хирурги — часто тоже. Но для LASIK критически важен размер зрачка в полной темноте (скотопический зрачок).
 
 <figure style="text-align: center;">
   <img src="/images/pupil_size_chart.webp" alt="График размера зрачка в зависимости от условий света">
@@ -94,4 +94,4 @@ keywords:
 1.  **FDA Checklist**: [FDA LASIK Surgery Checklist](http://www.fda.gov/MedicalDevices/ProductsandMedicalProcedures/SurgeryandLifeSupport/LASIK/ucm061325.htm) — Предупреждение о больших зрачках.
 2.  **Исследование Mayo Clinic**: [Mayo Clinic LASIK Risks](http://www.mayoclinic.com/health/lasik-surgery/MY00375/NSECTIONGROUP=2) — Упоминание о гало и бликах у пациентов с большими зрачками.
 3.  **Научная статья**: *Ocular surgery news, 2002*. "Accurate pupillometry is an essential part of the evaluation... a large pupil is the predominant factor leading to [night vision] problems."
-4.  **Связь размера зрачка и качества зрения**: [Pupil Size and LASIK](http://lasikcomplications.com/pupil-size-and-lasik.htm) — Обзор исследований.
+4.  Связь размера зрачка и качества зрения: [Pupil Size and LASIK](http://lasikcomplications.com/pupil-size-and-lasik.htm) — Обзор исследований.

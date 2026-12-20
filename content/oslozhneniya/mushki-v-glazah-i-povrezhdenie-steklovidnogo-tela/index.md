@@ -57,7 +57,7 @@ aliases:
 |---|---|---|
 | Наблюдение + адаптация | Мозг частично «отфильтровывает» стабильные мушки за месяцы | Не работает при ливне новых |
 | YAG-витреолизис | Лазерное дробление крупных помутнений | Только для плотных волокон далеко от сетчатки/центра; эффективность ограничена |
-| Витрэктомия | Хирургическое удаление геля — радикальное решение тяжёлых случаев | Реальные риски: катаракта, отслойка сетчатки, эндофтальмит |
+| Витрэктомия | Хирургическое удаление геля: радикальное решение тяжёлых случаев | Реальные риски: катаракта, отслойка сетчатки, эндофтальмит |
 
 Важно: витреоретинальный хирург должен сначала исключить свежие разрывы — лечение мушек без осмотра периферии с широким зрачком недопустимо.
 
@@ -65,7 +65,7 @@ aliases:
 
 > **«Я частично ослепла»** — спустя два года после LASIK задняя отслойка стекловидного тела в левом глазу, затем в правом. «Огромные чёрные круги и муть. Очки не исправляют, так как проблема внутри глаза. Никто не предупредил…»
 
-> **«Врач сказал, что я просто старею»** — внезапные большие вспышки в правом глазу через 6 лет после LASIK. До этого проблем не было.
+> «Врач сказал, что я просто старею» — внезапные большие вспышки в правом глазу через 6 лет после LASIK. До этого проблем не было.
 
 > **Отслойка сетчатки через 2 дня** — зрение стало искажаться и темнеть; потребовалась срочная операция, зрение осталось плохим.
 
@@ -83,10 +83,10 @@ aliases:
 
 ## Резюме
 
-- Механика доказуема: вакуумная деформация сжимает хрусталик и растягивает стекловидное тело — данные экспериментально-клинического исследования Mirshahi;[^2] профили давления инструментально измерены;[^1]
-- Частота ЗОСТ после фемто-LASIK в исследовании Osman — 85% через месяц;[^3] свежие данные Wang воспроизводят связь для трёх техник;[^5]
-- Конечная точка цепочки — отслойка сетчатки у предрасположенных глаз;[^6][^7]
-- Мушки сами по себе лечатся ограниченно; любое лечение — только после осмотра периферии;[^8]
+- Механика доказуема: вакуумная деформация сжимает хрусталик и растягивает стекловидное тело: данные экспериментально-клинического исследования Mirshahi;[^2] профили давления инструментально измерены;[^1]
+- Частота ЗОСТ после фемто-LASIK в исследовании Osman: 85% через месяц;[^3] свежие данные Wang воспроизводят связь для трёх техник;[^5]
+- Конечная точка цепочки: отслойка сетчатки у предрасположенных глаз;[^6][^7]
+- Мушки сами по себе лечатся ограниченно; любое лечение: только после осмотра периферии;[^8]
 - Вспышки + ливень новых мушек = срочный визит к ретинологу, счёт идёт на часы.
 
 *Материал носит информационный характер. Плановый контроль периферии глазного дна после коррекции — ежегодно.*
@@ -130,8 +130,8 @@ aliases:
 [^1]: Strohmaier C., et al. *Profiles of intraocular pressure in human donor eyes during femtosecond laser procedures — a comparative study.* **Investigative Ophthalmology & Visual Science**, 2013;54(1):522–528. [PMID: 23249707](https://pubmed.ncbi.nlm.nih.gov/23249707/).
 [^2]: Mirshahi A., Kohnen T. *Effect of microkeratome suction during LASIK on ocular structures.* **Ophthalmology**, 2005;112(4):645–649. [PMID: 15808256](https://pubmed.ncbi.nlm.nih.gov/15808256/).
 [^3]: Osman M.H., et al. *Incidence of Posterior Vitreous Detachment After Femtosecond LASIK Compared With Microkeratome LASIK.* **Cornea**, 2017;36(9):1036–1039. [PMID: 28708815](https://pubmed.ncbi.nlm.nih.gov/28708815/).
-[^4]: Luna J.D., et al. *Vitreoretinal alterations following laser in situ keratomileusis: clinical and experimental studies.* **Graefe's Archive for Clinical and Experimental Ophthalmology**, 2001;239(6):416–423. [PMID: 11561789](https://pubmed.ncbi.nlm.nih.gov/11561789/).
+[^4]: Luna J.D., et al. *Vitreoretinal alterations following laser in situ keratomileusis: clinical and experimental studies.* Graefe's Archive for Clinical and Experimental Ophthalmology, 2001;239(6):416–423. [PMID: 11561789](https://pubmed.ncbi.nlm.nih.gov/11561789/).
 [^5]: Wang W., et al. *Incidence of posterior vitreous detachment after three different types of laser refractive surgery.* **BMC Ophthalmology**, 2026. [PMID: 42477586](https://pubmed.ncbi.nlm.nih.gov/42477586/).
-[^6]: Arevalo J.F., et al. *Rhegmatogenous retinal detachment after LASIK for myopia of up to -10 diopters: 10 years of follow-up.* **Graefe's Archive for Clinical and Experimental Ophthalmology**, 2012;250(7):963–970. [PMID: 22218710](https://pubmed.ncbi.nlm.nih.gov/22218710/).
+[^6]: Arevalo J.F., et al. *Rhegmatogenous retinal detachment after LASIK for myopia of up to -10 diopters: 10 years of follow-up.* Graefe's Archive for Clinical and Experimental Ophthalmology, 2012;250(7):963–970. [PMID: 22218710](https://pubmed.ncbi.nlm.nih.gov/22218710/).
 [^7]: Arevalo J.F., et al. *Rhegmatogenous retinal detachment after laser-assisted in situ keratomileusis (LASIK) for the correction of myopia.* **Retina**, 2000;20(4):338–341. [PMID: 10950409](https://pubmed.ncbi.nlm.nih.gov/10950409/).
 [^8]: Albrecht M., et al. *Vision degrading myodesopsia from vitreous floaters in the young: An important aspect of myopia.* **Survey of Ophthalmology**, 2025;70(2):265–282. [PMID: 39424075](https://pubmed.ncbi.nlm.nih.gov/39424075/).

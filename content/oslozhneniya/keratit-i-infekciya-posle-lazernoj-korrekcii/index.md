@@ -28,8 +28,8 @@ slug: keratit-i-infekciya-posle-lazernoj-korrekcii
 
 Главная анатомическая уязвимость методики LASIK (включая вариации Femto-LASIK и «Супер-Фемто-Ласик») кроется в специфике заживления. Сформированный роговичный лоскут никогда не прирастает обратно до исходной монолитной прочности. Он удерживается лишь за счет тонкого слоя поверхностного эпителия по периферии среза и слабых межклеточных связей.
 
-- **Портал для патогенов на долгие годы:** Микротравма, попадание инородного тела или неосторожное трение глаза даже спустя 5–10 лет после вмешательства способны частично сместить край флэпа. Это открывает прямой канал внутрь роговицы.
-- **Инкубатор в интерфейсе:** Попав под лоскут, микроорганизмы оказываются в стромальном кармане — там тепло, влажно и практически отсутствует прямой доступ клеток иммунной системы.
+- Портал для патогенов на долгие годы: Микротравма, попадание инородного тела или неосторожное трение глаза даже спустя 5–10 лет после вмешательства способны частично сместить край флэпа. Это открывает прямой канал внутрь роговицы.
+- **Инкубатор в интерфейсе:** Попав под лоскут, микроорганизмы оказываются в стромальном кармане: там тепло, влажно и практически отсутствует прямой доступ клеток иммунной системы.
 - **Барьер для местной терапии:** Сам роговичный клапан становится механическим щитом, который защищает колонию микробов от антибактериальных глазных капель. Препараты омывают поверхность эпителия, в то время как бактериальный очаг в строме продолжает бесконтрольно увеличиваться.
 
 При методике SMILE лоскута нет, однако инфекция может проникнуть через операционный разрез (2–4 мм) в интрастромальный карман, откуда извлекалась лентикула. В случае поверхностных методов (ФРК, SmartSurfACE, TransPRK) воротами служит обширная деэпителизированная раневая поверхность, пока она находится под защитной контактной линзой.
@@ -55,7 +55,7 @@ slug: keratit-i-infekciya-posle-lazernoj-korrekcii
 
 ## 3. Противопоказания: Почему нельзя при ВИЧ?
 
-Вопрос о том, **почему при ВИЧ-инфекции нельзя делать лазерную коррекцию зрения**, напрямую связан с иммунобиологией заживления тканей.
+Вопрос о том, почему при ВИЧ-инфекции нельзя делать лазерную коррекцию зрения, напрямую связан с иммунобиологией заживления тканей.
 
 Лазерная коррекция — это не просто моделирование формы роговицы, а нанесение дозированной хирургической травмы. Чтобы края реза закрылись, эпителий восстановился, а условно-патогенные бактерии с конъюнктивы не проникли в строму, необходима адекватная фагоцитарная активность и слаженная реакция Т-лимфоцитов.
 
@@ -73,7 +73,7 @@ slug: keratit-i-infekciya-posle-lazernoj-korrekcii
    - Инфицирование нередко происходит при контакте с органическими материалами (ветки деревьев, почва, растительная пыль).
    - Характеризуются медленным началом, инфильтратами с «перистыми» неровными краями и наличием мелких отсевов (сателлитов). 
    - Крайне устойчивы к противогрибковым средствам; в запущенных ситуациях спасение глаза требует полной ампутации лоскута.
-3. **Атипичные микобактерии (Mycobacterium chelonae, Mycobacterium fortuitum):**
+3. Атипичные микобактерии (Mycobacterium chelonae, Mycobacterium fortuitum):
    - Источником может служить загрязненная дистиллированная вода, увлажнители воздуха или погрешности в стерилизации микрохирургических инструментов.
    - Дают отсроченную симптоматику: воспаление проявляется спустя 2–8 недель после вмешательства в виде множественных белых точечных очагов вдоль края лоскута. Стандартные капли на них не действуют.
 4. **Вирусы и простейшие:**
@@ -98,6 +98,6 @@ _Инфекционные осложнения — один из самых оп
 
 ## Источники
 
-[^1]: Ortega-Usobiaga J., Llovet-Osuna F., Djodeyre M.R., et al. *Incidence of corneal infections after laser in situ keratomileusis and surface ablation when moxifloxacin and tobramycin are used as postoperative treatment.* **Journal of Cataract and Refractive Surgery**, 2015;41(6):1210–1216. [PMID: 26096523](https://pubmed.ncbi.nlm.nih.gov/26096523/).
-[^2]: Schallhorn J.M., Schallhorn S.C., Hettinger K., Hannan S. *Infectious keratitis after laser vision correction: Incidence and risk factors.* **Journal of Cataract and Refractive Surgery**, 2017;43(4):473–479. [PMID: 28532931](https://pubmed.ncbi.nlm.nih.gov/28532931/).
-[^3]: Garcerant D., Cabrera-Aguas M., et al. *Late onset of microbial keratitis after laser in situ keratomileusis surgery: case series.* **Journal of Cataract and Refractive Surgery**, 2021. [PMID: 34292889](https://pubmed.ncbi.nlm.nih.gov/34292889/).
+[^1]: Ortega-Usobiaga J., Llovet-Osuna F., Djodeyre M.R., et al. *Incidence of corneal infections after laser in situ keratomileusis and surface ablation when moxifloxacin and tobramycin are used as postoperative treatment.* Journal of Cataract and Refractive Surgery, 2015;41(6):1210–1216. [PMID: 26096523](https://pubmed.ncbi.nlm.nih.gov/26096523/).
+[^2]: Schallhorn J.M., Schallhorn S.C., Hettinger K., Hannan S. *Infectious keratitis after laser vision correction: Incidence and risk factors.* Journal of Cataract and Refractive Surgery, 2017;43(4):473–479. [PMID: 28532931](https://pubmed.ncbi.nlm.nih.gov/28532931/).
+[^3]: Garcerant D., Cabrera-Aguas M., et al. *Late onset of microbial keratitis after laser in situ keratomileusis surgery: case series.* Journal of Cataract and Refractive Surgery, 2021. [PMID: 34292889](https://pubmed.ncbi.nlm.nih.gov/34292889/).

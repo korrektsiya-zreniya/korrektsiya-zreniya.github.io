@@ -19,7 +19,7 @@ aliases:
 
 ## Масштаб проблемы: цифры
 
-- **Хроническая боль после LASIK** — до 6% пациентов по данным офтальмологических серий; нейропатический характер боли признаётся в новых критериях diagnosis[^1].
+- **Хроническая боль после LASIK**: до 6% пациентов по данным офтальмологических серий; нейропатический характер боли признаётся в новых критериях diagnosis[^1].
 - **PROWL (FDA, 2017):** у 43–46% пациентов появились новые зрительные симптомы; корреляция между симптомами и «удовлетворённостью» слабее, чем ожидал регулятор[^2].
 - **35 задокументированных суицидов** зафиксировала Паула Кофер с 2008 года среди пострадавших от LASIK (личные записи, книга, гл. 7)[^1]. Официальной статистики не существует — niemand считает эти случаи системно.
 - Офтальмологическая литература фиксирует связи: снижение качества жизни, депрессивная симптоматика и суицидальные мысли у пациентов с тяжёлым сухим глазом и нейропатической болью[^3].
@@ -44,18 +44,18 @@ aliases:
 
 ## Истории из книги и отзывов
 
-- **Медсестра:** после LASIK — тяжёлая депрессия, госпитализация в психиатрическую больницу[^1].
+- **Медсестра:** после LASIK: тяжёлая депрессия, госпитализация в психиатрическую больницу[^1].
 - **Родители молодого человека**, который покончил с собой, когда LASIK разрушил его мечту стать врачом[^1].
 - **Программист Сбера** ([полная история](/programmer-sber-poteryal-zrenie-posle-lasik/)): ghosting на коде → потеря карьеры → тяжёлая тревога.
 - **Водитель из Новосибирска** ([история](/novosibirec-zhaluetsya-na-krugi-i-slivshiesya-cveta-posle-lasik/)): сливающиеся светофоры → невозможность работать → панические атаки.
 
 ## Что делать: план для тех, кто в тяжёлом состоянии
 
-1. **Признайте: боль реальна.** Нейропатическая глазная боль — признанная нозология. Обращайтесь к специалистам по глазной боли и нейропатической боли, а не только «к очередному офтальмологу».
-2. **Зафиксируйте состояние документально** у независимого врача (не в оперировавшей клинике) — [пошаговый план](/chto-delat-esli/esli-posle-lkz-stalo-huzhe/).
-3. **Психиатрическая/психологическая помощь — не признание слабости.** При суицидальных мыслях — горячая линия (8-800-2000-122 — бесплатная круглосуточная в РФ), психиатр, поддержка близких.
-4. **Сообщество.** Группы пострадавших — где не придётся объяснять заново, почему «немного помутнения» это катастрофа: [чаты и группы](/telegram-gruppa-postradavshie-ot-lazernoy-korrekcii/), [группа LASIK Complications](/gruppy-i-chaty-postradavshih-ot-lkz/).
-5. **Юридические шаги дают чувство контроля** — претензия, экспертиза, Росздравнадзор: [статистика судов](/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/).
+1. **Признайте: боль реальна.** Нейропатическая глазная боль: признанная нозология. Обращайтесь к специалистам по глазной боли и нейропатической боли, а не только «к очередному офтальмологу».
+2. **Зафиксируйте состояние документально** у независимого врача (не в оперировавшей клинике): [пошаговый план](/chto-delat-esli/esli-posle-lkz-stalo-huzhe/).
+3. Психиатрическая/психологическая помощь: не признание слабости. При суицидальных мыслях — горячая линия (8-800-2000-122 — бесплатная круглосуточная в РФ), психиатр, поддержка близких.
+4. **Сообщество.** Группы пострадавших: где не придётся объяснять заново, почему «немного помутнения» это катастрофа: [чаты и группы](/telegram-gruppa-postradavshie-ot-lazernoy-korrekcii/), [группа LASIK Complications](/gruppy-i-chaty-postradavshih-ot-lkz/).
+5. **Юридические шаги дают чувство контроля**: претензия, экспертиза, Росздравнадзор: [статистика судов](/sudebnye-dela/statistika-sudebnyh-del-lazernaya-korrekciya-zreniya/).
 
 ## Если вы ещё только думаете об операции
 
@@ -65,7 +65,7 @@ aliases:
 
 - [Расследование доктора Оза: суициды после LASIK](/suizidy-posle-lasik-rassledovanie-oz/)
 
-- [Депрессия и суициды после лазерной коррекции](/depressiya-posle-lazernoj-korrekczii-zreniya/) — полная статья (3 300 слов)
+- [Депрессия и суициды после лазерной коррекции](/depressiya-posle-lazernoj-korrekczii-zreniya/): полная статья (3 300 слов)
 - [ПТСР после ЛКЗ](/ptsr-posle-lazernoj-korrekcii-zreniya/)
 - [Почему пациенты боятся говорить об осложнениях](/pochemu-pacienty-boyatsya-govorit-ob-oslozhneniyah/)
 - [Психологические последствия ЛКЗ](/psihologiya-posle-lkz/)
@@ -75,4 +75,4 @@ aliases:
 [^1]: Waxler M., Cofer P. *The Unsightly Truth of Laser Vision Correction.* 2024, гл. 7. [Русский перевод](/kniga-pravda-o-lazernoj-korrekcii/glava-7-skrytye-narusheniya-posle-lasik/).
 [^2]: Eydelman M., Hilmantel G., Tarver M.E., et al. *Symptoms and Satisfaction of Patients in the PROWL Studies.* **JAMA Ophthalmology**, 2017;135(1):13–22. [PMID: 27893066](https://pubmed.ncbi.nlm.nih.gov/27893066/)
 [^3]: Levitt A.E., Galor A., Weiss J.S., et al. *Chronic dry eye symptoms after LASIK: parallels and lessons to be learned from other persistent post-operative pain disorders.* **Molecular Pain**, 2015;11:21. [PMID: 25896684](https://pubmed.ncbi.nlm.nih.gov/25896684/)
-[^4]: Hall R.C.W., et al. *LASIK: An Investigation of the Medical, Legal and Psychiatric Consequences of Refractive Surgery.* **Journal of the American Academy of Psychiatry and Law**, 2021;49(2).
+[^4]: Hall R.C.W., et al. *LASIK: An Investigation of the Medical, Legal and Psychiatric Consequences of Refractive Surgery.* Journal of the American Academy of Psychiatry and Law, 2021;49(2).

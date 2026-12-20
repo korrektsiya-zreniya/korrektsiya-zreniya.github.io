@@ -32,8 +32,8 @@ aliases:
 
 Расшифровка для пациента:
 
-- лоскут **не срастается** с ложем как живая ткань — он лишь «приклеен» тонким слоем рубца и эпителия по краю;
-- прочность границы — около 2% от интактной роговицы;
+- лоскут **не срастается** с ложем как живая ткань: он лишь «приклеен» тонким слоем рубца и эпителия по краю;
+- прочность границы: около 2% от интактной роговицы;
 - **заживление не улучшается со временем**: через 6,5 лет граница так же слаба, как в первый месяц.
 
 Математическая модель Райнштайна (J Refract Surg, 2013) подтверждает расчётно: после LASIK относительная остаточная прочность роговицы ниже, чем после поверхностных процедур, — разрез через строму необратимо ослабляет конструкцию;[^2] морфологическую основу этого показали конфокальные и ультраструктурные исследования Доусона: на границе лоскута сохраняется постоянный «шов» из изменённого коллагена без нормального восстановления.[^3]
@@ -42,8 +42,8 @@ aliases:
 
 | Миф | Данные |
 |---|---|
-| «Заживает за 2 недели» | Эпителизация края — да; прочность — 2,4% навсегда[^1] |
-| «Через год глаз как новый» | Граница лоскута — пожизненная линия разлома[^1][^2] |
+| «Заживает за 2 недели» | Эпителизация края: да; прочность: 2,4% навсегда[^1] |
+| «Через год глаз как новый» | Граница лоскута: пожизненная линия разлома[^1][^2] |
 | «Травмоопасность проходит» | Задокументированы дислокации через 16, 20 и 24 года[^4][^5] |
 
 Клинические серии подтверждают механику: хирургический обзор Фернандес-Барриентоса (66 случаев поздних травматических смещений) показал, что даже спустя годы лоскут смещается от бытовой травмы, а лечение осложняется [врастанием эпителия](/vrastanie-epiteliya-pod-loskut-posle-lasik/);[^6] описаны нетравматические двусторонние дислокации спустя 20 лет (Ren) — просто от отёка или трения век;[^7] свежий случай Zhang — смещение + вторичное врастание эпителия через **24 года** после операции.[^8]
@@ -54,7 +54,7 @@ aliases:
 
 > «Мой самый продолжительный период подъёма лоскута составляет **12 лет**, и это было сделано очень легко».
 
-**Доктор Самир А. Мелки, Гарвардская медицинская школа:**
+Доктор Самир А. Мелки, Гарвардская медицинская школа:
 
 > «Эти клапаны можно поднимать вечно, и я думаю, что они могут смещаться вечно».
 
@@ -62,10 +62,10 @@ aliases:
 
 ## Практические последствия
 
-- Контактные виды спорта (бокс, борьба, боевые искусства) — пожизненный риск смещения;[разбор](/lazernaya-korrekcziya-zreniya-i-sport/)
-- Бытовые травмы реальны: палец ребёнка в глаз, угол папки/дверцы, ветка, собачья лапа — все случаи задокументированы в литературе;[^6][^7]
-- При любой значимой травме глаза после LASIK врач обязан предполагать дислокацию лоскута — и проверять это первым делом;[^6]
-- Профессии с риском удара по глазу — учитывать до операции ([военные/летчики](/lkz-voennym-letchikam-mvd/), [работа в пыли](/rabota-v-pyli-posle-lazernoj-korrekcii/)).
+- Контактные виды спорта (бокс, борьба, боевые искусства): пожизненный риск смещения;[разбор](/lazernaya-korrekcziya-zreniya-i-sport/)
+- Бытовые травмы реальны: палец ребёнка в глаз, угол папки/дверцы, ветка, собачья лапа: все случаи задокументированы в литературе;[^6][^7]
+- При любой значимой травме глаза после LASIK врач обязан предполагать дислокацию лоскута: и проверять это первым делом;[^6]
+- Профессии с риском удара по глазу: учитывать до операции ([военные/летчики](/lkz-voennym-letchikam-mvd/), [работа в пыли](/rabota-v-pyli-posle-lazernoj-korrekcii/)).
 
 ## Вывод
 
@@ -117,8 +117,8 @@ aliases:
 [^1]: Schmack I., et al. *Cohesive tensile strength of human LASIK wounds with histologic, ultrastructural, and clinical correlations.* **Journal of Refractive Surgery**, 2005;21(5):433–445. [PMID: 16209440](https://pubmed.ncbi.nlm.nih.gov/16209440/).
 [^2]: Reinstein D.Z., et al. *Mathematical model to compare the relative tensile strength of the cornea after PRK, LASIK, and small incision lenticule extraction.* **Journal of Refractive Surgery**, 2013;29(7):454–460. [PMID: 23820227](https://pubmed.ncbi.nlm.nih.gov/23820227/).
 [^3]: Dawson D.G., et al. *Ex vivo confocal microscopy of human LASIK corneas with histologic and ultrastructural correlation.* **Ophthalmology**, 2005;112(4):634–644. [PMID: 15808255](https://pubmed.ncbi.nlm.nih.gov/15808255/).
-[^4]: Carranza-Casas M., et al. *Management of late traumatic LASIK flap dislocation related to dog scratch 16 years postoperatively.* **American Journal of Ophthalmology Case Reports**, 2022;25:101270. [PMID: 35169656](https://pubmed.ncbi.nlm.nih.gov/35169656/).
-[^5]: Zhang X., et al. *Late-onset traumatic corneal flap dislocation and secondary epithelial ingrowth 24 years after LASIK.* **American Journal of Ophthalmology Case Reports**, 2024;36:102180. [PMID: 39429624](https://pubmed.ncbi.nlm.nih.gov/39429624/).
+[^4]: Carranza-Casas M., et al. *Management of late traumatic LASIK flap dislocation related to dog scratch 16 years postoperatively.* American Journal of Ophthalmology Case Reports, 2022;25:101270. [PMID: 35169656](https://pubmed.ncbi.nlm.nih.gov/35169656/).
+[^5]: Zhang X., et al. *Late-onset traumatic corneal flap dislocation and secondary epithelial ingrowth 24 years after LASIK.* American Journal of Ophthalmology Case Reports, 2024;36:102180. [PMID: 39429624](https://pubmed.ncbi.nlm.nih.gov/39429624/).
 [^6]: Fernández-Barrientos Y., et al. *Efficacy and Safety of Surgically Managed Late Traumatic LASIK Flap Displacements in a Study of 66 Cases.* **Journal of Refractive Surgery**, 2022;38(4):270–276. [PMID: 35412921](https://pubmed.ncbi.nlm.nih.gov/35412921/).
 [^7]: Ren D., et al. *Non-traumatic bilateral corneal flap dislocation 20 years after LASIK.* **BMC Ophthalmology**, 2025;25(1):608. [PMID: 41168723](https://pubmed.ncbi.nlm.nih.gov/41168723/).
 [^8]: Prat D., et al. *Epithelial ingrowth after late traumatic femtosecond laser-assisted laser in situ keratomileusis flap dislocation.* **Journal of Cataract & Refractive Surgery**, 2019;45(12):1830–1832. [PMID: 31856997](https://pubmed.ncbi.nlm.nih.gov/31856997/).

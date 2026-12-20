@@ -68,7 +68,7 @@ keywords:
 Гистологические работы Ингрид Шмак (Ingrid Schmack) показали, что интерфейс LASIK восстанавливает лишь малую долю исходной прочности стромы — лоскут десятилетиями остаётся структурно «приложенным», а не сращённым.[^16] Отсюда два следствия для горизонта 10+ лет:
 
 - травма (ветка, локоть ребёнка, подушка безопасности) способна сместить лоскут в любой момент жизни;
-- докоррекция возможна поднятием старого лоскута даже спустя десятилетие — серия Алан Кастер (Alan Caster) подтверждила осуществимость flap lift через 10+ лет после первичной операции.[^17]
+- докоррекция возможна поднятием старого лоскута даже спустя десятилетие: серия Алан Кастер (Alan Caster) подтверждила осуществимость flap lift через 10+ лет после первичной операции.[^17]
 
 То есть лоскут — это не зажившая рана, а постоянная конструктивная особенность глаза, которую нужно учитывать всю жизнь: в спорте, в быту, при любых будущих глазных операциях.
 
@@ -99,12 +99,12 @@ keywords:
 
 ## Резюме
 
-- Регресс — самое частое отдалённое последствие: значимая часть пациентов за 5–10 лет теряет часть достигнутого эффекта;[^1][^2][^3]
+- Регресс: самое частое отдалённое последствие: значимая часть пациентов за 5–10 лет теряет часть достигнутого эффекта;[^1][^2][^3]
 - Эктазия может дебютировать через годы после «идеального» первого года; решают параметры первой операции (PTA, остаточное ложе, томография).[^4][^6][^7]
 - Роговица через 10 лет несёт структурный след: дефицит кератоцитов, неполная реиннервация, изменённая задняя поверхность.[^9][^11][^13]
 - Будущая катаракта на прооперированной роговице = повышенный риск ошибки расчёта ИОЛ.[^14][^15]
 - Лоскут никогда не срастается полностью и всю жизнь остаётся зоной травматического риска.[^16]
-- Пресбиопия после 40 ставит очки обратно всем; «решение навсегда» — маркетинговая формула, а не медицинская.[^3]
+- Пресбиопия после 40 ставит очки обратно всем; «решение навсегда»: маркетинговая формула, а не медицинская.[^3]
 
 *Материал носит информационный характер и не заменяет консультацию офтальмолога.*
 
@@ -135,15 +135,15 @@ keywords:
 <div class="related-block">
 **Важно по теме:**
 
-- [Регресс зрения после лазерной коррекции](/regress-zreniya-posle-lkz/) — механизм и статистика возврата минуса
-- [Почему после ЛКЗ падает зрение](/pochemu-posle-lkz-padaet-zrenie-regress/) — все причины дрейфа
+- [Регресс зрения после лазерной коррекции](/regress-zreniya-posle-lkz/): механизм и статистика возврата минуса
+- [Почему после ЛКЗ падает зрение](/pochemu-posle-lkz-padaet-zrenie-regress/): все причины дрейфа
 - [Откат зрения после лазерной коррекции](/otkat-zreniya-posle-lazernoj-korrekcii/)
-- [На сколько лет хватает лазерной коррекции](/na-skolko-let-hvataet-lazernoj-korrekcii-zreniya/) — честные сроки
-- [Последствия через 10–20 лет](/zrenie-cherez-10-20-let-posle-lkz/) — смежный разбор
+- [На сколько лет хватает лазерной коррекции](/na-skolko-let-hvataet-lazernoj-korrekcii-zreniya/): честные сроки
+- [Последствия через 10–20 лет](/zrenie-cherez-10-20-let-posle-lkz/): смежный разбор
 - [Кератоконус/эктазия после ЛКЗ](/keratokonus-posle-lazernoj-korrekczii-zreniya/)
 - [Катаракта после лазерной коррекции](/katarakta-posle-lazernoj-korrekczii-zreniya/) и [замена хрусталика после ЛКЗ](/zamena-hrustalika-posle-lazernoj-korrekcii/)
-- [Нервы роговицы не восстанавливаются](/nervy-rogovicy-ne-vosstanavlivayutsya/) — корень хронической сухости
-- [Можно ли делать ЛКЗ второй раз](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/) — цена докоррекции
+- [Нервы роговицы не восстанавливаются](/nervy-rogovicy-ne-vosstanavlivayutsya/): корень хронической сухости
+- [Можно ли делать ЛКЗ второй раз](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/): цена докоррекции
 </div>
 
 ## Источники
@@ -155,9 +155,9 @@ keywords:
 [^5]: Randleman J.B., et al. *Risk assessment for ectasia after corneal refractive surgery.* **Ophthalmology**, 2008;115(1):37–50. [PMID: 17624434](https://pubmed.ncbi.nlm.nih.gov/17624434/).
 [^6]: Santhiago M.R., et al. *Association between the percent tissue altered and post-laser in situ keratomileusis ectasia in eyes with normal preoperative topography.* **American Journal of Ophthalmology**, 2014;158(1):87–95.e1. [PMID: 24727263](https://pubmed.ncbi.nlm.nih.gov/24727263/).
 [^7]: Masarwa D., et al. *Tomographic Predictors of Ectasia Development After Keratorefractive Surgery.* **Cornea**, 2024;43(5):545–551. [PMID: 38275916](https://pubmed.ncbi.nlm.nih.gov/38275916/).
-[^8]: Wagner F.M., et al. *Iatrogenic Keratectasia after Refractive Surgery — Causes, Prophylaxis, Therapy.* **Klinische Monatsblätter für Augenheilkunde**, 2023;240(6):783–794. [PMID: 37348513](https://pubmed.ncbi.nlm.nih.gov/37348513/).
+[^8]: Wagner F.M., et al. *Iatrogenic Keratectasia after Refractive Surgery — Causes, Prophylaxis, Therapy.* Klinische Monatsblätter für Augenheilkunde, 2023;240(6):783–794. [PMID: 37348513](https://pubmed.ncbi.nlm.nih.gov/37348513/).
 [^9]: Erie J.C., et al. *Long-term keratocyte deficits in the corneal stroma after LASIK.* **Ophthalmology**, 2004;111(7):1356–1361. [PMID: 15234137](https://pubmed.ncbi.nlm.nih.gov/15234137/).
-[^10]: Erie J.C., et al. *Long-term corneal keratocyte deficits after photorefractive keratectomy and laser in situ keratomileusis.* **Transactions of the American Ophthalmological Society**, 2005;103:56–66. [PMID: 17057788](https://pubmed.ncbi.nlm.nih.gov/17057788/).
+[^10]: Erie J.C., et al. *Long-term corneal keratocyte deficits after photorefractive keratectomy and laser in situ keratomileusis.* Transactions of the American Ophthalmological Society, 2005;103:56–66. [PMID: 17057788](https://pubmed.ncbi.nlm.nih.gov/17057788/).
 [^11]: Calvillo M.P., et al. *Corneal reinnervation after LASIK: prospective 3-year longitudinal study.* **Investigative Ophthalmology & Visual Science**, 2004;45(11):3991–3996. [PMID: 15505047](https://pubmed.ncbi.nlm.nih.gov/15505047/).
 [^12]: Erie J.C., et al. *Recovery of corneal subbasal nerve density after PRK and LASIK.* **American Journal of Ophthalmology**, 2005;140(6):1059–1064. [PMID: 16376651](https://pubmed.ncbi.nlm.nih.gov/16376651/).
 [^13]: Dai M.L., et al. *Posterior corneal surface differences between non-laser in situ keratomileusis (LASIK) and 10-year post-LASIK myopic eyes.* **Acta Ophthalmologica**, 2018;96(2):e127–e133. [PMID: 29064187](https://pubmed.ncbi.nlm.nih.gov/29064187/).

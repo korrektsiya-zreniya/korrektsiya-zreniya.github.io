@@ -88,7 +88,7 @@ aliases:
 **Важно по теме:**
 - [Двоение после лазерной коррекции](/dvoenie-v-glazah-diplopiya-posle-lazernoj-korrekcii/)
 - [Гостинг и двоение после LASIK](/ghosting-dvoenie-posle-lasik/)
-- [Белые буквы двоятся — гостинг](/belye-bukvy-dvoyatsya-ghosting-posle-lasik/)
+- [Белые буквы двоятся: гостинг](/belye-bukvy-dvoyatsya-ghosting-posle-lasik/)
 - [Двоение и засветы днём после ЛКЗ](/dvoenie-i-zasvety-dnem-posle-lkz/)
 - [Старберсты и вертикальное двоение](/starburst-i-vertikalnoe-dvoenie/)
 - [Кастомизированные волновые склеральные линзы](/kastomizirovannye-skleralnye-linzy-s-korrekcziej-aberraczij-paczientam-posle-lkz/)

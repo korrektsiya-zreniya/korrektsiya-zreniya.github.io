@@ -139,6 +139,6 @@ keywords:
 - [Часть 4: истории 31–37](/neudachnaya-lazernaya-korrekciya-otzyvy-chast-4/)
 - [Часть 5: истории 40–49](/neudachnaya-lazernaya-korrekciya-otzyvy-chast-5/)
 
-- [Отзывы: реальные истории пациентов — обзорная статья](/otzyvy-o-lazernoj-korrekczii-zreniya-realnye-istorii/)
+- [Отзывы: реальные истории пациентов: обзорная статья](/otzyvy-o-lazernoj-korrekczii-zreniya-realnye-istorii/)
 
 *Отзывы публикуются как цитирование первоисточников в образовательных целях. Материал носит информационный характер и не заменяет консультацию врача.*

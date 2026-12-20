@@ -27,8 +27,8 @@ LASIK в 25 лет обещает зрение «на всю жизнь». Ре�
 
 Катаракта — возрастное помутнение хрусталика; у всех, кто живёт достаточно долго, наступает момент замены хрусталика на искусственный (ИОЛ). Проблема после LASIK не в том, что «катаракта придёт обязательно» (она приходит у всех), а в двух вещах:
 
-1. **Расчёт оптической силы ИОЛ становится ненадёжным** — главный документированный эффект;
-2. **Измерение внутриглазного давления искажено** — риск пропуска глаукомы ([подробно](/glaukoma-posle-lazernoj-korrekczii/)).
+1. Расчёт оптической силы ИОЛ становится ненадёжным: главный документированный эффект;
+2. **Измерение внутриглазного давления искажено**: риск пропуска глаукомы ([подробно](/glaukoma-posle-lazernoj-korrekczii/)).
 
 Утверждения о «катаракте на 10–15 лет раньше» встречаются в литературе мнений, но строгие популяционные данные это не подтвердили. Честнее другая формулировка: у части пациентов стероидные капли после операции — известный фактор помутнения хрусталика, особенно при длительных схемах.
 
@@ -47,7 +47,7 @@ LASIK в 25 лет обещает зрение «на всю жизнь». Ре�
 - Руководящий обзор Ting (Current Opinion in Ophthalmology, 2024): катарактальная хирургия после корнеальной коррекции требует предоперационного планирования особого класса.[^3]
 - Японское исследование Gettinger (Scientific Reports, 2024) на пост-LASIK глазах: новейшие no-history формулы дают приемлемую точность, но лишь при наличии полного набора современных измерений.[^4]
 
-## K-Card: почему дооперационная кератометрия — золото
+## K-Card: почему дооперационная кератометрия: золото
 
 Самые точные методы расчёта («history formulas») используют **дооперационную кератометрию и рефракцию**. Проблема:
 
@@ -69,9 +69,9 @@ LASIK в 25 лет обещает зрение «на всю жизнь». Ре�
 ## Резюме
 
 - Катаракту лазер не вызывает, но делает её хирургию сложнее: расчёт ИОЛ менее точен;[^1][^2][^3]
-- Стероидные капли после операции — известный фактор риска помутнения хрусталика при длительном применении;
+- Стероидные капли после операции: известный фактор риска помутнения хрусталика при длительном применении;
 - No-history формулы работают, но history-данные дают лучший результат;[^4]
-- K-Card (дооперационная кератометрия + рефракция) — документ, который стоит получить немедленно;
+- K-Card (дооперационная кератометрия + рефракция): документ, который стоит получить немедленно;
 - Пожизненный учёт: искажённая тонометрия, специальные формулы, опытный хирург.
 
 *Материал носит информационный характер.*
@@ -111,7 +111,7 @@ LASIK в 25 лет обещает зрение «на всю жизнь». Ре�
 
 ## Источники
 
-[^1]: Stopyra W., Zhu X., Grzybowski A., et al. *Review of intraocular lens power calculation formulas in eyes after corneal refractive surgery.* **Graefe's Archive for Clinical and Experimental Ophthalmology**, 2026;264(2):473–487. [PMID: 41273408](https://pubmed.ncbi.nlm.nih.gov/41273408/).
+[^1]: Stopyra W., Zhu X., Grzybowski A., et al. *Review of intraocular lens power calculation formulas in eyes after corneal refractive surgery.* Graefe's Archive for Clinical and Experimental Ophthalmology, 2026;264(2):473–487. [PMID: 41273408](https://pubmed.ncbi.nlm.nih.gov/41273408/).
 [^2]: Pantanelli S.M., Lin C.C., Al-Mohtaseb Z., et al. *Intraocular Lens Power Calculation in Eyes with Previous Excimer Laser Surgery for Myopia: A Report by the American Society of Cataract and Refractive Surgery.* **Ophthalmology**, 2021;128(5):781–792. [PMID: 33500124](https://pubmed.ncbi.nlm.nih.gov/33500124/).
 [^3]: Ting D., Gatinel D., Ang M., et al. *Cataract surgery after corneal refractive surgery: preoperative considerations and management.* **Current Opinion in Ophthalmology**, 2024;35(1):4–10. [PMID: 37962882](https://pubmed.ncbi.nlm.nih.gov/37962882/).
 [^4]: Gettinger K., Masui S., Omoto M., et al. *Accuracy of recent intraocular lens power calculation methods in post-myopic LASIK eyes.* **Scientific Reports**, 2024;14(1):26560. [PMID: 39489786](https://pubmed.ncbi.nlm.nih.gov/39489786/).

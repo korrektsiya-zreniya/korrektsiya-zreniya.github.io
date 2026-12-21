@@ -359,7 +359,7 @@ aliases:
 - [Почему сами врачи в очках](/pochemu-oftalmologi-ne-delayut-lkz/)
 - [«Мне предлагали сделать бесплатно, но я отказался»](/oftalmologam-predlagayut-lkz-besplatno-no-oni-ne-delayut/)
 - [Эктазия роговицы после ЛКЗ](/oslozhneniya/ektaziya-rogovicy-posle-lazernoj-korrekczii-zreniya/)
-- [Противопоказания к лазерной коррекции зрения](/protivopokazaniya-k-lazernoj-korrekcii-zreniya/)
+- [Противопоказания к лазерной коррекции зрения](/calculator-riska-lazernoy-korrekcii-zreniya/)
 
 ## Что показывают исследования
 

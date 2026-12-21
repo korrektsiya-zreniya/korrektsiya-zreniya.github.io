@@ -125,7 +125,7 @@ aliases:
 
 ## См. также
 
-- [Противопоказания к лазерной коррекции: расчет риска онлайн](/protivopokazaniya-k-lazernoj-korrekcii-zreniya/)
+- [Противопоказания к лазерной коррекции: расчет риска онлайн](/calculator-riska-lazernoy-korrekcii-zreniya/)
 - [Какой метод лазерной коррекции выбрать: LASIK, SMILE или ФРК?](/kakoj-metod-lazernoj-korrekcii-vybrat/)
 - [Спортсмены после лазерной коррекции](/sportsmeny-posle-lazernoj-korrekcii-zreniya/)
 

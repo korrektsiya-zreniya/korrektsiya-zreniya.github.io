@@ -112,7 +112,7 @@ aliases:
 <div class="related-block">
 **Важно по теме:**
 
-- [Полный список противопоказаний](/protivopokazaniya-k-lazernoj-korrekcii-zreniya/)
+- [Полный список противопоказаний](/calculator-riska-lazernoy-korrekcii-zreniya/)
 - [Кератоэктазия](/ektaziya-rogovicy-posle-lasik/)
 - [Почему не стоит делать при большом зрачке](/pochemu-ne-stoit-delat-lkz-razmer-zrachka/)
 - [Бесплатная диагностика: в чём подвох](/besplatnaya-diagnostika-pered-lkz-podvoh/)

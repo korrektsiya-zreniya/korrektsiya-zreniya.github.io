@@ -18,7 +18,7 @@ keywords:
 
 aliases:
   - /ogranicheniya-posle-lkz-polnyy-spisok/
-  - /oslozhneniya/ogranicheniya-posle-lazernoj-korrekcii-zreniya/
+  - /oslozhneniya/ogranicheniya-posle-lazernoy-korrektsii/
   - /riski-i-posledstviya/chto-nelzya-delat-posle-lazernoj-korrekcii/
   - /пожизненные-ограничения-что-вам-нельзя-будет-делать-после-лкз/
 ---

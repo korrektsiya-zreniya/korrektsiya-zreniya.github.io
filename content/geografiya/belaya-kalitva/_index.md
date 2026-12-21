@@ -36,7 +36,7 @@ keywords:
 
 ## Перед операцией
 
-- Пройдите [калькулятор противопоказаний](/protivopokazaniya-k-lazernoj-korrekcii-zreniya/);
+- Пройдите [калькулятор противопоказаний](/calculator-riska-lazernoy-korrekcii-zreniya/);
 - Изучите [полный список осложнений](/oslozhneniya/) — с механикой каждого;
 - Прочитайте [отзывы спустя много лет](/lazernaya-korrekciya-zreniya-otzyvy-spustya-mnogo-let/), а не первые дни;
 - Задайте себе вопрос: очки вас чем не устраивают? Обратимой альтернативе.

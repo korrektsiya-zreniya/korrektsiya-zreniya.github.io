@@ -63,6 +63,16 @@
     ],
     "redirects": [
       {
+        "source": "/ogranicheniya-posle-lazernoj-korrekcii-zreniya/",
+        "destination": "/ogranicheniya-posle-lazernoy-korrektsii/",
+        "type": 301
+      },
+      {
+        "source": "/ogranicheniya-posle-lazernoj-korrekcii-zreniya",
+        "destination": "/ogranicheniya-posle-lazernoy-korrektsii/",
+        "type": 301
+      },
+      {
         "source": "/pozharickij-m-d-otzyvy-paczientov-i-otvety-klinik/",
         "destination": "/pozharitsky-md-otzyvy/",
         "type": 301

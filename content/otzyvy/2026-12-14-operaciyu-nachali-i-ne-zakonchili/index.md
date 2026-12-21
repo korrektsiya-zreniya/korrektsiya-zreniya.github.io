@@ -141,6 +141,10 @@ keywords:
 - [Психология после ЛКЗ: точка невозврата](/psihologiya-posle-lkz-tochka-nevozvrata/)
 </div>
 
+## Источник истории
+
+Пересказ по сообщениям пациента в независимом сообществе (материал опубликован до введения правила обязательной ссылки на первоисточник; дословная цитата первоисточника недоступна). Похожие истории и поиск по симптомам — [чат пациентов](https://t.me/lasik_chat). Медицинская часть статьи опирается на рецензируемые исследования из раздела «Источники».
+
 ## Источники
 
 [^1]: Kohnen T., Schwarz L., Remy M., et al. *Short-term complications of femtosecond laser-assisted laser in situ keratomileusis cuts: Review of 1210 consecutive cases.* Journal of Cataract and Refractive Surgery, 2016;42(12):1797–1803. [PMID: 28007112](https://pubmed.ncbi.nlm.nih.gov/28007112/).

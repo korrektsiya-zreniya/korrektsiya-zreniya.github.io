@@ -63,6 +63,16 @@
     ],
     "redirects": [
       {
+        "source": "/geografiya/smile-pro-korrekciya-zreniya-spb/",
+        "destination": "/geografiya/smile-pro-kliniki-v-spb-gde-delayut/",
+        "type": 301
+      },
+      {
+        "source": "/geografiya/smile-pro-korrekciya-zreniya-spb",
+        "destination": "/geografiya/smile-pro-kliniki-v-spb-gde-delayut/",
+        "type": 301
+      },
+      {
         "source": "/lazernaya-koagulyaciya/chto-takoe-lazernaya-koagulyaciya-setchatki/",
         "destination": "/lazernaya-koagulyaciya-setchatki-chto-eto-takoe/",
         "type": 301

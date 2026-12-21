@@ -63,6 +63,16 @@
     ],
     "redirects": [
       {
+        "source": "/lazernaya-koagulyaciya/chto-takoe-lazernaya-koagulyaciya-setchatki/",
+        "destination": "/lazernaya-koagulyaciya-setchatki-chto-eto-takoe/",
+        "type": 301
+      },
+      {
+        "source": "/lazernaya-koagulyaciya/chto-takoe-lazernaya-koagulyaciya-setchatki",
+        "destination": "/lazernaya-koagulyaciya-setchatki-chto-eto-takoe/",
+        "type": 301
+      },
+      {
         "source": "/ogranicheniya-posle-lazernoj-korrekcii-zreniya/",
         "destination": "/ogranicheniya-posle-lazernoy-korrektsii/",
         "type": 301

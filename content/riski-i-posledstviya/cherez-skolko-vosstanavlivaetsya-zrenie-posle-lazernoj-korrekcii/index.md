@@ -151,5 +151,5 @@ aliases:
 ## См. также
 
 - [Лазерная коррекция и работа за компьютером](/riski-i-posledstviya/lazernaya-korrekciya-zreniya-i-kompyuter/)
-- [Ограничения после лазерной коррекции: полный чек-лист](/oslozhneniya/ogranicheniya-posle-lazernoj-korrekcii-zreniya/)
+- [Ограничения после лазерной коррекции: полный чек-лист](/oslozhneniya/ogranicheniya-posle-lazernoy-korrektsii/)
 - [Сухость глаза после ЛАСИК](/sindrom-suhogo-glaza-posle-lasik/)

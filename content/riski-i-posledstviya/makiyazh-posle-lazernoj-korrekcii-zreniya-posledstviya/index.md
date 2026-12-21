@@ -59,4 +59,4 @@ aliases:
 
 ---
 
-_Читайте также: [Ограничения после лазерной коррекции: полный список](/oslozhneniya/ogranicheniya-posle-lazernoj-korrekcii-zreniya/)_
+_Читайте также: [Ограничения после лазерной коррекции: полный список](/oslozhneniya/ogranicheniya-posle-lazernoy-korrektsii/)_

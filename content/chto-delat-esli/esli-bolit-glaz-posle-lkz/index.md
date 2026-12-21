@@ -101,5 +101,5 @@ keywords:
 
 - [Что делать, если после ЛКЗ стало хуже](/chto-delat-esli/esli-posle-lkz-stalo-huzhe/): пошаговый план при ухудшении зрения
 - [Больно ли делать лазерную коррекцию](/bolno-li-delat-lazernuyu-korrekciyu-zreniya/): честный ответ о боли во время операции
-- [Противопоказания к ЛКЗ](/protivopokazaniya-k-lazernoj-korrekcii-zreniya/): кому нельзя делать операцию
+- [Противопоказания к ЛКЗ](/calculator-riska-lazernoy-korrekcii-zreniya/): кому нельзя делать операцию
 - [Очки после ЛКЗ](/ochki-posle-lazernoj-korrekczii-zreniya/): как вернуться к очкам

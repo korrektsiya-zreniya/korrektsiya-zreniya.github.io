@@ -252,7 +252,7 @@ aliases:
 
 **Связанные материалы:**
 - 🔗 [Нейроадаптация: как мозг привыкает к новому зрению](/nejroadaptaciya-kak-mozg-privykaet-k-zreniyu/)
-- 🔗 [Ограничения после ЛКЗ: полный чек-лист](/ogranicheniya-posle-lazernoj-korrekcii-zreniya/)
+- 🔗 [Ограничения после ЛКЗ: полный чек-лист](/ogranicheniya-posle-lazernoy-korrektsii/)
 - 🔗 [Синдром сухого глаза после LASIK](/sindrom-suhogo-glaza-posle-lasik/)
 - 🔗 [Гало-эффект и ночное зрение после лазерной коррекции](/galo-effekt-posle-lazernoy-korrekcii-zreniya/)
 - 🔗 [Ночное зрение после лазерной коррекции](/nochnoe-zrenie-posle-lazernoj-korrekczii/)

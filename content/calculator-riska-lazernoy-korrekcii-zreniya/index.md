@@ -1,6 +1,6 @@
 ---
 title: "Противопоказания к лазерной коррекции зрения: Расчет риска онлайн"
-slug: protivopokazaniya-k-lazernoj-korrekcii-zreniya
+slug: calculator-riska-lazernoy-korrekcii-zreniya
 description: "Онлайн-калькулятор противопоказаний к лазерной коррекции: рассчитайте PTA, остаточную толщину стромы (RSB), визуализируйте профиль абляции и узнайте, можно ли вам делать LASIK, SMILE или ФРК."
 aliases:
   - /calculator-riska-lazernoy-korrekcii-zreniya/

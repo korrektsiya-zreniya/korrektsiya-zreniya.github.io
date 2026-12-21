@@ -113,6 +113,6 @@ LASIK повреждает нервы роговицы, что снижает в
 
 ## См. также
 
-- [Противопоказания к лазерной коррекции: расчет риска онлайн](/protivopokazaniya-k-lazernoj-korrekcii-zreniya/)
+- [Противопоказания к лазерной коррекции: расчет риска онлайн](/calculator-riska-lazernoy-korrekcii-zreniya/)
 - [Смещение лоскута после лазерной коррекции](/oslozhneniya/smeshhenie-loskuta-posle-lazernoj-korrekczii-zreniya/)
 - [Почему офтальмологи не делают себе лазерную коррекцию?](/pochemu-oftalmologi-ne-delayut-lkz/)

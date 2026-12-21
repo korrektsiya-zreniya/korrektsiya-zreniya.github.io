@@ -101,6 +101,8 @@ tags:
 
 Серия случаев Beckers (Journal of Clinical Medicine, 2026) — 916 глаз после SMILE Pro — даёт базовую оценку интраоперационной безопасности: грубых исходов немного, но это ретроспективные данные одной команды, а не общенациональная статистика.[^6]
 
+Отдельная проверка 2026 года касалась не остроты, а оптического качества роговицы. В декабре 2026 года в Clinical Ophthalmology вышло шестимесячное исследование SMILE Pro на той же платформе VisuMax 800: 140 глаз, 71 пациент (Сеул). Острота — благополучно: 92% видят 20/20 и лучше, никто не потерял строки. Но суммарные аберрации высших порядков выросли за 6 месяцев на 69% (с 0,39 до 0,66 мкм), суммарная кома — на 86%, вертикальная кома — более чем вдвое, горизонтальная кома — на 157%, трефойл — на 46% (все p<0,001).[^17] Это та самая оптика, которая порождает гало, «звёзды» вокруг огней и двоение в сумерках: таблица Сивцева показывает «единицу», волновой фронт показывает аберрации. Чем выше был исходный минус, тем сильнее рост аберраций (p<0,001).[^17]
+
 ## Сколько стоит и за что вы платите переплату
 
 Цены РФ-клиник на 2026 год: обычный SMILE — 130 000–190 000 ₽ за оба глаза, SMILE Pro — 240 000–350 000 ₽, Femto-LASIK — 90 000–140 000 ₽. Переплата за PRO — **100 000–160 000 рублей**.
@@ -158,3 +160,5 @@ tags:
 [^14]: Asif M.I., Bafna R.K., Mehta J.S., et al. *Complications of small incision lenticule extraction.* **Indian Journal of Ophthalmology**, 2020;68(12):2711–2722. [PMID: 33229647](https://pubmed.ncbi.nlm.nih.gov/33229647/).
 [^15]: Fu G., Pan J., Yu H., et al. *Delayed-onset diffuse lamellar keratitis due to retained SMILE lenticule: A case report and literature review.* **Medicine**, 2025;104(16):e42095. [PMID: 40258761](https://pubmed.ncbi.nlm.nih.gov/40258761/).
 [^16]: Förster A., Muqbel Z., Alkarkoukly S., et al. *Retreatment after keratorefractive lenticule extraction (KLEx): Results of various methods and influence of the initial technique.* **Die Ophthalmologie**, 2025;122(7):533–543. [PMID: 40323398](https://pubmed.ncbi.nlm.nih.gov/40323398/).
+
+[^17]: Choi J.Y., Lee S.E., Kang M.H., Lim D.H., Kim J.H., Ko B.W. *Six-Month Clinical Outcomes of Keratorefractive Lenticule Extraction Using VISUMAX 800.* **Clinical Ophthalmology**, 2026;20:660668. [PMID: 43202059](https://pubmed.ncbi.nlm.nih.gov/43202059/).

@@ -123,6 +123,7 @@ type: post
 - [Глаукома после коррекции](/glaukoma-posle-lazernoj-korrekczii/)
 - [Регресс после коррекции](/regress-posle-lazernoj-korrekczii-zreniya/)
 - [ЛКЗ детям и подросткам](/lkz-detyam-i-podrostkam-s-kakogo-vozrasta/)
+- [Зрение упало через 2 года после коррекции: «глаз растёт»](/zrenie-upalo-cherez-2-goda-posle-lkz-glaz-rastet/)
 </div>
 
 ## Источники

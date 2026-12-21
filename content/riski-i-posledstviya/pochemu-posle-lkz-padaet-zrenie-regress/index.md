@@ -97,6 +97,7 @@ weight: 13
 
 **Важно по теме:**
 - [Регресс зрения после LASIK](/regress-zreniya-posle-lasik/)
+- [Зрение упало через 2 года после коррекции: «глаз растёт»](/zrenie-upalo-cherez-2-goda-posle-lkz-glaz-rastet/)
 - [Регресс зрения после ЛКЗ](/regress-zreniya-posle-lkz/)
 - [Регресс через 5 лет после ЛКЗ](/regress-cherez-5-let-posle-lkz/)
 - [Откат зрения после лазерной коррекции](/otkat-zreniya-posle-lazernoj-korrekcii/)

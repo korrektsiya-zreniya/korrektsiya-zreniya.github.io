@@ -103,12 +103,13 @@ keywords:
 
 * [LASIK без описания глазного дна: суд взыскал 40 000 ₽](/sudebnye-dela/lasik-bez-opisaniya-glaznogo-dna-sud-ulyanovsk/)
 * [Дистрофия сетчатки не распознана: Femto-LASIK, суд Москвы](/sudebnye-dela/femto-lasik-pvhdr-otslojka-setchatki-sud-moskva/)
+* [Смотри Клиника Самара: LASIK, 50% зрения и отказ суда](/sudebnye-dela/smotri-klinika-samara-lasik-frk-sud-otkaz/)
 * [Архив судебных дел по ЛКЗ](/sudebnye-dela/)
 * [Дело Протопова: 4 года суда и ослепший глаз](/sudebnye-dela/delo-protopova-osleplennyj-glaz-i-sud/)
 * [8 согласий клиник: что пациенты подписывают](/chto-podpisyvayut-pered-operacionnoj-soglasieniya/)
 * [Статистика лазерной коррекции в России](/statistika-lazernoj-korrekcii-v-rossii/)
 * [Лазерная коррекция по ОМС: кому положена](/alternativy-lkz/lazernaya-korrekciya-po-oms/)
-* [Склеральные линзы: единственное, что возвращает чёткость](/oslozhneniya/skleralnye-linzy-posle-lasik-reshenie-pri-suzhenii-zony/)
+* [Склеральные линзы: единственное, что возвращает чёткость](/skleralnye-linzy-posle-lazernoj-korrekczii-zreniya/)
 * [10 вопросов врачу перед операцией](/desyat-voprosov-kotorye-nuzhno-zadat-vrachu-pered-lazernoj-korrekcziej-zreniya/)
 
 </div>

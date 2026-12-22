@@ -62,5 +62,6 @@ type: post
 
 - [Врастание эпителия в интерфейс после SMILE: суд и 100 000 ₽](/sudebnye-dela/epitelij-pod-loskutom-posle-smile-sud-kaluga/) — эксперты прямо указали: стандартов по ReLEx SMILE и по лечению врастания эпителия нет
 - [Медэкспертиза по ЛКЗ: почему заключение почти всегда «без дефектов»](/medekspertiza-po-lkz-fikciya/)
+- [Смотри Клиника Самара: LASIK, 50% зрения и отказ суда](/sudebnye-dela/smotri-klinika-samara-lasik-frk-sud-otkaz/) — экспертизу не назначили: ходатайств не заявили, суд оценивал только документы
 
 </div>

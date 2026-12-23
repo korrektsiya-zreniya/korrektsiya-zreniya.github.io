@@ -35,7 +35,7 @@ keywords:
 
 ## На что обратить внимание до операции именно здесь
 
-1. SMILE Pro за 90 000 против Москвы за 175 000: разница не в биологии заживления, а в амортизации и наценке бренда ([как читать ценовые сегменты](/cena-lazernoj-korrekcii-chem-otlichaetsya/)). Частоты стойких симптомов по данным FDA не зависят от города ([SMILE Pro: отзывы и цифры](/kakoj-metod-lazernoj-korrekcii-luchshe/smile-pro-chto-eto-takoe/)).
+1. SMILE Pro за 90 000 против Москвы за 175 000: разница не в биологии заживления, а в амортизации и наценке бренда ([как читать ценовые сегменты](/mify-o-lkz/cena-lazernoj-korrekcii-chem-otlichaetsya/)). Частоты стойких симптомов по данным FDA не зависят от города ([SMILE Pro: отзывы и цифры](/kakoj-metod-lazernoj-korrekcii-luchshe/smile-pro-chto-eto-takoe/)).
 2. Приём по ОМС ≠ коррекция по ОМС: бесплатно по полису ведутся консультации и часть диагностики, но сама рефракционная операция — платная услуга ([что реально покрыто полисом](/alternativy-lkz/lazernaya-korrekciya-po-oms/)).
 3. **Больничный**: если операция плановая и вы работаете: уточните, оформят ли электронный лист нетрудоспособности в этой сети ([больничный в клинике Бранчевского](/faq/dayut-li-bolnichnyy-posle-lkz-v-klinika-branchevskogo/)).
 4. В сети есть и лоскутные методики (Femto-LASIK, CONTOURA): если ваши параметры позволяют выбирать: просите показать расчёт **остаточной стромы** для обеих ([лоскут и его слабое место](/smeshhenie-loskuta-posle-lazernoj-korrekczii-zreniya/)).
@@ -58,7 +58,7 @@ keywords:
 * [Врач Бранчевский: отзывы и разбор](/vrach-branchevskiy-otzyvy/)
 * [Клиника Бранчевского на Ново-Садовой](/glaznaya-klinika-branchevskogo-na-novosadovoy-samara/)
 * [SMILE Pro (Смайл Про): отзывы, плюсы и минусы](/kakoj-metod-lazernoj-korrekcii-luchshe/smile-pro-chto-eto-takoe/)
-* [Цена лазерной коррекции: чем 30 тысяч отличаются от 175](/cena-lazernoj-korrekcii-chem-otlichaetsya/)
+* [Цена лазерной коррекции: чем 30 тысяч отличаются от 175](/mify-o-lkz/cena-lazernoj-korrekcii-chem-otlichaetsya/)
 * [Лазерная коррекция по ОМС: кому положена](/alternativy-lkz/lazernaya-korrekciya-po-oms/)
 * [Как клиники считают «1% осложнений»](/pochemu-oslozhneniya-lkz-schitayut-po-drugomu-1-procent/)
 

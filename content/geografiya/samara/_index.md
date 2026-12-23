@@ -19,7 +19,7 @@ keywords:
 | **Областная клиническая офтальмологическая больница им. Т. И. Ерошевского** (Самара + отделения в Сызрани и Чапаевске) | государственная база офтальмологии области | большие потоки, хирургия по ОМС, рефракционное отделение; частные пациенты попадают в общие очереди — [разделение Ерошевского и частных](/oftalmologicheskaya-bolnitsa-eroshevskogo/) |
 | **«Смотри»** (ул. Максима Горького, 3) | частная сеть клиник коррекции зрения | маркетинговые «сравнения с конкурентами» на сайте — читайте [разбор «Смотри»](/glaznaya-klinika-smotri-na-maksima-gorkogo/) |
 | **«Октопус»** (ул. Карбышева, 63) | частная офтальмологическая клиника | небольшие объёмы лазерной хирургии; см. [обзор «Октопус»](/oftalmologicheskaya-klinika-lazernoy-hirurgii-oktopus-na-karbysheva/) |
-| **«Кузляр»** | частная клиника | [обзор](/oftalmologicheskaya-klinica-kuzlyar/); отзывы смешанные |
+| **«Кузляр»** | частная клиника | [обзор](/oftalmologicheskaya-klinika-kuzlyar/); отзывы смешанные |
 | **VR Vision Clinic («Глазклиник»)** | частная | [обзор](/glaznaya-klinika-glazklinik/) |
 
 Единственная в области SMILE Pro-площадка — у Бранчевского; если вам принципиальна именно эта методика, выбирать фактически не из чего, и это стоит учитывать при торге по цене.
@@ -75,7 +75,7 @@ keywords:
 * [Клиника Бранчевского на Ново-Садовой](/glaznaya-klinika-branchevskogo-na-novosadovoy-samara/)
 * [Врач Бранчевский — отзывы](/vrach-branchevskiy-otzyvy/)
 * [SMILE Pro (Смайл Про): отзывы, плюсы и минусы](/kakoj-metod-lazernoj-korrekcii-luchshe/smile-pro-chto-eto-takoe/)
-* [Цена лазерной коррекции: чем 30 тысяч отличаются от 175](/cena-lazernoj-korrekcii-chem-otlichaetsya/)
+* [Цена лазерной коррекции: чем 30 тысяч отличаются от 175](/mify-o-lkz/cena-lazernoj-korrekcii-chem-otlichaetsya/)
 * [Статистика лазерной коррекции в России](/statistika-lazernoj-korrekcii-v-rossii/)
 * [Лазерная коррекция по ОМС: кому положена](/alternativy-lkz/lazernaya-korrekciya-po-oms/)
 

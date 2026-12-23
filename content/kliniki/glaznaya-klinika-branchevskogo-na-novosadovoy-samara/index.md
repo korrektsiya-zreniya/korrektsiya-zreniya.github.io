@@ -35,7 +35,7 @@ keywords:
 
 ## Пять проверок до операции в этой сети
 
-1. Сравните цену маршрута, а не строки прайса: диагностика по пунктам (приём 2 100 ₽, топография 830 ₽, аберрометрия 750 ₽) + операция + капли + контрольные осмотры — итоговую сумму просите письменно ([как читать цены](/cena-lazernoj-korrekcii-chem-otlichaetsya/)).
+1. Сравните цену маршрута, а не строки прайса: диагностика по пунктам (приём 2 100 ₽, топография 830 ₽, аберрометрия 750 ₽) + операция + капли + контрольные осмотры — итоговую сумму просите письменно ([как читать цены](/mify-o-lkz/cena-lazernoj-korrekcii-chem-otlichaetsya/)).
 2. ОМС-приём не означает бесплатную операцию: сама рефракционная коррекция: платная ([что покрывает полис](/alternativy-lkz/lazernaya-korrekciya-po-oms/)).
 3. Если предлагают выбор между SMILE Pro и лоскутной методикой: просите расчёт остаточной стромы для обеих ([лоскут — навсегда слабое место](/smeshhenie-loskuta-posle-lazernoj-korrekczii-zreniya/)).
 4. **Больничный**: уточните, оформит ли сеть электронный лист нетрудоспособности ([разбор по клинике Бранчевского](/faq/dayut-li-bolnichnyy-posle-lkz-v-klinika-branchevskogo/)).
@@ -58,7 +58,7 @@ keywords:
 * [Клиника Бранчевского на проспекте Ленина](/glaznaya-klinika-branchevskogo-na-prospekte-lenina-samara/)
 * [Врач Бранчевский: отзывы и разбор](/vrach-branchevskiy-otzyvy/)
 * [SMILE Pro (Смайл Про): отзывы, плюсы и минусы](/kakoj-metod-lazernoj-korrekcii-luchshe/smile-pro-chto-eto-takoe/)
-* [Цена лазерной коррекции: чем 30 тысяч отличаются от 175](/cena-lazernoj-korrekcii-chem-otlichaetsya/)
+* [Цена лазерной коррекции: чем 30 тысяч отличаются от 175](/mify-o-lkz/cena-lazernoj-korrekcii-chem-otlichaetsya/)
 * [Как клиники считают «1% осложнений»](/pochemu-oslozhneniya-lkz-schitayut-po-drugomu-1-procent/)
 
 </div>

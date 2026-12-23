@@ -97,7 +97,7 @@ slug: ogranicheniya-posle-lazernoy-korrektsii
 
 Полёты на самолёте после операции разрешены уже через пару дней, но сухой воздух салона усиливает сухость: капли каждые 30 минут.
 
-Часть ограничений не видна в чек-листе клиники вообще: [ночное вождение](/nochnoe-zrenie-posle-lazernoj-korrekczii/), [сложности расчёта линзы при будущей катаракте](/katarakta-posle-lkz-na-7-9-let-ranshe/), [заниженное внутриглазное давление](/faq/tonometriya-maklakova-posle-lazernoy-korrekczii-vgd/).
+Часть ограничений не видна в чек-листе клиники вообще: [ночное вождение](/nochnoe-zrenie-posle-lazernoj-korrekczii/), [сложности расчёта линзы при будущей катаракте](/katarakta-posle-lkz-na-7-9-let-ranshe/), [заниженное внутриглазное давление](/faq/tonometriya-maklakova-posle-lazernoy-korrekcii-vgd/).
 
 ## Если нарушили ограничение: короткий алгоритм
 

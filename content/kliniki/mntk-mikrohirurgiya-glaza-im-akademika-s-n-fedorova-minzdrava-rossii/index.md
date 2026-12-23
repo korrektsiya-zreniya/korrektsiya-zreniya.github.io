@@ -79,7 +79,7 @@ SMILE Pro в МНТК доступен не во всех филиалах — �
 
 ### По теме
 
-* [Цена лазерной коррекции: чем 30 тысяч отличаются от 175](/cena-lazernoj-korrekcii-chem-otlichaetsya/)
+* [Цена лазерной коррекции: чем 30 тысяч отличаются от 175](/mify-o-lkz/cena-lazernoj-korrekcii-chem-otlichaetsya/)
 * [Как клиники считают «1% осложнений»](/pochemu-oslozhneniya-lkz-schitayut-po-drugomu-1-procent/)
 * [Статистика лазерной коррекции в России](/statistika-lazernoj-korrekcii-v-rossii/)
 * [Пациент не защищён: юридическая реальность](/sudebnye-dela/paczient-ne-zashchishhen-yuridicheski/)

@@ -64,7 +64,7 @@ weight: -57
 * [Лазерная коррекция в Самаре: клиники, цены, отзывы](/geografiya/samara/)
 * [Клиника Бранчевского на пр-те Ленина](/glaznaya-klinika-branchevskogo-na-prospekte-lenina-samara/)
 * [Клиника Бранчевского на Ново-Садовой](/glaznaya-klinika-branchevskogo-na-novosadovoy-samara/)
-* [Цена лазерной коррекции: чем 30 тысяч отличаются от 175](/cena-lazernoj-korrekcii-chem-otlichaetsya/)
+* [Цена лазерной коррекции: чем 30 тысяч отличаются от 175](/mify-o-lkz/cena-lazernoj-korrekcii-chem-otlichaetsya/)
 * [Как клиники считают «1% осложнений»](/pochemu-oslozhneniya-lkz-schitayut-po-drugomu-1-procent/)
 * [Пациент не защищён: юридическая реальность](/sudebnye-dela/paczient-ne-zashchishhen-yuridicheski/)
 

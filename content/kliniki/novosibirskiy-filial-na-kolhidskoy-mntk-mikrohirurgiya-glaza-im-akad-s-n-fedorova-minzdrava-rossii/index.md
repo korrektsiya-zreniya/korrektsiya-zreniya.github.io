@@ -58,7 +58,7 @@ weight: -56
 ### По теме
 
 * [МНТК Фёдорова в Москве: обзор](/mntk-mikrohirurgiya-glaza-im-akademika-s-n-fedorova-minzdrava-rossii/)
-* [Цена лазерной коррекции: чем 30 тысяч отличаются от 175](/cena-lazernoj-korrekcii-chem-otlichaetsya/)
+* [Цена лазерной коррекции: чем 30 тысяч отличаются от 175](/mify-o-lkz/cena-lazernoj-korrekcii-chem-otlichaetsya/)
 * [Как клиники считают «1% осложнений»](/pochemu-oslozhneniya-lkz-schitayut-po-drugomu-1-procent/)
 * [Статистика лазерной коррекции в России](/statistika-lazernoj-korrekcii-v-rossii/)
 * [Вся правда о лазерной коррекции зрения](/vsya-pravda-o-lazernoj-korrekczii-zreniya/)

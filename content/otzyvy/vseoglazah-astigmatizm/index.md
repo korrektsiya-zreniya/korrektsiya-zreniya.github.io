@@ -31,7 +31,7 @@ keywords:
 
 ## Наш разбор по теме
 
-[Можно ли делать ЛКЗ при астигматизме](/faq/mozhno-li-delat-lkz-pri-astigmatizme/) и [лотерея при астигматизме](/mify-o-lkz/), [индуцированный астигматизм](/inducirovannyj-astigmatizm-posle-lazernoj-korrekcii-zreniya/)
+[Можно ли делать ЛКЗ при астигматизме](/faq/mozhno-li-delat-lkz-pri-astigmatizme/) и [лотерея при астигматизме](/mify-o-lkz/), [индуцированный астигматизм](/inducirovannyj-astigmatizm-posle-lazernoj-korrekczii-zreniya/)
 
 ## Чек-лист перед обращением на форум
 

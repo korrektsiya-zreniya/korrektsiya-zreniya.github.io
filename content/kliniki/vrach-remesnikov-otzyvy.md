@@ -53,7 +53,7 @@ keywords:
 
 ### По теме
 
-* [Как выбрать клинику лазерной коррекции](/kak-vybrat-kliniku/)
+* [Как выбрать клинику лазерной коррекции](/kak-proverit-kliniku-lkz-licenziya-egrul-otzyvy/)
 * [Справочник: все врачи лазерной коррекции](/vrachi/)
 * [Как клиники считают «1% осложнений»](/pochemu-oslozhneniya-lkz-schitayut-po-drugomu-1-procent/)
 * [Данные FDA по SMILE: 31,5% симптомов через год](/issledovaniya/fda-visumax-smile-dannye-12-mesyacev/)

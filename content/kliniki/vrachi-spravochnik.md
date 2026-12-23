@@ -368,7 +368,7 @@ weight: -55
 ### По теме
 
 * [Почему офтальмологи сами не делают лазерную коррекцию](/pochemu-oftalmologi-ne-delayut-lkz/)
-* [Как выбрать клинику лазерной коррекции](/kak-vybrat-kliniku/)
+* [Как выбрать клинику лазерной коррекции](/kak-proverit-kliniku-lkz-licenziya-egrul-otzyvy/)
 * [Врачебные ошибки при лазерной коррекции](/riski-i-posledstviya/vrachebnye-oshibki-pri-lazernoy-korrekcii/)
 * [Что спросить у врача: 10 вопросов перед операцией](/desyat-voprosov-kotorye-nuzhno-zadat-vrachu-pered-lazernoj-korrekcziej-zreniya/)
 * [Вся правда о лазерной коррекции зрения](/vsya-pravda-o-lazernoj-korrekczii-zreniya/)

@@ -31,7 +31,7 @@ keywords:
 
 ## Наш разбор по теме
 
-[Дисфункция мейбомиевых желёз и блефарит после ЛКЗ](/disfunkciya-mejbomievyh-zhelez-blefarit-posle-lazernoj-korr/)
+[Дисфункция мейбомиевых желёз и блефарит после ЛКЗ](/disfunkciya-mejbomievyh-zhelez-blefarit-posle-lazernoj-korrekcii/)
 
 ## Чек-лист перед обращением на форум
 

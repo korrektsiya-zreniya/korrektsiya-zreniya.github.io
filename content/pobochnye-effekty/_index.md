@@ -47,7 +47,7 @@ date: 2025-01-01
 - **Ночные визуальные артефакты** — [гало](/pobochnye-effekty/galo-effekt-posle-lazernoy-korrekcii-zreniya/), [глэр и засветы](/pobochnye-effekty/gler-posle-lazernoj-korrekcii-zreniya/), [звёздные лучи](/oslozhneniya/starbursts-luchi-ot-sveta-posle-lazernoy-korrekcii/), [что происходит ночью с фарами](/oslozhneniya/nochnoe-zrenie-posle-lazernoj-korrekczii/)
 - **Двоение и многократное изображение** — [двоение после LASIK](/ghosting-dvoenie-posle-lasik/), [троение и полиопия](/pobochnye-effekty/mnogokratnoe-izobrazhenie-posle-lazernoj-korrekczii-zreniya/), [текст наезжает на текст](/pobochnye-effekty/tekst-naezzhaet-na-tekst-posle-korrekcii/)
 - **Светобоязнь и визуальный снег** — [фотофобия и синдром TLSS](/pobochnye-effekty/svetochuvstvitelnost-fotofobiya-posle-lazernoj-korrekczii-zreniya/), [визуальный снег](/oslozhneniya/sindrom-vizualnogo-snega-posle-lazernoj-korrekcii-zreniya/)
-- **Потеря контраста и остроты** — [контрастная чувствительность](/oslozhneniya/poterya-kontrastnoj-chuvstvitelnosti-posle-lazernoj-korrekczii-zreniya/), [астигматизм после коррекции](/riski-i-posledstviya/astigmatizm-posle-lazernoj-korrekczii-zreniya/)
+- **Потеря контраста и остроты** — [контрастная чувствительность](/oslozhneniya/poterya-kontrastnoj-chuvstvitelnosti-posle-lazernoj-korrekczii-zreniya/), [астигматизм после коррекции](/astigmatizm-posle-lazernoj-korrekczii-zreniya/)
 - **Необратимые последствия** — [эктазия роговицы](/oslozhneniya/ektaziya-rogovicy-posle-lasik/), [нервы не восстанавливаются](/riski-i-posledstviya/nervy-rogovicy-ne-vosstanavlivayutsya/), [необратимость самой процедуры](/riski-i-posledstviya/neobratimost-lazernoj-korrekczii-zreniya/)
 
 ## Что показывают исследования

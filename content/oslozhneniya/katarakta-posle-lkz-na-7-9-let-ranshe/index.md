@@ -138,7 +138,7 @@ Ortiz-Morales и соавторы, International Ophthalmology, 2024 [^2]. Tecno
 
 * [Позиция офтальмолога Синтии Маккей: что она говорит о ЛКЗ](/sintiya-makkej-o-oslozhneniyah-lasik/)
 * [89,1% сухости после ЛКЗ: разбор исследования PLOS ONE](/issledovaniya/suhost-posle-lkz-89-procentov-plos-one-2026/)
-* [Гало, ореолы и старберсты после коррекции](/pobochnye-effekty/galo-effekt-posle-lazernoj-korrekcii-zreniya/)
+* [Гало, ореолы и старберсты после коррекции](/galo-effekt-posle-lazernoy-korrekcii-zreniya/)
 * [Смещение лоскута: почему он не прирастает](/smeshhenie-loskuta-posle-lazernoj-korrekczii-zreniya/)
 * [Откуда берётся «1% осложнений»](/pochemu-oslozhneniya-lkz-schitayut-po-drugomu-1-procent/)
 * [Замена хрусталика после лазерной коррекции](/metody-lecheniya/zamena-hrustalika-posle-lazernoj-korrekcii/)

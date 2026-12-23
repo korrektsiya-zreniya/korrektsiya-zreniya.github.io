@@ -373,4 +373,4 @@ keywords:
 - [Лечение глаукомы лазером: плюсы и минусы](/riski-i-posledstviya/lechenie-glaukomy-lazerom-plyusy-i-minusy/)
 - [ФРК и PRK: последствия и осложнения](/oslozhneniya/frk-prk-posledstviya-i-oslozhneniya/)
 - [SmartSight и CLEAR: что это и какие риски](/riski-i-posledstviya/smartsight-clear-korrekciya-zreniya-otzyvy/)
-- [Можно ли делать ЛКЗ второй раз: докоррекция](/oslozhneniya/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/)
+- [Можно ли делать ЛКЗ второй раз: докоррекция](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/)

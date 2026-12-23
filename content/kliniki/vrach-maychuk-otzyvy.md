@@ -72,7 +72,7 @@ keywords:
 
 * [Справочник: все врачи лазерной коррекции](/vrachi/)
 * [SMILE: последствия и осложнения](/oslozhneniya/smile-posledstviya-i-oslozhneniya/)
-* [Докоррекция: можно ли делать ЛКЗ второй раз](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekcziya/)
+* [Докоррекция: можно ли делать ЛКЗ второй раз](/mozhno-li-delat-lkz-vtoroj-raz-dokorrekciya/)
 * [Сухой глаз после лазерной коррекции](/sindrom-suhogo-glaza-posle-lasik/)
 * [Как клиники считают «1% осложнений»](/pochemu-oslozhneniya-lkz-schitayut-po-drugomu-1-procent/)
 

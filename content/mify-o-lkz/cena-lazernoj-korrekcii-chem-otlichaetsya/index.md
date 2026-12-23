@@ -76,10 +76,10 @@ Femtosecond-платформа последнего поколения (VisuMax 
 ### По теме
 
 * [Самая дорогая коррекция: SMILE Pro и разочарование](/samaya-dorogaya-korrekciya-zreniya-smile-pro-i-razocharovanie/)
-* [Как выбрать клинику лазерной коррекции](/kak-vybrat-kliniku/)
+* [Как выбрать клинику лазерной коррекции](/kak-proverit-kliniku-lkz-licenziya-egrul-otzyvy/)
 * [SMILE Pro (Смайл Про): отзывы, плюсы и минусы](/kakoj-metod-lazernoj-korrekcii-luchshe/smile-pro-chto-eto-takoe/)
 * [Лазерная коррекция по ДМС: страховки Сбер и Яндекс](/oplata-korrektsii-zreniya-rabotodatelem/)
-* [Налоговый вычет за лазерную коррекцию](/nalogovyj-vychet-za-lazernuyu-korrekcziyu-zreniya/)
+* [Налоговый вычет за лазерную коррекцию](/nalogovyj-vychet-za-lazernuyu-korrekciyu/)
 * [Как клиники считают «1% осложнений»](/pochemu-oslozhneniya-lkz-schitayut-po-drugomu-1-procent/)
 
 </div>

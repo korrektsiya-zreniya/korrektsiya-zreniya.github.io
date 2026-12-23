@@ -49,7 +49,7 @@ keywords:
 | **Катаракта** | «можно ли делать коррекцию при начинающейся катаракте», «что с хрусталиком после ЛКЗ» | [Катаракта после ЛКЗ: на 7–9 лет раньше](/katarakta-posle-lkz-na-7-9-let-ranshe/), [расчёт ИОЛ](/katarakta-i-raschet-iol-posle-lazernoy-korrekcii/) |
 | **Дальнозоркость** | «оперировали гиперметропию: зрение снова падает» | [Коррекция дальнозоркости: риски и регресс](/lazernaya-korrekciya-dalnozorkosti-gipermetropii-riski-regress/) |
 | **Миопия / близорукость** | «минус вернулся через N лет», «можно ли при −10» | [Прогрессирующая миопия и ЛКЗ](/progressiruyushhaya-miopiya-i-lazernaya-korrekciya/), [при каком минусе оперируют](/lazernaya-korrekciya-pri-raznom-minuse/) |
-| **Астигматизм** | «после операции появился цилиндр», «двоит и искажает» | [Индуцированный астигматизм](/inducirovannyj-astigmatizm-posle-lazernoj-korrekcii-zreniya/), [децентрация](/decentraciya-opticheskoj-zony/) |
+| **Астигматизм** | «после операции появился цилиндр», «двоит и искажает» | [Индуцированный астигматизм](/inducirovannyj-astigmatizm-posle-lazernoj-korrekczii-zreniya/), [децентрация](/decentraciya-opticheskoj-zony/) |
 | **Кератоконус** | «по топографии поставили подозрение: можно оперироваться?» | [Кератоконус и эктазия после ЛКЗ](/keratokonus-i-ektaziya-posle-lazernoj-korrekcii/) |
 | **Амблиопия** | «у меня ленивый глаз, поможет ли коррекция?» | [Амблиопия и лазерная коррекция](/ambliopiya-i-lazernaya-korrekciya-zreniya-otzyvy/) |
 

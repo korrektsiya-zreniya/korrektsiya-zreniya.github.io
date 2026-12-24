@@ -101,3 +101,16 @@ _Инфекционные осложнения — один из самых оп
 [^1]: Ortega-Usobiaga J., Llovet-Osuna F., Djodeyre M.R., et al. *Incidence of corneal infections after laser in situ keratomileusis and surface ablation when moxifloxacin and tobramycin are used as postoperative treatment.* Journal of Cataract and Refractive Surgery, 2015;41(6):1210–1216. [PMID: 26096523](https://pubmed.ncbi.nlm.nih.gov/26096523/).
 [^2]: Schallhorn J.M., Schallhorn S.C., Hettinger K., Hannan S. *Infectious keratitis after laser vision correction: Incidence and risk factors.* Journal of Cataract and Refractive Surgery, 2017;43(4):473–479. [PMID: 28532931](https://pubmed.ncbi.nlm.nih.gov/28532931/).
 [^3]: Garcerant D., Cabrera-Aguas M., et al. *Late onset of microbial keratitis after laser in situ keratomileusis surgery: case series.* Journal of Cataract and Refractive Surgery, 2021. [PMID: 34292889](https://pubmed.ncbi.nlm.nih.gov/34292889/).
+
+<div class="related-block">
+
+**По теме:**
+
+- [История пациентки: LASIK, эрозия, кератит, гнойная язва и пересадка роговицы](/lasik-eroziya-keratit-yazva-peresadka-rogovicy/)
+- [Пересадка роговицы после лазерной коррекции](/peresadka-rogovicy-posle-lazernoj-korrekczii/)
+- [DLK: диффузный ламеллярный кератит после LASIK](/diffuznyj-lamellyarnyj-keratit-dlk/)
+- [Рецидивирующая эрозия роговицы после лазерной коррекции](/recidiviruyushchaya-eroziya-rogovicy-posle-lazernoy-korrekcii/)
+- [Как проверить клинику перед лазерной коррекцией](/kak-proverit-kliniku-lkz-licenziya-egrul-otzyvy/)
+
+</div>
+

@@ -113,3 +113,5 @@ keywords:
 * [10 вопросов врачу перед операцией](/desyat-voprosov-kotorye-nuzhno-zadat-vrachu-pered-lazernoj-korrekcziej-zreniya/)
 
 </div>
+
+Бесплатная юридическая консультация по защите прав пациентов — [горячая линия Всероссийского союза пациентов](https://hotline-vsp.ru/): 8-800-500-82-66, будни 11:00–16:00 мск.

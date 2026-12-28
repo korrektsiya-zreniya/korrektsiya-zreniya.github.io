@@ -138,6 +138,7 @@ keywords:
 - [Кератит и инфекция после лазерной коррекции](/keratit-i-infekciya-posle-lazernoj-korrekcii/)
 - [Пересадка роговицы после лазерной коррекции](/peresadka-rogovicy-posle-lazernoj-korrekczii/)
 - [Рецидивирующая эрозия роговицы после лазерной коррекции](/recidiviruyushchaya-eroziya-rogovicy-posle-lazernoy-korrekcii/)
+- [Эрозия роговицы после ЛКЗ: полтора года ночных болей](/eroziya-rogovicy-posle-lkz-otzyv-nochnye-boli/)
 - [Складки лоскута через час после LASIK: эрозия](/skladki-loskuta-cherez-chas-posle-lasik-eroziya/)
 - [Почему капли после ЛКЗ не помогают: токсический кератит](/kapli-posle-lazernoj-korrekcii-ne-pomogayut-toksicheskij-keratit-bak/)
 - [Пациент не защищён юридически](/sudebnye-dela/paczient-ne-zashchishhen-yuridicheski/)

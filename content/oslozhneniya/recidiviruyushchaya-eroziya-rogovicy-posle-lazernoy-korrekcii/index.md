@@ -123,6 +123,7 @@ tags:
 
 - [Смещение лоскута после LASIK при травмах и спорте](/smeshchenie-loskuta-posle-lasik-travmy-sport/)
 - [Врастание эпителия под лоскут после LASIK](/vrastanie-epiteliya-pod-loskut-posle-lasik/)
+- [Эрозия роговицы после ЛКЗ: полтора года ночных болей](/eroziya-rogovicy-posle-lkz-otzyv-nochnye-boli/)
 - [Лазерная коррекция при высокой миопии: риски](/lazernaya-korrekciya-pri-vysokoj-miopii-riski/)
 - [Лазерная коррекция дальнозоркости (гиперметропии): почему результат регрессирует](/lazernaya-korrekciya-dalnozorkosti-gipermetropii-riski-regress/)
 </div>
